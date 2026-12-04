@@ -144,7 +144,11 @@ class SitemapReviewTests(unittest.TestCase):
             @classmethod
             def now(cls, tz=None):
                 return instant.astimezone(tz) if tz is not None else instant.replace(tzinfo=None)
-        with patch.object(news.datetime, "datetime", FixedDateTime),              patch.object(news, "_load_local_items", return_value=items),              patch.object(news, "_load_remote_items", return_value=items):
+        with (
+            patch.object(news.datetime, "datetime", FixedDateTime),
+            patch.object(news, "_load_local_items", return_value=items),
+            patch.object(news, "_load_remote_items", return_value=items),
+        ):
             return app.app.test_client().get("/news-sitemap.xml", **request_options)
 
     def test_robots_declares_the_public_news_sitemap_and_allows_crawling(self):

@@ -246,12 +246,12 @@ class HostRedirectTests(FlaskMigrationCase):
 
 
 class ProductionBaselineTests(FlaskMigrationCase):
-    def test_route_map_removes_only_two_diagnostic_routes_and_preserves_methods(self):
+    def test_route_map_adds_robots_and_removes_only_two_diagnostic_routes(self):
         def rules(bundle):
             return {(rule.rule, rule.endpoint): frozenset(rule.methods) for rule in bundle.module.app.url_map.iter_rules()}
         before, after = rules(self.baseline), rules(self.revised)
         self.assertEqual(set(before) - set(after), set(DIAGNOSTICS))
-        self.assertEqual(set(after) - set(before), set())
+        self.assertEqual(after.pop(("/robots.txt", "robots_txt")), {"GET", "HEAD", "OPTIONS"})
         self.assertEqual(after, {key: value for key, value in before.items() if key not in DIAGNOSTICS})
 
     def test_removed_diagnostic_routes_get_head_are_404_on_both_hosts(self):

@@ -367,13 +367,7 @@ def home():
 
 @app.route("/news-sitemap.xml")
 def news_sitemap():
-    response = news_sitemap_view()
-    if response.status_code == 200:
-        # Compare the XML after applying the 48-hour window on every request.
-        # A weak tag remains valid across transport compression variants.
-        response.add_etag(weak=True)
-        response.make_conditional(request)
-    return response
+    return news_sitemap_view()
 
 
 @app.route("/robots.txt")

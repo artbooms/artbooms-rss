@@ -6,7 +6,7 @@ from cache_safety import cache_entries, xml_text
 import json
 import logging
 import requests
-from flask import Response
+from flask import Response, has_request_context, request
 
 NEWS_CACHE_URL = os.environ.get("RAW_CACHE_URL", "https://raw.githubusercontent.com/artbooms/artbooms-rss/main/cache/articles_cache.json")
 LOCAL_CACHE_PATH = os.environ.get("CACHE_PATH", "cache/articles_cache.json")
@@ -48,6 +48,11 @@ def _xml_response(xml: str) -> Response:
     resp.headers["Access-Control-Allow-Origin"] = "*"
     resp.headers["Access-Control-Allow-Methods"] = "GET, OPTIONS"
     resp.headers["Access-Control-Allow-Headers"] = "Content-Type"
+    # Hash the finished XML so publication, edits and 48-hour expiry are visible.
+    # A weak tag also identifies equivalent compressed representations.
+    resp.add_etag(weak=True)
+    if has_request_context():
+        resp.make_conditional(request)
     return resp
 
 
