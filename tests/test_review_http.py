@@ -137,15 +137,70 @@ class HttpReviewTests(unittest.TestCase):
                          datetime.fromisoformat(fresh["published"]).replace(microsecond=0).isoformat())
 
 class SitemapReviewTests(unittest.TestCase):
-    def render(self, items, instant):
+    def render(self, items, instant, **request_options):
         class FixedDateTime(datetime):
             @classmethod
             def utcnow(cls): return instant.replace(tzinfo=None)
             @classmethod
             def now(cls, tz=None):
                 return instant.astimezone(tz) if tz is not None else instant.replace(tzinfo=None)
-        with patch.object(news.datetime, "datetime", FixedDateTime),              patch.object(news, "_load_local_items", return_value=items),              patch.object(news, "_load_remote_items", return_value=items):
-            return news.news_sitemap_view()
+        with (
+            patch.object(news.datetime, "datetime", FixedDateTime),
+            patch.object(news, "_load_local_items", return_value=items),
+            patch.object(news, "_load_remote_items", return_value=items),
+        ):
+            return app.app.test_client().get("/news-sitemap.xml", **request_options)
+
+    def test_robots_declares_the_public_news_sitemap_and_allows_crawling(self):
+        response = app.app.test_client().get("/robots.txt")
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.mimetype, "text/plain")
+        self.assertEqual(response.get_data(as_text=True).splitlines(),
+                         ["User-agent: *", "Disallow:", "", f"Sitemap: {news.NEWS_SITEMAP_URL}"])
+
+    def test_news_etag_tracks_new_publication_edits_and_expiry(self):
+        published = datetime(2026, 10, 6, 12, tzinfo=timezone.utc)
+        item = dict(ITEM, published=published.isoformat())
+        second_time = published + timedelta(hours=1)
+        second = dict(item, url=item["url"] + "-new", published=second_time.isoformat())
+        before = self.render([item], published)
+        old_tag = before.headers["ETag"]
+
+        stable = self.render([dict(item, author="Nuova firma")], second_time,
+                             headers={"If-None-Match": old_tag})
+        self.assertEqual(stable.status_code, 304)
+        self.assertEqual(stable.data, b"")
+        self.assertEqual(stable.headers["ETag"], old_tag)
+        self.assertIn("must-revalidate", stable.headers["Cache-Control"])
+
+        added = self.render([item, second], second_time, headers={"If-None-Match": old_tag})
+        self.assertEqual(added.status_code, 200)
+        self.assertNotEqual(added.headers["ETag"], old_tag)
+        self.assertIn(second["url"].encode(), added.data)
+        edited = dict(second, title="Titolo editoriale aggiornato")
+        changed = self.render([item, edited], second_time,
+                              headers={"If-None-Match": added.headers["ETag"]})
+        self.assertEqual(changed.status_code, 200)
+        self.assertNotEqual(changed.headers["ETag"], added.headers["ETag"])
+        self.assertIn(edited["title"].encode(), changed.data)
+
+        expiry = second_time + timedelta(hours=48)
+        warm = self.render([edited], expiry - timedelta(seconds=1))
+        after = self.render([edited], expiry, headers={"If-None-Match": warm.headers["ETag"]})
+        self.assertEqual(after.status_code, 200)
+        self.assertNotEqual(after.headers["ETag"], warm.headers["ETag"])
+        self.assertIn(second["url"].encode(), after.data)
+        self.assertNotIn(b"<news:news>", after.data)
+        cached = self.render([edited], expiry, headers={"If-None-Match": after.headers["ETag"]})
+        self.assertEqual(cached.status_code, 304)
+
+    def test_unavailable_sitemap_does_not_validate_a_cached_success(self):
+        with patch.object(news, "_load_local_items", side_effect=ValueError()), \
+             patch.object(news, "_load_remote_items", side_effect=ValueError()):
+            response = app.app.test_client().get("/news-sitemap.xml", headers={"If-None-Match": "*"})
+        self.assertEqual(response.status_code, 503)
+        self.assertEqual(response.headers["Cache-Control"], "no-store")
+        self.assertNotIn("ETag", response.headers)
 
     def test_exact_48h_boundary_is_not_news_but_one_second_inside_is(self):
         instant = datetime(2026, 10, 6, 12, tzinfo=timezone.utc)

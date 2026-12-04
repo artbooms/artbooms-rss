@@ -15,7 +15,7 @@ from article_processor import CACHE_PATH, generate_items
 from cache_safety import atomic_write, atomic_json, cache_entries, cache_transaction, merge_cache
 from cache_safety import with_editorial_authors
 from editorial_taxonomy import categories_for
-from news_sitemap import news_sitemap_view
+from news_sitemap import NEWS_SITEMAP_URL, news_sitemap_view
 from news_sitemap_websub import notify_news_sitemap_topic
 from news_sitemap_retry import PendingNewsNotifications
 from rss_generator import build_rss
@@ -368,6 +368,14 @@ def home():
 @app.route("/news-sitemap.xml")
 def news_sitemap():
     return news_sitemap_view()
+
+
+@app.route("/robots.txt")
+def robots_txt():
+    return Response(
+        f"User-agent: *\nDisallow:\n\nSitemap: {NEWS_SITEMAP_URL}\n",
+        mimetype="text/plain",
+    )
 
 
 @app.route("/wake")
