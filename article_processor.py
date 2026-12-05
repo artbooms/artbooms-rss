@@ -13,8 +13,9 @@ from article_parser import (
 )
 from cache_safety import (
     HASH_FIELDS, valid_article, preserve_optional, article_hash,
-    merge_cache, cache_transaction, normalize, atomic_json, with_editorial_author,
+    merge_cache, cache_transaction, normalize, atomic_json, with_editorial_author, parsed_time,
 )
+from news_sitemap_retry import NEWS_SECONDS
 
 logger = logging.getLogger("article_processor")
 ARCHIVE_URL = os.environ.get("ARCHIVE_URL", "https://www.artbooms.com/archivio-completo")
@@ -124,7 +125,7 @@ def _process_one(url, existing_item=None, session=None):
     return item, True
 
 
-def generate_items(force=False):
+def generate_items(force=False, *, on_new_publication=None):
     # Network work runs outside the write lock. Merge against the latest file
     # at save time so a concurrent valid correction cannot be blindly replaced.
     with cache_transaction(CACHE_PATH):
@@ -161,11 +162,20 @@ def generate_items(force=False):
         else:
             batch = links[cursor:min(cursor + MAX_BATCH, len(links))]
         changed_items = []
-        for url in batch:
-            item, changed = _process_one(url, items.get(url), session)
+        for index, url in enumerate(batch):
+            previous = items.get(url)
+            item, changed = _process_one(url, previous, session)
             if changed and item is not None:
                 items[item["url"]] = item
                 changed_items.append(item)
+                # Expose an accepted new story before the next network fetch.
+                # A partial merge leaves the scan cursor for the final commit.
+                if on_new_publication is not None and index + 1 < len(batch) and not valid_article(previous):
+                    age = (datetime.now(timezone.utc) - parsed_time(item["published"])).total_seconds()
+                    if 0 <= age < NEWS_SECONDS:
+                        saved = _save_cache({"items": {item["url"]: item}})
+                        if saved["items"].get(item["url"]) == item:
+                            on_new_publication(item)
             time.sleep(REQUEST_DELAY)
         if not missing:
             cache["cursor"] = (cursor + len(batch)) % len(links)

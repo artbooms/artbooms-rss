@@ -179,13 +179,25 @@ def rebuild_feed():
         return False
 
 
-def _update_once(news_urls=None):
+def _update_once(news_urls=None, *, notify_early=False):
     if not _update_lock.acquire(blocking=False):
         return False, False
     changed, rebuilt = False, False
+    observed_early = set()
+
+    def publish_new(item):
+        nonlocal rebuilt
+        rebuilt = rebuild_feed() or rebuilt
+        _notify_websub()
+        # The XML dispatcher independently checks the published RSS GUIDs and
+        # the public sitemap. Keep its bounded retry even if rebuilding failed.
+        url = item["url"]
+        if _notify_news_sitemap([url], True, saved_items={url: item}):
+            observed_early.add(url)
+
     try:
         try:
-            items, _ = generate_items()
+            items, _ = generate_items(on_new_publication=publish_new if notify_early else None)
             changed = bool(items)
             # Optional output for the independent sitemap-topic notification.
             # Keep the original two-value return contract for existing callers/tests.
@@ -193,9 +205,10 @@ def _update_once(news_urls=None):
                 news_urls.extend(
                     item["url"] for item in items
                     if isinstance(item, dict) and isinstance(item.get("url"), str)
+                    and item["url"] not in observed_early
                 )
         finally:
-            rebuilt = rebuild_feed()
+            rebuilt = rebuild_feed() or rebuilt
     finally:
         _update_lock.release()
     return changed, rebuilt
@@ -214,28 +227,31 @@ def _notify_websub():
         logger.exception("WebSub non disponibile; feed conservato")
 
 
-def _notify_news_sitemap(news_urls, feed_ready):
+def _notify_news_sitemap(news_urls, feed_ready, *, saved_items=None):
     # Google documents WebSub discovery for RSS/Atom, not XML sitemaps.
     # Preserve the existing low-cost experiment; allow an explicit opt-out.
     # Never ping unchanged news on deploy.
     if os.environ.get("NEWS_SITEMAP_WEBSUB_ENABLED", "1") != "1":
         _news_publication_queue.clear()
-        return
+        return True
     try:
         now, monotonic = time.time(), time.monotonic()
         if news_urls:
-            with open(CACHE_PATH, encoding="utf-8") as handle:
-                items = _cache_entries(json.load(handle))
-            _news_publication_queue.observe(news_urls, items, now=now, monotonic=monotonic)
+            if saved_items is None:
+                with open(CACHE_PATH, encoding="utf-8") as handle:
+                    saved_items = _cache_entries(json.load(handle))
+            _news_publication_queue.observe(news_urls, saved_items, now=now, monotonic=monotonic)
         if not _news_publication_queue.pending or (news_urls and not feed_ready):
-            return
+            return True
         snapshot = _load_snapshot()
         if snapshot is None:
-            return
+            return True
         ready = {item.findtext("guid") for item in ET.fromstring(snapshot[1]).findall("./channel/item")}
         _news_publication_queue.dispatch(notify_news_sitemap_topic, ready, now=now, monotonic=monotonic)
+        return True
     except Exception:
         logger.exception("News sitemap WebSub: errore isolato; RSS conservato")
+        return False
 
 
 def background_populator():
@@ -266,7 +282,7 @@ def background_populator():
                         wake_token = token
                         news_urls, news_feed_ready = [], False
                         try:
-                            changed, rebuilt = _update_once(news_urls)
+                            changed, rebuilt = _update_once(news_urls, notify_early=True)
                             news_feed_ready = changed and rebuilt
                         except Exception:
                             logger.exception("Ciclo popolatore fallito; riprovo al ciclo successivo")

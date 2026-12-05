@@ -108,14 +108,14 @@ class WebSubApplicationTests(unittest.TestCase):
         content = self.public_override if self.public_override is not None else result.data
         return Mock(status_code=200, content=content, headers={})
 
-    def ingest(self, news_urls=None):
+    def ingest(self, news_urls=None, *, notify_early=False):
         def parse(url, session=None):
             self.assertIn(url, (self.old["url"], self.new["url"]))
             return copy.deepcopy(self.new if url == self.new["url"] else self.old)
         with patch.object(processor, "_scan_archive", return_value=[self.old["url"], self.new["url"]]), \
              patch.object(processor, "parse_article", side_effect=parse), \
              patch.object(processor.time, "sleep"):
-            return app._update_once(news_urls)
+            return app._update_once(news_urls, notify_early=notify_early)
 
     def news_publication_context(self):
         self.now = datetime.now(timezone.utc).timestamp()
@@ -153,6 +153,59 @@ class WebSubApplicationTests(unittest.TestCase):
         topics = [call.kwargs["data"]["hub.url"] for call in self.hub.call_args_list]
         self.assertEqual(topics.count(websub.FEED_SELF_URL), 1)
         self.assertEqual(topics.count(news_sitemap.NEWS_SITEMAP_URL), 2)
+
+    def test_new_story_is_published_before_archive_maintenance(self):
+        self.news_publication_context()
+        new_url, old_url = self.new["url"], self.old["url"]
+        before_maintenance = {}
+
+        def topics():
+            return [call.kwargs["data"]["hub.url"] for call in self.hub.call_args_list]
+
+        def parse(url, session=None):
+            if url == new_url:
+                return copy.deepcopy(self.new)
+            before_maintenance["topics"] = topics()
+            before_maintenance["rss"] = self.client.get("/rss").data
+            before_maintenance["sitemap"] = self.client.get("/news-sitemap.xml").data
+            return copy.deepcopy(self.old)
+
+        # Stop the real leader after one cycle. The old page's GET observes
+        # what another reader could see while that network request is running.
+        stop = app.threading.Event()
+        with patch.object(app, "_stop", stop), \
+             patch.object(stop, "wait", side_effect=lambda timeout: stop.set()), \
+             patch.object(app, "LEADER_PATH", str(self.cache_path) + ".leader"), \
+             patch.object(app, "WAKE_PATH", str(self.cache_path) + ".wake"), \
+             patch.object(processor, "_scan_archive", return_value=[old_url, new_url]), \
+             patch.object(processor, "parse_article", side_effect=parse), \
+             patch.object(processor.time, "sleep"):
+            app.background_populator()
+
+        self.assertIn(new_url.encode(), before_maintenance["sitemap"])
+        self.assertIn(b"<news:news>", before_maintenance["sitemap"])
+        self.assertIn(new_url.encode(), before_maintenance["rss"])
+        self.assertIn(old_url.encode(), before_maintenance["rss"])
+        self.assertCountEqual(before_maintenance["topics"],
+                              [websub.FEED_SELF_URL, news_sitemap.NEWS_SITEMAP_URL])
+        self.assertEqual(topics(), before_maintenance["topics"])
+        self.assertEqual(app._news_publication_queue.pending, {})
+
+    def test_early_notice_retries_only_the_failed_sitemap_topic(self):
+        self.news_publication_context()
+        self.hub.side_effect = [Mock(status_code=status, headers={}) for status in (204, 503, 204)]
+        urls = []
+        self.assertEqual(self.ingest(urls, notify_early=True), (True, True))
+        self.assertEqual(urls, [])
+        self.assertIn(self.new["url"], app._news_publication_queue.pending)
+        app._notify_websub()
+        app._notify_news_sitemap(urls, True)
+        self.assertEqual(self.hub.call_count, 2)
+        self.tick += 120
+        app._notify_news_sitemap([], False)
+        self.assertEqual(app._news_publication_queue.pending, {})
+        self.assertEqual([c.kwargs["data"]["hub.url"] for c in self.hub.call_args_list],
+                         [websub.FEED_SELF_URL, news_sitemap.NEWS_SITEMAP_URL, news_sitemap.NEWS_SITEMAP_URL])
 
     def test_xml_notice_survives_initial_feed_build_failure_until_rss_is_ready(self):
         self.news_publication_context()
