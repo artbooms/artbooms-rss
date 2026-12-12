@@ -12,7 +12,7 @@ import tempfile
 import types
 import unittest
 from datetime import datetime, timedelta, timezone
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -99,6 +99,65 @@ class HttpReviewTests(unittest.TestCase):
         self.assertEqual(response.headers["ETag"], first.headers["ETag"])
         self.assertEqual(self.feed.read_bytes(), first.data)
 
+    def test_bad_cache_exposes_archival_fallback_and_rejects_recent_revalidation(self):
+        first = self.client.get("/rss")
+        recent = self.client.get("/rss-recent")
+        self.cache.write_text("{", encoding="utf-8")
+        history = self.client.get("/rss", headers={"If-None-Match": first.headers["ETag"]})
+        self.assertEqual(history.status_code, 200)
+        self.assertEqual(history.data, first.data)
+        self.assertEqual(history.headers["X-Artbooms-Feed-State"], "stale")
+        self.assertEqual(history.headers["Cache-Control"], "no-store")
+        self.assertNotIn("ETag", history.headers)
+        unavailable = self.client.get("/rss-recent", headers={"If-None-Match": recent.headers["ETag"]})
+        self.assertEqual(unavailable.status_code, 503)
+        self.assertNotIn("ETag", unavailable.headers)
+
+    def test_recent_feed_is_ordered_limited_and_explicitly_discoverable(self):
+        instant = datetime(2026, 10, 2, tzinfo=timezone.utc)
+        items = [dict(ITEM, url=f'{ITEM["url"]}-{index}',
+                      published=(instant + timedelta(minutes=index)).isoformat())
+                 for index in range(app.RECENT_FEED_ITEMS + 4)]
+        cs.atomic_json(self.cache, cache(*items))
+        history, recent = self.client.get("/rss"), self.client.get("/rss-recent")
+        self.assertLess(len(recent.data), len(history.data))
+        root = ET.fromstring(recent.data)
+        self.assertEqual(root.findtext("./channel/title"), "ARTBOOMS")
+        self.assertEqual([link.attrib for link in root.findall("./channel/{http://www.w3.org/2005/Atom}link")],
+                         [{"href": app.RECENT_FEED_URL, "rel": "self", "type": "application/rss+xml"}])
+        self.assertEqual([guid.text for guid in root.findall("./channel/item/guid")],
+                         [item["url"] for item in reversed(items[-app.RECENT_FEED_ITEMS:])])
+        self.assertIsNotNone(root.find("./channel/item/{http://purl.org/dc/terms/}modified"))
+        tag = recent.headers["ETag"]
+        self.assertEqual(self.client.get("/rss-recent", headers={"If-None-Match": tag}).status_code, 304)
+        self.assertEqual(self.client.head("/rss-recent").headers["ETag"], tag)
+        self.assertIn(f'href="{app.RECENT_FEED_URL}"'.encode(), self.client.get("/").data)
+        cs.atomic_json(self.cache, cache(*items, dict(items[-1], title="Aggiornamento")))
+        updated = self.client.get("/rss-recent", headers={"If-None-Match": tag})
+        self.assertEqual(updated.status_code, 200)
+        self.assertIn(b"Aggiornamento", updated.data)
+
+    def test_expired_discovery_cannot_revalidate_recent_endpoints(self):
+        with patch.object(app, "_worker_started_at", 1.0), patch.object(app.time, "time", return_value=2000):
+            cs.atomic_json(app._discovery_path(), {"at": 1000, "partial": False})
+            for path in ("/rss-recent", "/news-sitemap.xml"):
+                response = self.client.get(path, headers={"If-None-Match": "*"})
+                self.assertEqual(response.status_code, 503)
+                self.assertNotIn("ETag", response.headers)
+                self.assertEqual(response.headers["Cache-Control"], "no-store")
+            self.assertEqual(self.client.get("/healthz").headers["X-Artbooms-Discovery"], "stale")
+            self.assertEqual(self.client.get("/rss").status_code, 200)
+
+    def test_partial_discovery_preserves_available_content_and_reports_status(self):
+        with patch.object(app, "_worker_started_at", 1.0), patch.object(app.time, "time", return_value=2000), \
+             patch.object(app, "generate_recent_items", side_effect=app.RecentMetadataIncomplete("fixture")):
+            app._discover_recent()
+            recent = self.client.get("/rss-recent")
+            self.assertEqual(recent.status_code, 200)
+            self.assertIn(ITEM["url"].encode(), recent.data)
+            self.assertEqual(recent.headers["X-Artbooms-Discovery"], "partial")
+            self.assertEqual(self.client.get("/healthz").headers["X-Artbooms-Discovery"], "partial")
+
     def test_no_cache_and_no_xml_fail_startup_and_return_retryable_503(self):
         self.cache.unlink()
         with self.assertRaises(RuntimeError): app.start_worker()
@@ -120,6 +179,17 @@ class HttpReviewTests(unittest.TestCase):
             self.assertIn("must-revalidate", response.headers["Cache-Control"])
         finally:
             response.close()
+
+    def test_bootstrap_preserves_github_editorial_correction_and_render_only_article(self):
+        render_only = dict(ITEM, url=ITEM["url"] + "-new")
+        cs.atomic_json(self.cache, cache(ITEM, render_only))
+        manual = dict(ITEM, title="Correzione editoriale GitHub")
+        with patch.dict(os.environ, {"CACHE_BOOTSTRAP_REMOTE": "1"}), \
+             patch.object(app.requests, "get", return_value=Mock(json=lambda: cache(manual))):
+            app.bootstrap_cache()
+        stored = json.loads(self.cache.read_text(encoding="utf-8"))["items"]
+        self.assertEqual(stored[ITEM["url"]]["title"], manual["title"])
+        self.assertIn(render_only["url"], stored)
 
     def test_news_route_uses_fresh_local_cache_before_github_persistence(self):
         fresh = dict(ITEM, published=(datetime.now(timezone.utc) - timedelta(minutes=5)).isoformat())

@@ -22,6 +22,7 @@ DAYS_WINDOW = 2
 
 SITE_NAME = "ARTBOOMS"
 LANG = "it"
+ARTICLE_URL_PREFIX = "https://www.artbooms.com/blog/"
 NEWS_SITEMAP_URL = "https://rss.artbooms.com/news-sitemap.xml"
 NEWS_SITEMAP_HUB = "https://pubsubhubbub.appspot.com/"
 
@@ -35,19 +36,25 @@ def _escape_xml(s: str) -> str:
     )
 
 
-def _xml_response(xml: str) -> Response:
+def _xml_response(xml: str, *, source: str = "local") -> Response:
     resp = Response(xml, mimetype="application/xml")
     # WebSub permits HTTP resources other than feeds; discovery is via Link.
     # Google hub support for a sitemap XML topic is not guaranteed.
     resp.headers.add("Link", f'<{NEWS_SITEMAP_URL}>; rel="self"')
     if os.environ.get("NEWS_SITEMAP_WEBSUB_ENABLED", "1") == "1":
         resp.headers.add("Link", f'<{NEWS_SITEMAP_HUB}>; rel="hub"')
-    resp.headers["Cache-Control"] = "no-cache, max-age=0, must-revalidate"
+    resp.headers["X-Artbooms-Cache-Source"] = source
     resp.headers["Pragma"] = "no-cache"
     resp.headers["Expires"] = "0"
     resp.headers["Access-Control-Allow-Origin"] = "*"
     resp.headers["Access-Control-Allow-Methods"] = "GET, OPTIONS"
     resp.headers["Access-Control-Allow-Headers"] = "Content-Type"
+    if source == "github":
+        # The persisted snapshot can lag live ingestion. Never validate it as
+        # the current representation or let an intermediary cache the recovery.
+        resp.headers["Cache-Control"] = "no-store"
+        return resp
+    resp.headers["Cache-Control"] = "no-cache, max-age=0, must-revalidate"
     # Hash the finished XML so publication, edits and 48-hour expiry are visible.
     # A weak tag also identifies equivalent compressed representations.
     resp.add_etag(weak=True)
@@ -69,32 +76,33 @@ def _load_local_items():
 
 
 def _load_remote_items():
-    response = requests.get(NEWS_CACHE_URL, headers={"User-Agent": USER_AGENT}, timeout=15)
+    response = requests.get(NEWS_CACHE_URL, headers={"User-Agent": USER_AGENT, "Cache-Control": "no-cache"}, timeout=15)
     response.raise_for_status()
     return _cache_items(response.json())
 
 
-def news_sitemap_view():
-    """
-    Genera la News Sitemap dalla cache locale, con recupero da GitHub.
+def _unavailable_response():
+    response = Response("Sitemap temporaneamente non disponibile", status=503, mimetype="text/plain")
+    response.headers["Retry-After"] = "120"
+    response.headers["Cache-Control"] = "no-store"
+    return response
 
-    - Usa solo i campi: url, title, published
-    - Finestra temporale: ultimi DAYS_WINDOW giorni
-    - news:title = "<titolo>"
-    """
-    loaders = (_load_local_items, _load_remote_items) if LOCAL_FIRST else (_load_remote_items, _load_local_items)
+
+def news_sitemap_view(*, recent_health=None):
+    """Publish the last 48 hours from live articles or a marked GitHub fallback."""
+    if recent_health is False:
+        return _unavailable_response()
+
+    sources = (("local", _load_local_items), ("github", _load_remote_items))
     items = None
-    for load in loaders:
+    for source, load in (sources if LOCAL_FIRST else reversed(sources)):
         try:
             items = load()
             break
         except Exception as exc:
-            logging.warning("News sitemap, sorgente %s non disponibile: %s", getattr(load, "__name__", "cache"), exc)
+            logging.warning("News sitemap, sorgente %s non disponibile: %s", source, exc)
     if items is None:
-        response = Response("Sitemap temporaneamente non disponibile", status=503, mimetype="text/plain")
-        response.headers["Retry-After"] = "300"
-        response.headers["Cache-Control"] = "no-store"
-        return response
+        return _unavailable_response()
 
     now = datetime.datetime.utcnow().replace(tzinfo=datetime.timezone.utc)
     window = datetime.timedelta(days=DAYS_WINDOW)
@@ -105,15 +113,18 @@ def news_sitemap_view():
         if not isinstance(it, dict):
             continue
 
-        url = (it.get("url") or "").strip()
-        title = (it.get("title") or "").strip()
-        pub_str = (it.get("published") or "").strip()
+        url = it.get("url")
+        title = xml_text(it.get("title")).strip()
+        pub_str = it.get("published")
 
-        if not url or not title or not pub_str:
+        if (not isinstance(url, str) or not url.startswith(ARTICLE_URL_PREFIX)
+                or url == ARTICLE_URL_PREFIX or "?" in url or "#" in url
+                or xml_text(url) != url or any(character.isspace() for character in url)
+                or not title or not isinstance(pub_str, str)):
             continue
 
         try:
-            pub_dt = datetime.datetime.fromisoformat(pub_str.replace("Z", "+00:00"))
+            pub_dt = datetime.datetime.fromisoformat(pub_str.strip().replace("Z", "+00:00"))
         except ValueError:
             continue
 
@@ -123,7 +134,7 @@ def news_sitemap_view():
         if pub_dt > now:
             continue
 
-        if newest is None or pub_dt > newest[0]:
+        if newest is None or pub_dt > newest[0] or (pub_dt == newest[0] and url < newest[1]):
             newest = (pub_dt, url)
 
         if now - pub_dt >= window:
@@ -169,4 +180,4 @@ def news_sitemap_view():
         parts.append("  </url>")
 
     parts.append("</urlset>")
-    return _xml_response("\n".join(parts))
+    return _xml_response("\n".join(parts), source=source)

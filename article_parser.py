@@ -44,7 +44,7 @@ def _parse_date(s: str):
     return None
 
 
-def fetch_html(url, session=None, timeout=20):
+def fetch_html(url, session=None, timeout=20, *, maximum_age=None):
     s = session or requests.Session()
     headers = {
         "User-Agent": (
@@ -55,6 +55,9 @@ def fetch_html(url, session=None, timeout=20):
     }
     r = s.get(url, headers=headers, timeout=timeout)
     r.raise_for_status()
+    age = r.headers.get("Age", "")
+    if maximum_age is not None and age.isdecimal() and int(age) > maximum_age:
+        raise ValueError(f"Risposta Squarespace in cache da {age}s: {urlsplit(url).path}")
     return r.text
 
 
@@ -68,28 +71,32 @@ def _first_meta(soup, attrs_list):
     return None
 
 
+def _article_url(href, base_url):
+    expected_host = urlsplit(base_url).hostname
+    try:
+        parts = urlsplit(urljoin(base_url, href.strip()))
+        if (parts.scheme not in ("http", "https")
+                or parts.hostname != expected_host
+                or parts.username or parts.password
+                or parts.port not in (None, 80, 443)
+                or parts.query or parts.fragment):
+            return None
+        path = parts.path.rstrip("/")
+        if (not path.startswith("/blog/")
+                or "/tag/" in path or "/category/" in path):
+            return None
+        return urlunsplit(("https", expected_host, path, "", ""))
+    except (AttributeError, ValueError, TypeError):
+        return None
+
+
 def extract_recent_article_links_from_blog_html(html: str, base_url: str):
     """Read only native collection headings, newest first; never body links."""
     soup = BeautifulSoup(html, "lxml")
-    expected_host = urlsplit(base_url).hostname
     links, seen = [], set()
     for tag in soup.select("article h1.entry-title a[href]"):
-        try:
-            parts = urlsplit(urljoin(base_url, tag["href"].strip()))
-            if (parts.scheme not in ("http", "https")
-                    or parts.hostname != expected_host
-                    or parts.username or parts.password
-                    or parts.port not in (None, 80, 443)
-                    or parts.query or parts.fragment):
-                continue
-            path = parts.path.rstrip("/")
-            if (not path.startswith("/blog/") or path == "/blog"
-                    or "/tag/" in path or "/category/" in path):
-                continue
-            url = urlunsplit(("https", expected_host, path, "", ""))
-        except (ValueError, TypeError):
-            continue
-        if url not in seen:
+        url = _article_url(tag["href"], base_url)
+        if url is not None and url not in seen:
             seen.add(url)
             links.append(url)
     return links
@@ -125,13 +132,8 @@ def extract_article_links_from_archive_html(html: str, base_url: str):
         if not dt:
             continue
 
-        href = link_tag["href"].strip()
-        abs_url = urljoin(base_url, href)
-        if "/blog/" not in abs_url or "/tag/" in abs_url or "?" in abs_url:
-            continue
-
-        abs_url = abs_url.replace("http://", "https://").rstrip("/")
-        if abs_url in seen:
+        abs_url = _article_url(link_tag["href"], base_url)
+        if abs_url is None or abs_url in seen:
             continue
         seen.add(abs_url)
 
@@ -152,6 +154,18 @@ def extract_article_links_from_archive_html(html: str, base_url: str):
     else:
         logger.warning("Nessun articolo trovato nell’archivio.")
     return links
+
+
+def _parse_metadata_date(value):
+    # Archive labels are human-readable. Article metadata must supply its own
+    # date and time so an incomplete value cannot become today's publication.
+    if not value or not re.match(r"^\d{4}-\d{2}-\d{2}[Tt ]\d{2}:\d{2}", value):
+        return None
+    try:
+        instant = dateparser.isoparse(value)
+        return instant if instant.tzinfo else instant.replace(tzinfo=SITE_TIMEZONE)
+    except (ValueError, OverflowError):
+        return None
 
 
 # ---------------------------------------------------------------
@@ -177,7 +191,9 @@ def parse_article(url, html=None, session=None):
     title = headline.get_text(" ", strip=True) if headline else None
     if not title:
         title = _first_meta(soup, [{"itemprop": "headline"}, {"itemprop": "name"}])
-    canonical   = _first_meta(soup, [{"itemprop": "url"}])
+    canonical = soup.find("link", rel="canonical", href=True)
+    canonical_url = (canonical["href"] if canonical is not None
+                     else _first_meta(soup, [{"itemprop": "url"}]))
     description = _first_meta(soup, [{"itemprop": "description"}])
     thumbnail   = _first_meta(soup, [{"itemprop": "thumbnailUrl"}])  # preferito
     author      = _first_meta(soup, [{"itemprop": "author"}])
@@ -194,24 +210,14 @@ def parse_article(url, html=None, session=None):
             if link_img and link_img.get("href"):
                 thumbnail = link_img["href"].strip()
 
-    # fallback canonical se manca
-    if not canonical:
-        link_tag = soup.find("link", rel="canonical")
-        if link_tag and link_tag.get("href"):
-            canonical = link_tag["href"].strip()
-
-    # normalizza https
-    if canonical:
-        canonical = canonical.replace("http://", "https://").rstrip("/")
-    else:
-        canonical = url.replace("http://", "https://").rstrip("/")
+    canonical = _article_url(canonical_url or url, url)
 
     # normalizza immagine
     image_url = thumbnail.replace("http://", "https://") if thumbnail else None
 
     # date
-    pub_dt = _parse_date(published)
-    mod_dt = _parse_date(modified) or pub_dt
+    pub_dt = _parse_metadata_date(published)
+    mod_dt = _parse_metadata_date(modified)
     # Keep the real modification date; published alone controls feed order
     # and the 48-hour News window, so an edit never republishes an old URL.
 

@@ -35,6 +35,9 @@ def build_rss(items: list, meta: dict):
     feed_title = escape(xml_text(meta.get("title", "ARTBOOMS – Archivio completo")))
     feed_description = escape(xml_text(meta.get("description", "Tutti gli articoli di Artbooms")))
     feed_language = escape(xml_text(meta.get("language", "it-IT")))
+    self_url = escape(meta.get("self") or "https://rss.artbooms.com/rss", {'"': "&quot;"})
+    hub_url = meta.get("hub", WEBSUB_HUB_URL)
+    hub_link = f'<atom:link href="{hub_url}" rel="hub" />\n' if hub_url else ""
     build_time = meta.get("build_time") or datetime.now(timezone.utc)
     build_time_rfc = format_datetime(build_time)
 
@@ -117,8 +120,8 @@ def build_rss(items: list, meta: dict):
         f"<link>https://www.artbooms.com</link>\n"
         f"<description>{feed_description}</description>\n"
         f"<language>{feed_language}</language>\n"
-        f"<atom:link href=\"https://rss.artbooms.com/rss\" rel=\"self\" type=\"application/rss+xml\" />\n"
-        f"<atom:link href=\"{WEBSUB_HUB_URL}\" rel=\"hub\" />\n"
+        f"<atom:link href=\"{self_url}\" rel=\"self\" type=\"application/rss+xml\" />\n"
+        f"{hub_link}"
         f"<lastBuildDate>{build_time_rfc}</lastBuildDate>\n"
         f"{body}\n"
         "</channel>\n"

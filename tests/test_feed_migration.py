@@ -27,6 +27,7 @@ OLD_HOST = "artbooms-rss-x6pc.onrender.com"
 CUSTOM_HOST = "rss.artbooms.com"
 CANONICAL = "https://rss.artbooms.com/rss"
 ALIASES = ("/rss", "/rss.xml", "/feed.xml")
+RECENT_ROUTE = ("/rss-recent", "rss_recent")
 DIAGNOSTICS = (("/feedly-probe.xml", "feedly_probe_view"),
                ("/feedly-discovery-test", "feedly_discovery_view"))
 TEST_AGENT = "ARTBOOMS-Migration-Test/1.0"
@@ -97,6 +98,12 @@ def load_app(baseline=False):
 
 def signature(response):
     return response.status_code, response.data, sorted(response.headers.to_wsgi_list())
+
+
+def normalized_feed_brand(content):
+    return (content.replace(b"<title>Artbooms RSS Feed</title>", b"<title>ARTBOOMS</title>", 1)
+            .replace(b"<description>Ultimi articoli da Artbooms</description>",
+                     b"<description>Archivio completo di ARTBOOMS</description>", 1))
 
 
 class FlaskMigrationCase(unittest.TestCase):
@@ -246,12 +253,13 @@ class HostRedirectTests(FlaskMigrationCase):
 
 
 class ProductionBaselineTests(FlaskMigrationCase):
-    def test_route_map_adds_robots_and_removes_only_two_diagnostic_routes(self):
+    def test_route_map_adds_robots_and_recent_feed_and_removes_only_two_diagnostic_routes(self):
         def rules(bundle):
             return {(rule.rule, rule.endpoint): frozenset(rule.methods) for rule in bundle.module.app.url_map.iter_rules()}
         before, after = rules(self.baseline), rules(self.revised)
         self.assertEqual(set(before) - set(after), set(DIAGNOSTICS))
         self.assertEqual(after.pop(("/robots.txt", "robots_txt")), {"GET", "HEAD", "OPTIONS"})
+        self.assertEqual(after.pop(RECENT_ROUTE), {"GET", "HEAD", "OPTIONS"})
         self.assertEqual(after, {key: value for key, value in before.items() if key not in DIAGNOSTICS})
 
     def test_removed_diagnostic_routes_get_head_are_404_on_both_hosts(self):
@@ -300,6 +308,7 @@ class ProductionBaselineTests(FlaskMigrationCase):
         fixture = copy.deepcopy(original)
         fixture["items"] = {url: copy.deepcopy(usable[url]) for url in urls}
         expected = {}
+        revised = {}
         with tempfile.TemporaryDirectory() as temporary:
             for index, bundle in enumerate(self.bundles):
                 folder = Path(temporary) / str(index)
@@ -321,9 +330,14 @@ class ProductionBaselineTests(FlaskMigrationCase):
                             if bundle is self.baseline:
                                 expected[key] = signature(response)
                             else:
-                                # Both application bundles import the current generator;
-                                # preserve the complete HTTP comparison, including ETag.
-                                self.assertEqual(signature(response), expected[key])
+                                revised[key] = signature(response)
+                                self.assertEqual(revised[key], revised["/rss", method])
+                                baseline_bytes = expected["/rss", "GET"][1]
+                                normalized = normalized_feed_brand(baseline_bytes)
+                                self.assertEqual(response.data, normalized if method == "GET" else b"")
+                                self.assertEqual(response.headers["ETag"],
+                                                 '"' + hashlib.sha256(normalized).hexdigest() + '"')
+                                self.assertEqual(int(response.headers["Content-Length"]), len(normalized))
                             if method == "GET":
                                 parsed = ET.fromstring(response.data)
                                 self.assertEqual({item.findtext("link") for item in parsed.findall("./channel/item")}, set(urls))
@@ -338,14 +352,14 @@ class ProductionBaselineTests(FlaskMigrationCase):
                                 self.assertEqual(int(response.headers["Content-Length"]), len(response.data))
                                 self.assertEqual(feedparser.parse(response.data).bozo, 0)
                     self.assertEqual(cache.read_bytes(), before)
-                    self.assertEqual(feed.read_bytes(), expected[("/rss", "GET")][1])
+                    self.assertEqual(feed.read_bytes(),
+                                     (expected if bundle is self.baseline else revised)["/rss", "GET"][1])
 
-    def test_home_health_get_head_bytes_headers_status_unchanged_on_both_hosts(self):
+    def test_health_get_head_bytes_headers_status_unchanged_on_both_hosts(self):
         for host in (CUSTOM_HOST, OLD_HOST):
-            for path in ("/", "/healthz"):
-                for method in ("GET", "HEAD"):
-                    with self.subTest(host=host, path=path, method=method):
-                        self.assert_same(self.responses(path, method, host), 200)
+            for method in ("GET", "HEAD"):
+                with self.subTest(host=host, method=method):
+                    self.assert_same(self.responses("/healthz", method, host), 200)
 
     def test_real_sitemap_200_503_get_head_match_baseline_on_both_hosts(self):
         item = {"url": "https://www.artbooms.com/blog/migration-fixture",

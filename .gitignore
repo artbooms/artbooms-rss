@@ -4,6 +4,7 @@ feed.xml
 *.lock
 *.wake
 *.websub.json
+*.discovery.json
 .artbooms-*
 __pycache__/
 *.py[cod]

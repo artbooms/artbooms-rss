@@ -46,10 +46,20 @@ class ParserSignals(unittest.TestCase):
         self.assertEqual(_parse_date("2026-10-23T09:02:00").isoformat(), "2026-10-23T09:02:00+02:00")
         self.assertEqual(_parse_date("2026-11-23T09:02:00").isoformat(), "2026-11-23T09:02:00+01:00")
 
-    def test_missing_modified_uses_publication_without_inventing_now(self):
+    def test_missing_modified_is_distinguishable_from_publication(self):
         html = HTML.replace('<meta itemprop="dateModified" content="2026-10-22T22:48:50+0200">', "")
         item = parse_article(URL, html=html)
-        self.assertEqual(item["modified"], item["published"])
+        self.assertIsNone(item["modified"])
+
+    def test_incomplete_metadata_does_not_invent_publication_time(self):
+        for value in ("2026-10-21", "Oct 21", "2026-10-21Tbad"):
+            with self.subTest(value=value):
+                html = HTML.replace("2026-10-21T10:50:00+0200", value)
+                self.assertIsNone(parse_article(URL, html=html)["published"])
+
+    def test_server_rendered_canonical_wins_over_inconsistent_microdata(self):
+        html = HTML.replace("</head>", '<meta itemprop="url" content="/blog/wrong"></head>')
+        self.assertEqual(parse_article(URL, html=html)["url"], URL)
 
 
 class AuditSignals(unittest.TestCase):

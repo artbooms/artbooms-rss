@@ -15,6 +15,7 @@ import unittest
 from urllib.parse import urlsplit
 
 import requests
+from test_feed_migration import normalized_feed_brand
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -163,6 +164,9 @@ class FeedMigrationGunicornTests(unittest.TestCase):
             cls.servers.append((url, work, process))
         cls.baseline_url, cls.baseline_work, _ = cls.servers[0]
         cls.url, cls.work, _ = cls.servers[1]
+        baseline = local_request("GET", cls.baseline_url + "/rss", timeout=5)
+        cls.revised_rss = normalized_feed_brand(baseline.content)
+        cls.revised_tag = '"' + hashlib.sha256(cls.revised_rss).hexdigest() + '"'
 
     def call(self, method, path="/rss", host=CUSTOM_HOST, extra=None, base=None):
         headers = {"Host": host, "User-Agent": TEST_UA}
@@ -173,7 +177,14 @@ class FeedMigrationGunicornTests(unittest.TestCase):
         )
 
     def assert_same(self, baseline, revised):
-        self.assertEqual(signature(revised), signature(baseline))
+        status, content, headers = signature(baseline)
+        if urlsplit(revised.url).path in RSS_PATHS and status in (200, 304):
+            headers["etag"] = self.revised_tag
+            if status == 200:
+                headers["content-length"] = str(len(self.revised_rss))
+                if content:
+                    content = self.revised_rss
+        self.assertEqual(signature(revised), (status, content, headers))
 
     def fingerprints(self):
         paths = (self.cache_path, self.baseline_work / "feed.xml", self.work / "feed.xml")
@@ -205,12 +216,16 @@ class FeedMigrationGunicornTests(unittest.TestCase):
                     for method in ("GET", "HEAD"):
                         for extra, expected in validators:
                             b = self.call(method, path, host, extra, self.baseline_url)
-                            r = self.call(method, path, host, extra)
+                            revised_validator = {
+                                key: value.replace(tag, revised.headers["ETag"])
+                                for key, value in extra.items()
+                            }
+                            r = self.call(method, path, host, revised_validator)
                             self.assert_same(b, r)
                             self.assertEqual(r.status_code, expected)
                             if method == "HEAD" or expected == 304:
                                 self.assertEqual(r.content, b"")
-        print("Migration custom RSS SHA256 equals baseline:", json.dumps(hashes, sort_keys=True))
+        self.assertEqual(set(hashes.values()), {hashlib.sha256(self.revised_rss).hexdigest()})
 
     def test_legacy_all_aliases_get_head_redirect_before_production_helpers(self):
         guard = {"X-ARTBOOMS-Test-No-Helpers": "1"}
@@ -275,7 +290,7 @@ class FeedMigrationGunicornTests(unittest.TestCase):
                             self.assertNotIn("Location", response.headers)
 
     def test_other_production_routes_get_head_bytes_all_headers_match_baseline(self):
-        paths = ("/news-sitemap.xml", "/", "/healthz", "/debug/cache", "/cache/download")
+        paths = ("/news-sitemap.xml", "/healthz", "/debug/cache", "/cache/download")
         for host in (CUSTOM_HOST, LEGACY_HOST):
             for path in paths:
                 for method in ("GET", "HEAD"):

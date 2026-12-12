@@ -66,38 +66,31 @@ jobs:
           git config user.name "rss-bot"
           git config user.email "rss-bot@users.noreply.github.com"
 
-          if ! git fetch origin main; then
-            echo "::warning::GitHub non raggiungibile durante fetch. Nessuna modifica; il prossimo cron riproverà."
-            exit 0
-          fi
-
-          if ! git reset --hard origin/main; then
-            echo "::warning::Impossibile riallineare il runner a origin/main. Nessuna modifica; il prossimo cron riproverà."
-            exit 0
-          fi
-
-          # Merge against the just-fetched main, retaining valid records and metadata.
-          # Any merge failure stops this job BEFORE staging, committing or pushing.
-          python .github/scripts/merge_cache.py \
-            cache/articles_cache.json \
-            "$CANDIDATE" \
-            cache/articles_cache.json
-
-          if [ -z "$(git status --porcelain -- cache/articles_cache.json)" ]; then
-            echo "Nessun cambiamento nella cache."
-            exit 0
-          fi
-
-          git add cache/articles_cache.json
-
-          if ! git commit \
-            -m "Persist cache $(date -u +'%Y-%m-%dT%H:%M:%SZ') [skip render]"; then
-
-            echo "::warning::Nessun commit creato. Nessuna modifica remota."
-            exit 0
-          fi
-
+          REMERGE=1
           for attempt in 1 2 3 4 5; do
+            if [ "$REMERGE" -eq 1 ]; then
+              if ! git fetch origin main || ! git reset --hard origin/main; then
+                echo "::warning::Impossibile riallineare il runner a origin/main. Nessuna modifica remota."
+                exit 0
+              fi
+
+              # Always start from the original download and the latest main.
+              # A failed merge stops this step before staging any change.
+              python .github/scripts/merge_cache.py \
+                cache/articles_cache.json \
+                "$CANDIDATE" \
+                cache/articles_cache.json
+
+              if [ -z "$(git status --porcelain -- cache/articles_cache.json)" ]; then
+                echo "Nessun cambiamento nella cache."
+                exit 0
+              fi
+
+              git add cache/articles_cache.json
+              git commit -m "Persist cache $(date -u +'%Y-%m-%dT%H:%M:%SZ') [skip render]"
+              REMERGE=0
+            fi
+
             echo "Push GitHub: tentativo $attempt/5"
 
             rm -f "$PUSH_LOG"
@@ -132,10 +125,16 @@ jobs:
             fi
 
             if grep -Eqi \
-              'non-fast-forward|fetch first|remote contains work|rejected.*main' \
+              'non-fast-forward|fetch first|remote contains work' \
               "$PUSH_LOG"; then
 
-              echo "::warning::main è cambiato durante il run. Nessun merge, rebase o stash: il prossimo cron riproverà dal nuovo main."
+              if [ "$attempt" -lt 5 ]; then
+                echo "::warning::main è cambiato durante il push. Ricalcolo la cache sul nuovo main."
+                REMERGE=1
+                continue
+              fi
+
+              echo "::warning::main continua a cambiare. Nessuna modifica remota in questo run."
               exit 0
             fi
 

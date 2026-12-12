@@ -38,11 +38,12 @@ class PersistWorkflowTests(unittest.TestCase):
         self.script=step['run']
         self.output=self.root/'outputs';self.output.touch()
 
-    def run_step(self,data):
+    def run_step(self,data,git_wrapper=''):
         cs.atomic_json(self.download/'articles_cache.json',data)
         env=os.environ.copy();env.update(RUNNER_TEMP=str(self.download),GITHUB_OUTPUT=str(self.output),
             PATH=str(Path(sys.executable).parent)+os.pathsep+env['PATH'],GIT_TERMINAL_PROMPT='0')
-        return subprocess.run(['bash','--noprofile','--norc','-e','-o','pipefail','-c',self.script],cwd=self.runner,env=env,capture_output=True,text=True)
+        env.update(TEST_RACE_SEED=str(self.seed), TEST_RACE_ONCE=str(self.root/'race'))
+        return subprocess.run(['bash','--noprofile','--norc','-e','-o','pipefail','-c',git_wrapper+self.script],cwd=self.runner,env=env,capture_output=True,text=True)
 
     def persisted(self):
         return json.loads(git(self.bare,'show','main:cache/articles_cache.json'))
@@ -83,6 +84,27 @@ class PersistWorkflowTests(unittest.TestCase):
         self.assertEqual(result.returncode,0,result.stdout+result.stderr)
         self.assertEqual(self.persisted(),incoming)
         self.assertEqual(self.output.read_text().splitlines(),['updated=true'])
+        self.assert_cache_commit()
+
+    def test_non_fast_forward_remerges_original_download_with_new_manual_correction(self):
+        manual = dict(VALID, title='Editorial correction during push')
+        cs.atomic_json(self.seed/'cache/articles_cache.json', cache(manual))
+        new = candidate(url=VALID['url']+'-new')
+        result = self.run_step(cache(candidate(title='Scraped title', _fetched_at='2026-10-03T08:00:00Z'), new), '''
+git() {
+    if [ "$1" = push ] && [ ! -e "$TEST_RACE_ONCE" ]; then
+        touch "$TEST_RACE_ONCE"
+        command git -C "$TEST_RACE_SEED" add cache/articles_cache.json
+        command git -C "$TEST_RACE_SEED" commit -qm 'Edit during persistence'
+        command git -C "$TEST_RACE_SEED" push -q origin main
+    fi
+    command git "$@"
+}
+''')
+        self.assertEqual(result.returncode, 0, result.stdout+result.stderr)
+        self.assertEqual(self.persisted()['items'], {VALID['url']: manual, new['url']: new})
+        self.assertEqual(git(self.bare, 'log', '-1', '--format=%B', 'main^'), 'Edit during persistence')
+        self.assertEqual(self.output.read_text().splitlines(), ['updated=true'])
         self.assert_cache_commit()
 
     def test_repeated_candidate_does_not_create_another_commit_or_dispatch(self):

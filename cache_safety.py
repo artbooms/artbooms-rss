@@ -8,7 +8,7 @@ import json
 import tempfile
 
 from contextlib import contextmanager
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html import unescape
 from urllib.parse import urlsplit
 from editorial_authors import author_for
@@ -24,10 +24,13 @@ _XML_INVALID = re.compile(
     r"[^\x09\x0A\x0D\x20-\uD7FF\uE000-\uFFFD"
     r"\U00010000-\U0010FFFF]"
 )
+_DATETIME = re.compile(r"^\d{4}-\d{2}-\d{2}[Tt ]\d{2}:\d{2}")
+_CLOCK_SKEW = timedelta(minutes=5)
 
 
 def parsed_time(value):
-    if not isinstance(value, str) or not value.strip():
+    # A calendar date alone does not establish a publication or fetch instant.
+    if not isinstance(value, str) or not _DATETIME.match(value):
         return None
     try:
         result = datetime.fromisoformat(value.replace("Z", "+00:00"))
@@ -51,7 +54,8 @@ def valid_article(item):
 
     url = item["url"].strip()
     if (
-        not xml_text(unescape(item["title"])).strip()
+        url != item["url"]
+        or not xml_text(unescape(item["title"])).strip()
         or not xml_text(item["author"]).strip()
         or xml_text(url) != url
         or any(character.isspace() for character in url)
@@ -60,7 +64,8 @@ def valid_article(item):
 
     try:
         parts = urlsplit(url)
-        if parts.scheme not in ("http", "https") or not parts.hostname or parts.username or parts.password:
+        if (parts.scheme not in ("http", "https") or not parts.hostname
+                or parts.username or parts.password or parts.port == 0):
             return False
     except ValueError:
         return False
@@ -284,14 +289,21 @@ def merge_cache(current, candidate, allow_empty_current=False):
     merged = with_editorial_authors(current)
     output = merged["items"]
     trusted = set(current["items"]).issubset(candidate["items"])
+    now = datetime.now(timezone.utc)
+    watermark_limit = now + _CLOCK_SKEW
     stats = dict(
         valid=0, added=0, updated=0,
-        invalid=0, stale=0, conflict=0,
+        invalid=0, stale=0, conflict=0, repaired_watermark=0,
     )
+
+    def watermark(value):
+        instant = parsed_time(value)
+        return instant if instant is not None and instant <= watermark_limit else None
 
     for key, raw in candidate["items"].items():
         raw = with_editorial_author(raw)
-        if not valid_article(raw) or key != raw["url"]:
+        if (not valid_article(raw) or key != raw["url"]
+                or parsed_time(raw["published"]) > now):
             stats["invalid"] += 1
             # A known defective row remains stored, but must not freeze an
             # otherwise valid scan. New or changed invalid data is untrusted.
@@ -301,11 +313,17 @@ def merge_cache(current, candidate, allow_empty_current=False):
 
         stats["valid"] += 1
         old = output.get(key)
+        raw_hash = raw.get("_hash")
+        incoming_verified = raw_hash is not None and raw_hash == article_hash(raw)
+        after = watermark(raw.get("_fetched_at"))
 
         # Un record difettoso può essere riparato anche con una copia storica.
-        if not valid_article(old):
+        if not valid_article(old) or old["url"] != key:
             incoming = preserve_optional(raw)
-            incoming["_hash"] = article_hash(incoming)
+            if raw_hash is None or incoming_verified:
+                incoming["_hash"] = article_hash(incoming)
+            if after is None:
+                incoming.pop("_fetched_at", None)
             output[key] = incoming
             category = "added" if key not in current["items"] else "updated"
             stats[category] += 1
@@ -314,30 +332,29 @@ def merge_cache(current, candidate, allow_empty_current=False):
         incoming = copy.deepcopy(old)
         incoming.update(preserve_optional(raw, old))
 
-        before = parsed_time(old.get("_fetched_at"))
-        after = parsed_time(raw.get("_fetched_at"))
+        before = watermark(old.get("_fetched_at"))
+        old_hash = old.get("_hash")
+        old_verified = old_hash is not None and old_hash == article_hash(old)
+        can_repair_watermark = before is None and after is not None and old_verified and incoming_verified
+        same = all(
+            (incoming.get(key) or "") == (old.get(key) or "")
+            for key in ("url",) + HASH_FIELDS
+        )
+        if same:
+            if can_repair_watermark:
+                output[key] = dict(old, _fetched_at=raw["_fetched_at"])
+                stats["repaired_watermark"] += 1
+            continue
 
         if before is not None and (after is None or after < before):
             stats["stale"] += 1
             trusted = False
             continue
 
-        same = all(
-            (incoming.get(key) or "") == (old.get(key) or "")
-            for key in ("url",) + HASH_FIELDS
-        )
-        if same:
-            continue
-
-        old_digest = article_hash(old)
         if (
-            before is None
-            or after is None
-            or after <= before
-            or (
-                old.get("_hash") is not None
-                and old["_hash"] != old_digest
-            )
+            (not can_repair_watermark and (before is None or after is None or after <= before))
+            or (old_hash is not None and not old_verified)
+            or (raw_hash is not None and not incoming_verified)
         ):
             stats["conflict"] += 1
             trusted = False
@@ -346,14 +363,15 @@ def merge_cache(current, candidate, allow_empty_current=False):
         incoming["_hash"] = article_hash(incoming)
         output[key] = incoming
         stats["updated"] += 1
+        stats["repaired_watermark"] += int(can_repair_watermark)
 
     if not stats["valid"]:
         raise ValueError("La candidata non contiene articoli utilizzabili")
 
     cursor = candidate.get("cursor")
     links_hash = candidate.get("links_hash")
-    scanned = parsed_time(candidate.get("last_scan"))
-    previous = parsed_time(current.get("last_scan"))
+    scanned = watermark(candidate.get("last_scan"))
+    previous = watermark(current.get("last_scan"))
 
     if (
         trusted
@@ -378,7 +396,7 @@ def merge_cache(current, candidate, allow_empty_current=False):
         current=len(current["items"]),
         candidate=len(candidate["items"]),
         candidate_valid=stats["valid"],
-        candidate_rejected=stats["invalid"],
+        candidate_rejected=stats["invalid"] + stats["stale"] + stats["conflict"],
         merged=len(output),
     )
     return merged, stats

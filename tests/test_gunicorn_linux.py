@@ -63,7 +63,7 @@ class LocalSource:
                     finally:
                         with owner.lock:owner.active-=1
                 else:
-                    item=next((i for i in owner.items if urlsplit(i['url']).path==self.path),None)
+                    item=next((i for i in owner.items if urlsplit(i['url']).path==urlsplit(self.path).path),None)
                     if item is None:self.send_error(404);return
                     mapping={'name':'title','url':'url','description':'description','author':'author','datePublished':'published','dateModified':'modified','thumbnailUrl':'image'}
                     body=('<html><head>'+''.join('<meta itemprop="'+k+'" content="'+html.escape(item.get(v) or '',quote=True)+'">' for k,v in mapping.items())+'</head></html>').encode()
@@ -101,6 +101,7 @@ requests.sessions.Session.request = _local_only
         with socket.socket() as sock:sock.bind(('127.0.0.1',0));port=sock.getsockname()[1]
         env=os.environ.copy();env.update(CACHE_PATH=str(cache_path),FEED_PATH=str(feed_path),
             POPULATE_INTERVAL='.25',REQUEST_DELAY='0',CACHE_BOOTSTRAP_REMOTE='1',POPULATOR_ENABLED='1',
+            RECENT_URL='',
             RAW_CACHE_URL=f'http://127.0.0.1:{fixture.port}/remote-cache',
             ARCHIVE_URL=f'http://127.0.0.1:{fixture.port}/archive',FIXTURE_PORT=str(fixture.port),
             PYTHONPATH=str(work)+os.pathsep+str(ROOT),PYTHONDONTWRITEBYTECODE='1')
