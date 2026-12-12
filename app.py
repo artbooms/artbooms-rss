@@ -151,8 +151,9 @@ def rebuild_feed():
                 _source_token = cache_token
                 return False
             xml = build_rss(items, {
-                "title": "Artbooms RSS Feed", "link": "https://www.artbooms.com",
-                "description": "Ultimi articoli da Artbooms", "language": "it-IT",
+                "title": "ARTBOOMS", "link": "https://www.artbooms.com",
+                "description": "ARTBOOMS è una rivista di arte contemporanea che pubblica notizie, mostre, analisi, recensioni e approfondimenti su arte, design, fotografia e cultura visiva.", "language": "it-IT",
+                "image": "https://images.squarespace-cdn.com/content/v1/55fb5ba0e4b0f81e4e52f39a/1453944906832-B313W68X21XIC0ND6DBB/scritta+completa+a+livelli+copia1.jpg?format=1000w",
                 "self": FEED_SELF_URL,
             })
             if isinstance(xml, tuple):
