@@ -105,6 +105,16 @@ def build_rss(items: list, meta: dict):
         rss_items.append("\n".join(item_xml))
 
     body = "\n".join(rss_items)
+    channel_image = ""
+    if meta.get("image"):
+        logo = escape(xml_text(meta["image"]))
+        channel_image = (
+            "<image>\n"
+            f"<url>{logo}</url>\n"
+            f"<title>{feed_title}</title>\n"
+            "<link>https://www.artbooms.com</link>\n"
+            "</image>\n"
+        )
     rss = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0" '
@@ -117,6 +127,7 @@ def build_rss(items: list, meta: dict):
         f"<link>https://www.artbooms.com</link>\n"
         f"<description>{feed_description}</description>\n"
         f"<language>{feed_language}</language>\n"
+        f"{channel_image}"
         f"<atom:link href=\"https://rss.artbooms.com/rss\" rel=\"self\" type=\"application/rss+xml\" />\n"
         f"<atom:link href=\"{WEBSUB_HUB_URL}\" rel=\"hub\" />\n"
         f"<lastBuildDate>{build_time_rfc}</lastBuildDate>\n"
