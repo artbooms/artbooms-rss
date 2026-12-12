@@ -4,11 +4,11 @@ Servizio Flask per il feed RSS e la news sitemap di Artbooms. Questo progetto ag
 
 ## Avvio e aggiornamenti
 
-Render avvia `gunicorn app:app`, che legge `gunicorn.conf.py`. Un solo popolatore per istanza controlla l'archivio, aggiorna gradualmente gli articoli e pubblica il feed senza richieste di scraping da parte dei lettori. Le scritture JSON/XML sono atomiche e protette da lock. Un errore temporaneo conserva i dati validi e il feed precedente.
+Render avvia `gunicorn app:app`, che legge `gunicorn.conf.py`. Un solo popolatore per istanza esegue in parallelo la scoperta recente, la manutenzione dell'archivio e le notifiche. Le richieste ai feed leggono solo da disco o memoria. Le scritture JSON/XML sono atomiche e protette da lock.
 
-Gli articoli nuovi hanno priorita; una quota del batch mantiene in movimento la scansione degli altri articoli anche se alcune pagine falliscono. Il ciclo attende normalmente 120 secondi dopo il lavoro precedente: questo intervallo non garantisce tempi di consegna agli aggregatori.
+Ogni 120 secondi (configurabile con `POPULATE_INTERVAL`) il servizio verifica i titoli nativi in `/blog` con una chiave di cache che cambia ogni minuto. Salva ogni nuova pubblicazione appena ne ha verificato l'URL canonico e i metadati. L'archivio ruota in un ciclo separato ogni 900 secondi (`ARCHIVE_INTERVAL`). Un valore vuoto di `RECENT_URL` usa il solo archivio alla frequenza di `POPULATE_INTERVAL`.
 
-La scoperta legge anche i link dei titoli nativi in `/blog`, perche un blocco archivio Squarespace puo restituire un elenco precedente alla pubblicazione. Le nuove URL assenti nell'archivio vengono aggiunte in priorita allo stesso batch; titolo, date e autore continuano a provenire dalla singola pagina dell'articolo. Le sorgenti possono fallire indipendentemente e nessun articolo gia conservato viene rimosso. Il controllo aggiuntivo scarica solo HTML, con timeout di 10 secondi: non esegue script e non scarica immagini, video o l'RSS nativo completo. `RECENT_URL` consente di scegliere la pagina della raccolta; un valore vuoto ripristina la sola scoperta tramite archivio. Restano invariati intervallo, dimensione del batch, RSS, news sitemap e stato WebSub. Il risultato va misurato su una nuova pubblicazione: non e una promessa di ingresso in Google News o Discover.
+Se la scoperta recente si interrompe per più di dieci minuti (`RECENT_MAX_AGE`), il feed recente e la News Sitemap rispondono con `503` e `Retry-After`. `/healthz` espone lo stato della scoperta in `X-Artbooms-Discovery`, incluso `partial` se la raccolta è accessibile e alcuni articoli hanno metadati incompleti. Se la ricostruzione dell'RSS storico fallisce, l'ultima copia valida è identificata da `X-Artbooms-Feed-State: stale` e servita con `no-store` senza ETag.
 
 La sitemap legge prima la cache locale aggiornata e usa GitHub come recupero: un nuovo articolo acquisito compare alla richiesta successiva, senza attendere la persistenza remota. Include al massimo 1000 elementi News, pubblicati nelle ultime 48 ore, con data originale. Se non ci sono articoli recenti conserva un URL ordinario senza metadati News.
 
@@ -46,11 +46,12 @@ Il sottodominio esterno e consentito con la [cross-submission ufficiale Google](
 
 La proprietà Dominio Search Console è stata verificata il 22 novembre 2026: RSS e news sitemap sono registrati e risultano leggibili. Il canale ufficiale per segnalare una sitemap XML è Search Console o la sua [API sitemaps.submit](https://developers.google.com/webmaster-tools/v1/sitemaps/submit), senza garanzia di lettura immediata. Il servizio mantiene anche un avviso WebSub sperimentale per il topic XML, distinto da quello RSS: la sua accettazione non certifica un recupero o una elaborazione Google News. Il [recupero limitato degli avvisi XML](docs/news-publication-recovery.md) non modifica la persistenza del publisher RSS. Nessun vecchio ping Google o Indexing API viene utilizzato.
 
-`persist_cache.yml` e attivato dal trigger esterno gia esistente: non introduce un cron aggiuntivo. Scarica e fonde la cache con l'ultima main, protegge schede valide e correzioni manuali e salva soltanto il JSON. Se cambia la cache avvia PWA Memory, che nel proprio repository avvia OneSignal. `keepalive.yml` mantiene attivo il repository. I due workflow RSS usano Ubuntu 24.04.
+`persist_cache.yml` è attivato dal trigger esterno. Scarica e fonde la cache con l'ultima main, ripete la fusione se main avanza durante il push, protegge schede valide e correzioni manuali e salva soltanto il JSON. Se cambia la cache avvia PWA Memory, che nel proprio repository avvia OneSignal. `keepalive.yml` mantiene attivo il repository. I due workflow RSS usano Ubuntu 24.04.
 
 ## Indirizzi
 
-- RSS canonico: https://rss.artbooms.com/rss
+- RSS storico e topic WebSub: https://rss.artbooms.com/rss
+- RSS recente con i 25 articoli più nuovi, per lettori che interrogano il feed: https://rss.artbooms.com/rss-recent
 - Alias con lo stesso feed: /rss.xml e /feed.xml
 - News sitemap: https://rss.artbooms.com/news-sitemap.xml
 - Cache per persistenza: /cache/download

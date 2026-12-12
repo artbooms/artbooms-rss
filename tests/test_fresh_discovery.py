@@ -1,9 +1,11 @@
 """Source disagreement and failover; no live HTTP or notification calls."""
 import copy
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlsplit
 
 import requests
 
@@ -116,4 +118,127 @@ class DiscoverySourcesTests(unittest.TestCase):
                 saved = json.loads(Path(path).read_text())
                 self.assertEqual(set(saved["items"]), {OLD, NEW})
                 self.assertEqual(saved["items"][NEW]["published"], new["published"])
+
+
+class IndependentIngestionTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.path = Path(temp.name) / "cache.json"
+        self.now = datetime.now(timezone.utc)
+        self.older = BASE + "/blog/older"
+        self.old = self.item(OLD, self.now - timedelta(days=5))
+        self.source_requests = []
+        atomic_json(self.path, {"items": {OLD: self.old}, "cursor": 0,
+                                "links_hash": "initial", "last_scan": self.old["published"]})
+        for patcher in (
+            patch.object(processor, "CACHE_PATH", str(self.path)),
+            patch.object(processor, "REQUEST_DELAY", 0),
+            patch.object(requests.Session, "request", side_effect=AssertionError("Unexpected live HTTP")),
+        ):
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def item(self, url, published=None):
+        item = {"url": url, "title": "Titolo", "description": "Excerpt", "author": "Autrice",
+                "image": None, "published": (published or self.now - timedelta(minutes=5)).isoformat(),
+                "modified": (self.now - timedelta(minutes=1)).isoformat(),
+                "_fetched_at": (self.now - timedelta(seconds=5)).isoformat()}
+        item["_hash"] = article_hash(item)
+        return item
+
+    def fetch(self, url, **kwargs):
+        self.source_requests.append(url)
+        source = urlsplit(url)
+        self.assertIn("_artbooms_recent", parse_qs(source.query))
+        self.assertLessEqual(kwargs["timeout"], 10)
+        if source.path == "/blog":
+            return RECENT
+        if source.path in (urlsplit(NEW).path, urlsplit(OLD).path):
+            return "mocks native article HTML"
+        self.fail(f"Recent path unexpectedly fetched {url}")
+
+    def test_recent_commits_immediately_without_fetching_archive_or_known_old_article(self):
+        observed = []
+
+        def published(item):
+            observed.append(item["url"])
+            self.assertEqual(processor.load_cache()["items"][item["url"]], item)
+
+        with patch.object(processor, "fetch_html", side_effect=self.fetch), \
+             patch.object(processor, "parse_article", return_value=self.item(NEW)) as parse:
+            changed, _ = processor.generate_recent_items(on_new_publication=published)
+        self.assertEqual(len(self.source_requests), 2)
+        parse.assert_called_once()
+        self.assertEqual(parse.call_args.args[0], NEW)
+        self.assertEqual([item["url"] for item in changed], [NEW])
+        self.assertEqual(observed, [NEW])
+        self.assertEqual(processor.load_cache()["cursor"], 0)
+        self.assertEqual(processor.load_cache()["items"][OLD], self.old)
+
+    def test_older_success_commits_but_does_not_certify_an_unresolved_newest(self):
+        listing = RECENT + f'<article><h1 class="entry-title"><a href="{self.older}">Older</a></h1></article>'
+
+        def fetch(url, **kwargs):
+            return listing if urlsplit(url).path == "/blog" else "article"
+
+        def parse(url, **kwargs):
+            return self.item(self.older) if url == self.older else None
+
+        with patch.object(processor, "fetch_html", side_effect=fetch), \
+             patch.object(processor, "parse_article", side_effect=parse):
+            with self.assertRaisesRegex(ValueError, NEW):
+                processor.generate_recent_items()
+        self.assertEqual(set(processor.load_cache()["items"]), {OLD, self.older})
+
+    def test_empty_recent_listing_does_not_report_success_or_touch_cache(self):
+        previous = self.path.read_bytes()
+        with patch.object(processor, "fetch_html", return_value="<html></html>"):
+            with self.assertRaisesRegex(ValueError, "raccolta recente"):
+                processor.generate_recent_items()
+        self.assertEqual(self.path.read_bytes(), previous)
+
+    def test_squarespace_200_with_stale_cache_age_is_rejected(self):
+        previous = self.path.read_bytes()
+        response = requests.Response()
+        response.status_code = 200
+        response.headers["Age"] = "26731"
+        with patch.object(requests.Session, "get", return_value=response):
+            with self.assertRaisesRegex(ValueError, "26731s"):
+                processor.generate_recent_items()
+        self.assertEqual(self.path.read_bytes(), previous)
+
+    def test_scheduled_article_does_not_enter_the_cache_early(self):
+        with patch.object(processor, "fetch_html", side_effect=self.fetch), \
+             patch.object(processor, "parse_article", return_value=self.item(NEW, self.now + timedelta(hours=1))):
+            with self.assertRaisesRegex(ValueError, NEW):
+                processor.generate_recent_items()
+        self.assertEqual(set(processor.load_cache()["items"]), {OLD})
+
+    def test_new_recent_item_can_be_saved_while_archive_is_in_flight(self):
+        def fetch(url, **kwargs):
+            if url != processor.ARCHIVE_URL:
+                return self.fetch(url, **kwargs)
+            processor.generate_recent_items()
+            return ARCHIVE
+
+        def parse(url, **kwargs):
+            return self.item(NEW) if url == NEW else self.old
+
+        with patch.object(processor, "fetch_html", side_effect=fetch), \
+             patch.object(processor, "parse_article", side_effect=parse):
+            processor.generate_items(include_recent=False)
+        saved = processor.load_cache()
+        self.assertEqual([urlsplit(url).path for url in self.source_requests],
+                         ["/blog", urlsplit(NEW).path, urlsplit(OLD).path])
+        self.assertEqual(set(saved["items"]), {OLD, NEW})
+        self.assertNotEqual(saved["links_hash"], "initial")
+
+    def test_missing_article_modification_keeps_existing_dcterms_value(self):
+        html = (f'<meta itemprop="name" content="Titolo aggiornato">'
+                f'<meta itemprop="datePublished" content="{self.old["published"]}">')
+        with patch.object(processor, "fetch_html", return_value=html):
+            item, changed = processor._process_one(OLD, self.old, known_items={OLD: self.old})
+        self.assertTrue(changed)
+        self.assertEqual(item["modified"], self.old["modified"])
 

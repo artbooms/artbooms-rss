@@ -22,8 +22,10 @@ def main():
     if merged != current or Path(args.output).resolve() != Path(args.current).resolve():
         atomic_json(args.output, merged)
     print(json.dumps(stats, sort_keys=True))
-    if stats["invalid"] or stats["stale"] or stats["conflict"]:
-        print("::warning::Versioni incomplete, vecchie o ambigue conservate dalla cache corrente.")
+    if stats["candidate_rejected"]:
+        print("::warning::Versioni candidate scartate. Le schede correnti restano conservate "
+              f"(non valide: {stats['invalid']}, obsolete: {stats['stale']}, "
+              f"conflitti: {stats['conflict']}).")
 
 
 if __name__ == "__main__":

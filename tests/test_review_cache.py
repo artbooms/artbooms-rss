@@ -1,5 +1,6 @@
 """Targeted scheduler cases missing from the earlier 67-test delivery."""
 import json
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import sys
 import tempfile
@@ -136,6 +137,62 @@ class PartialCacheReviewTests(unittest.TestCase):
         current["items"] = {"broken": None}
         with self.assertRaises(ValueError):
             safety.merge_cache(current, self.scanned(current))
+
+
+class CacheVersionTests(unittest.TestCase):
+    def setUp(self):
+        self.url = "https://www.artbooms.com/blog/first"
+        self.current = article(self.url)
+        self.updated = article(self.url, title="Updated")
+        self.updated["_fetched_at"] = "2026-10-02T08:00:00Z"
+
+    def merge(self, current, candidate):
+        return safety.merge_cache({"items": {self.url: current}}, {"items": {self.url: candidate}})
+
+    def test_calendar_date_only_cannot_be_a_publication_instant(self):
+        self.assertFalse(safety.valid_article(dict(self.current, published="2026-10-01")))
+        self.assertFalse(safety.valid_article(dict(self.current, url=" " + self.url)))
+
+    def test_verified_correction_repairs_invalid_fetch_watermarks(self):
+        for timestamp in (None, "2026-10-01", "2099-12-01T10:00:00Z"):
+            with self.subTest(timestamp=timestamp):
+                merged, stats = self.merge(dict(self.current, _fetched_at=timestamp), self.updated)
+                self.assertEqual(merged["items"][self.url], self.updated)
+                self.assertEqual(stats["repaired_watermark"], 1)
+
+    def test_invalid_fetch_watermark_does_not_unlock_manual_correction(self):
+        manual = dict(self.current, title="Editor correction", _fetched_at=None)
+        merged, stats = self.merge(manual, self.updated)
+        self.assertEqual(merged["items"][self.url], manual)
+        self.assertEqual(stats["candidate_rejected"], 1)
+
+    def test_identical_older_row_does_not_freeze_newer_scan(self):
+        current = {"items": {self.url: self.current}, "cursor": 1,
+                   "links_hash": "current", "last_scan": "2099-12-01T10:00:00Z"}
+        old_row = dict(self.current, _fetched_at="2026-09-01T08:00:00Z")
+        candidate = {"items": {self.url: old_row}, "cursor": 2,
+                     "links_hash": "current", "last_scan": "2026-10-01T09:00:00Z"}
+        merged, stats = safety.merge_cache(current, candidate)
+        self.assertEqual(merged, dict(current, cursor=2, last_scan=candidate["last_scan"]))
+        self.assertEqual(stats["stale"], 0)
+
+    def test_future_article_and_future_scan_do_not_enter_cache(self):
+        future_url = self.url + "-future"
+        future = article(future_url)
+        future["published"] = (datetime.now(timezone.utc) + timedelta(days=1)).isoformat()
+        future["_hash"] = safety.article_hash(future)
+        current = {"items": {self.url: self.current}, "cursor": 1,
+                   "links_hash": "current", "last_scan": "2026-10-01T08:00:00Z"}
+        candidate = {"items": {self.url: self.current, future_url: future}, "cursor": 2,
+                     "links_hash": "current", "last_scan": "2099-12-01T10:00:00Z"}
+        merged, stats = safety.merge_cache(current, candidate)
+        self.assertEqual(merged, current)
+        self.assertEqual(stats["invalid"], 1)
+        del candidate["items"][future_url]
+        merged, stats = safety.merge_cache(current, candidate)
+        self.assertEqual(merged, current)
+        self.assertEqual(stats["invalid"], 0)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
