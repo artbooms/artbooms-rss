@@ -102,7 +102,7 @@ def signature(response):
 def normalized_feed_brand(content):
     return (content.replace(b"<title>Artbooms RSS Feed</title>", b"<title>ARTBOOMS</title>", 1)
             .replace(b"<description>Ultimi articoli da Artbooms</description>",
-                     b"<description>Archivio completo di ARTBOOMS</description>", 1))
+                     ("<description>ARTBOOMS è una rivista di arte contemporanea che pubblica notizie, mostre, analisi, recensioni e approfondimenti su arte, design, fotografia e cultura visiva.</description>").encode("utf-8"), 1))
 
 
 class FlaskMigrationCase(unittest.TestCase):
