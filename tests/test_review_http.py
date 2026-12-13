@@ -99,9 +99,8 @@ class HttpReviewTests(unittest.TestCase):
         self.assertEqual(response.headers["ETag"], first.headers["ETag"])
         self.assertEqual(self.feed.read_bytes(), first.data)
 
-    def test_bad_cache_exposes_archival_fallback_and_rejects_recent_revalidation(self):
+    def test_bad_cache_exposes_archival_fallback(self):
         first = self.client.get("/rss")
-        recent = self.client.get("/rss-recent")
         self.cache.write_text("{", encoding="utf-8")
         history = self.client.get("/rss", headers={"If-None-Match": first.headers["ETag"]})
         self.assertEqual(history.status_code, 200)
@@ -109,38 +108,37 @@ class HttpReviewTests(unittest.TestCase):
         self.assertEqual(history.headers["X-Artbooms-Feed-State"], "stale")
         self.assertEqual(history.headers["Cache-Control"], "no-store")
         self.assertNotIn("ETag", history.headers)
-        unavailable = self.client.get("/rss-recent", headers={"If-None-Match": recent.headers["ETag"]})
-        self.assertEqual(unavailable.status_code, 503)
-        self.assertNotIn("ETag", unavailable.headers)
 
-    def test_recent_feed_is_ordered_limited_and_explicitly_discoverable(self):
+    def test_single_complete_feed_and_retired_short_feed_redirect(self):
         instant = datetime(2026, 10, 2, tzinfo=timezone.utc)
         items = [dict(ITEM, url=f'{ITEM["url"]}-{index}',
                       published=(instant + timedelta(minutes=index)).isoformat())
-                 for index in range(app.RECENT_FEED_ITEMS + 4)]
+                 for index in range(40)]
         cs.atomic_json(self.cache, cache(*items))
-        history, recent = self.client.get("/rss"), self.client.get("/rss-recent")
-        self.assertLess(len(recent.data), len(history.data))
-        root = ET.fromstring(recent.data)
+        history = self.client.get("/rss")
+        self.assertEqual(history.status_code, 200)
+        root = ET.fromstring(history.data)
         self.assertEqual(root.findtext("./channel/title"), "ARTBOOMS")
-        self.assertEqual([link.attrib for link in root.findall("./channel/{http://www.w3.org/2005/Atom}link")],
-                         [{"href": app.RECENT_FEED_URL, "rel": "self", "type": "application/rss+xml"}])
+        links = root.findall("./channel/{http://www.w3.org/2005/Atom}link")
+        self.assertEqual([link.get("href") for link in links if link.get("rel") == "self"],
+                         [app.FEED_SELF_URL])
+        self.assertTrue(any(link.get("rel") == "hub" for link in links))
         self.assertEqual([guid.text for guid in root.findall("./channel/item/guid")],
-                         [item["url"] for item in reversed(items[-app.RECENT_FEED_ITEMS:])])
-        self.assertIsNotNone(root.find("./channel/item/{http://purl.org/dc/terms/}modified"))
-        tag = recent.headers["ETag"]
-        self.assertEqual(self.client.get("/rss-recent", headers={"If-None-Match": tag}).status_code, 304)
-        self.assertEqual(self.client.head("/rss-recent").headers["ETag"], tag)
-        self.assertIn(f'href="{app.RECENT_FEED_URL}"'.encode(), self.client.get("/").data)
-        cs.atomic_json(self.cache, cache(*items, dict(items[-1], title="Aggiornamento")))
-        updated = self.client.get("/rss-recent", headers={"If-None-Match": tag})
-        self.assertEqual(updated.status_code, 200)
-        self.assertIn(b"Aggiornamento", updated.data)
+                         [item["url"] for item in reversed(items)])
+        for host in ("rss.artbooms.com", "artbooms-rss-x6pc.onrender.com"):
+            for method in ("GET", "HEAD"):
+                response = self.client.open("/rss-recent", method=method,
+                                            base_url=f"https://{host}")
+                self.assertEqual(response.status_code, 301)
+                self.assertEqual(response.headers["Location"], app.FEED_SELF_URL)
+        home = self.client.get("/").data
+        self.assertIn(f'href="{app.FEED_SELF_URL}"'.encode(), home)
+        self.assertNotIn(b"/rss-recent", home)
 
     def test_expired_discovery_cannot_revalidate_recent_endpoints(self):
         with patch.object(app, "_worker_started_at", 1.0), patch.object(app.time, "time", return_value=2000):
             cs.atomic_json(app._discovery_path(), {"at": 1000, "partial": False})
-            for path in ("/rss-recent", "/news-sitemap.xml"):
+            for path in ("/news-sitemap.xml",):
                 response = self.client.get(path, headers={"If-None-Match": "*"})
                 self.assertEqual(response.status_code, 503)
                 self.assertNotIn("ETag", response.headers)
@@ -152,10 +150,9 @@ class HttpReviewTests(unittest.TestCase):
         with patch.object(app, "_worker_started_at", 1.0), patch.object(app.time, "time", return_value=2000), \
              patch.object(app, "generate_recent_items", side_effect=app.RecentMetadataIncomplete("fixture")):
             app._discover_recent()
-            recent = self.client.get("/rss-recent")
-            self.assertEqual(recent.status_code, 200)
-            self.assertIn(ITEM["url"].encode(), recent.data)
-            self.assertEqual(recent.headers["X-Artbooms-Discovery"], "partial")
+            history = self.client.get("/rss")
+            self.assertEqual(history.status_code, 200)
+            self.assertIn(ITEM["url"].encode(), history.data)
             self.assertEqual(self.client.get("/healthz").headers["X-Artbooms-Discovery"], "partial")
 
     def test_no_cache_and_no_xml_fail_startup_and_return_retryable_503(self):
