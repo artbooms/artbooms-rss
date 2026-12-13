@@ -462,12 +462,6 @@ def rss():
     return _rss_response(snapshot[1], snapshot[2])
 
 
-@app.route("/rss-recent")
-def rss_recent():
-    # Retired short feed: preserve any existing subscriptions via the full feed.
-    return redirect(FEED_SELF_URL, code=301)
-
-
 @app.route("/debug/cache")
 def debug_cache():
     try:
