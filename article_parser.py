@@ -1,4 +1,5 @@
 import re
+import time
 from urllib.parse import urljoin, urlsplit, urlunsplit
 from bs4 import BeautifulSoup
 from dateutil import parser as dateparser
@@ -50,10 +51,21 @@ def fetch_html(url, session=None, timeout=20, *, maximum_age=None):
         "User-Agent": (
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
             "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/123.0.0.0 Safari/537.36"
+            "Chrome/159.0.0.0 Safari/537.36"
         )
     }
-    r = s.get(url, headers=headers, timeout=timeout)
+    started = time.monotonic()
+    try:
+        r = s.get(url, headers=headers, timeout=timeout)
+    except requests.RequestException as exc:
+        logger.warning("Squarespace GET %s failed: %s duration=%.3fs",
+                       url, type(exc).__name__, time.monotonic() - started)
+        raise
+    log = logger.warning if r.status_code >= 400 else logger.info
+    log("Squarespace GET %s status=%s duration=%.3fs age=%s retry_after=%s cache=%s",
+        url, r.status_code, time.monotonic() - started,
+        r.headers.get("Age", "-"), r.headers.get("Retry-After", "-"),
+        r.headers.get("X-Cache", r.headers.get("CF-Cache-Status", "-")))
     r.raise_for_status()
     age = r.headers.get("Age", "")
     if maximum_age is not None and age.isdecimal() and int(age) > maximum_age:
