@@ -1,5 +1,6 @@
 """Source disagreement and failover; no live HTTP or notification calls."""
 import copy
+import logging
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import tempfile
@@ -241,4 +242,56 @@ class IndependentIngestionTests(unittest.TestCase):
             item, changed = processor._process_one(OLD, self.old, known_items={OLD: self.old})
         self.assertTrue(changed)
         self.assertEqual(item["modified"], self.old["modified"])
+
+    def test_recent_valid_article_is_rechecked_only_every_ten_minutes(self):
+        item = self.item(NEW)
+        with patch.object(processor, "_recent_refresh_attempts", {}), \
+             patch.object(processor, "fetch_html", side_effect=self.fetch), \
+             patch.object(processor, "parse_article", return_value=item) as parse, \
+             patch.object(processor.time, "monotonic", return_value=1000) as clock:
+            processor.generate_recent_items()
+            clock.return_value = 1120
+            processor.generate_recent_items()
+            self.assertEqual(parse.call_count, 1)
+            clock.return_value = 1600
+            processor.generate_recent_items()
+            self.assertEqual(parse.call_count, 2)
+            self.assertEqual([urlsplit(u).path for u in self.source_requests],
+                             ["/blog", urlsplit(NEW).path, "/blog", "/blog", urlsplit(NEW).path])
+
+    def test_unresolved_article_is_not_throttled(self):
+        with patch.object(processor, "_recent_refresh_attempts", {NEW: 1000}), \
+             patch.object(processor, "fetch_html", side_effect=self.fetch), \
+             patch.object(processor, "parse_article", return_value=self.item(NEW)) as parse, \
+             patch.object(processor.time, "monotonic", return_value=1120):
+            processor.generate_recent_items()
+            parse.assert_called_once()
+            self.assertIn(NEW, processor.load_cache()["items"])
+
+
+class SquarespaceResponseLoggingTests(unittest.TestCase):
+    def test_http_error_records_actual_status_and_retry_after(self):
+        # Other regression modules disable logging globally during discovery.
+        # Restore their previous setting after checking actual log output.
+        self.addCleanup(logging.disable, logging.root.manager.disable)
+        logging.disable(logging.NOTSET)
+        response = requests.Response()
+        response.status_code = 429
+        response.url = BASE + "/blog"
+        response.headers.update({"Retry-After": "120", "Age": "0", "X-Cache": "MISS"})
+        with patch.object(requests.Session, "get", return_value=response) as get, \
+             self.assertLogs("article_parser", level="WARNING") as logs:
+            with self.assertRaises(requests.HTTPError):
+                parser.fetch_html(response.url)
+        self.assertIn("Chrome/159.0.0.0", get.call_args.kwargs["headers"]["User-Agent"])
+        self.assertIn("status=429", logs.output[0])
+        self.assertIn("retry_after=120", logs.output[0])
+
+    def test_successful_response_remains_unchanged(self):
+        response = requests.Response()
+        response.status_code = 200
+        response._content = b"native HTML"
+        response.headers["Age"] = "0"
+        with patch.object(requests.Session, "get", return_value=response):
+            self.assertEqual(parser.fetch_html(BASE + "/blog"), "native HTML")
 
