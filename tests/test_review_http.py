@@ -109,7 +109,7 @@ class HttpReviewTests(unittest.TestCase):
         self.assertEqual(history.headers["Cache-Control"], "no-store")
         self.assertNotIn("ETag", history.headers)
 
-    def test_single_complete_feed_and_retired_short_feed_redirect(self):
+    def test_single_complete_feed_and_removed_short_feed(self):
         instant = datetime(2026, 10, 2, tzinfo=timezone.utc)
         items = [dict(ITEM, url=f'{ITEM["url"]}-{index}',
                       published=(instant + timedelta(minutes=index)).isoformat())
@@ -129,8 +129,8 @@ class HttpReviewTests(unittest.TestCase):
             for method in ("GET", "HEAD"):
                 response = self.client.open("/rss-recent", method=method,
                                             base_url=f"https://{host}")
-                self.assertEqual(response.status_code, 301)
-                self.assertEqual(response.headers["Location"], app.FEED_SELF_URL)
+                self.assertEqual(response.status_code, 404)
+                self.assertNotIn("Location", response.headers)
         home = self.client.get("/").data
         self.assertIn(f'href="{app.FEED_SELF_URL}"'.encode(), home)
         self.assertNotIn(b"/rss-recent", home)
