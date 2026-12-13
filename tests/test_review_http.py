@@ -136,7 +136,8 @@ class HttpReviewTests(unittest.TestCase):
         self.assertNotIn(b"/rss-recent", home)
 
     def test_expired_discovery_cannot_revalidate_recent_endpoints(self):
-        with patch.object(app, "_worker_started_at", 1.0), patch.object(app.time, "time", return_value=2000):
+        with patch.object(app, "_worker_started_at", 1.0), patch.object(app.time, "time", return_value=2000), \
+             patch.object(news, "LOCAL_CACHE_PATH", str(self.cache)):
             cs.atomic_json(app._discovery_path(), {"at": 1000, "partial": False})
             for path in ("/news-sitemap.xml",):
                 response = self.client.get(path, headers={"If-None-Match": "*"})
@@ -145,6 +146,20 @@ class HttpReviewTests(unittest.TestCase):
                 self.assertEqual(response.headers["Cache-Control"], "no-store")
             self.assertEqual(self.client.get("/healthz").headers["X-Artbooms-Discovery"], "stale")
             self.assertEqual(self.client.get("/rss").status_code, 200)
+
+    def test_expired_discovery_keeps_confirmed_news_on_public_route(self):
+        publication = dict(ITEM, published=(datetime.now(timezone.utc) - timedelta(minutes=5)).isoformat())
+        cs.atomic_json(self.cache, cache(publication))
+        with patch.object(app, "_worker_started_at", 1.0), patch.object(app.time, "time", return_value=2000), \
+             patch.object(news, "LOCAL_CACHE_PATH", str(self.cache)):
+            cs.atomic_json(app._discovery_path(), {"at": 1000, "partial": False})
+            response = self.client.get("/news-sitemap.xml", headers={"If-None-Match": "*"})
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.headers["X-Artbooms-Discovery"], "stale")
+        self.assertEqual(response.headers["Cache-Control"], "no-store")
+        self.assertNotIn("ETag", response.headers)
+        self.assertIn(b"<news:news>", response.data)
+        self.assertIn(publication["url"].encode(), response.data)
 
     def test_partial_discovery_preserves_available_content_and_reports_status(self):
         with patch.object(app, "_worker_started_at", 1.0), patch.object(app.time, "time", return_value=2000), \

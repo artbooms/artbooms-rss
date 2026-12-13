@@ -21,9 +21,10 @@ class NewsSitemapFreshnessTests(unittest.TestCase):
         }
 
     def test_expired_discovery_cannot_validate_an_old_sitemap(self):
+        old = dict(self.item, published=(datetime.now(timezone.utc) - timedelta(hours=49)).isoformat())
         with (
             self.app.test_request_context(headers={"If-None-Match": "*"}),
-            patch.object(news, "_load_local_items") as local,
+            patch.object(news, "_load_local_items", return_value=[old]),
             patch.object(news, "_load_remote_items") as remote,
         ):
             response = news.news_sitemap_view(recent_health=False)
@@ -31,7 +32,31 @@ class NewsSitemapFreshnessTests(unittest.TestCase):
         self.assertEqual(response.headers["Cache-Control"], "no-store")
         self.assertEqual(response.headers["Retry-After"], "120")
         self.assertNotIn("ETag", response.headers)
-        local.assert_not_called()
+        remote.assert_not_called()
+
+    def test_expired_discovery_still_serves_verified_local_news_without_revalidation(self):
+        with (
+            self.app.test_request_context(headers={"If-None-Match": "*"}),
+            patch.object(news, "LOCAL_FIRST", False),
+            patch.object(news, "_load_local_items", return_value=[self.item]),
+            patch.object(news, "_load_remote_items") as remote,
+        ):
+            response = news.news_sitemap_view(recent_health=False)
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.headers["X-Artbooms-Cache-Source"], "local")
+        self.assertEqual(response.headers["Cache-Control"], "no-store")
+        self.assertNotIn("ETag", response.headers)
+        self.assertIn(b"<news:news>", response.data)
+        self.assertIn(self.item["url"].encode(), response.data)
+        remote.assert_not_called()
+
+    def test_expired_discovery_cannot_recover_from_github_alone(self):
+        with (
+            patch.object(news, "_load_local_items", side_effect=ValueError("indisponibile")),
+            patch.object(news, "_load_remote_items") as remote,
+        ):
+            response = news.news_sitemap_view(recent_health=False)
+        self.assertEqual(response.status_code, 503)
         remote.assert_not_called()
 
     def test_github_recovery_is_explicit_and_never_304(self):

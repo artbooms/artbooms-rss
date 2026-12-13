@@ -10,6 +10,9 @@ import re
 from gunicorn.glogging import Logger
 
 
+XML_PATHS = ("/news-sitemap.xml", "/rss", "/rss.xml", "/feed.xml")
+
+
 def _token(value):
     return value if isinstance(value, str) and re.fullmatch(r"[A-Za-z0-9.:-]{1,253}", value) else "-"
 
@@ -29,6 +32,14 @@ def _forwarded_ips(value):
     # Keep the end added by the proxy even if a client supplied a long prefix.
     values = [_ip(part) for part in value.split(",")[-8:]]
     return ",".join(part for part in values if part != "-") or "-"
+
+
+def _xml_etag(value):
+    # Werkzeug uses SHA-1 for the sitemap and the RSS snapshot uses SHA-256.
+    if not isinstance(value, str):
+        return "-"
+    match = re.fullmatch(r'(?:W/)?"([A-Fa-f0-9]{40}|[A-Fa-f0-9]{64})"', value)
+    return match[1].lower() if match else "-"
 
 
 def google_context(atoms):
@@ -54,6 +65,18 @@ def google_context(atoms):
         "peer_ip": _ip(atoms.get("h")),
         "app_bytes": _token(str(atoms.get("B", "-"))),
     }
+    if atoms.get("U") in XML_PATHS:
+        discovery = atoms.get("{x-artbooms-discovery}o")
+        cache_source = atoms.get("{x-artbooms-cache-source}o")
+        feed_state = atoms.get("{x-artbooms-feed-state}o")
+        values.update(
+            xml_etag=_xml_etag(atoms.get("{etag}o")),
+            req_if_none_match=int("{if-none-match}i" in atoms),
+            req_if_modified_since=int("{if-modified-since}i" in atoms),
+            discovery=discovery if discovery in ("current", "partial", "stale") else "-",
+            cache_source=cache_source if cache_source in ("local", "github") else "-",
+            feed_state="stale" if feed_state == "stale" else "-",
+        )
     return " " + " ".join(f"{key}={value}" for key, value in values.items())
 
 

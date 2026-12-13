@@ -57,11 +57,41 @@ class CrawlerLoggingTests(unittest.TestCase):
         self.assertNotIn("forged", scoped)
         self.assertNotIn("\n", scoped)
 
+    def test_xml_trace_is_limited_to_supported_paths_and_declared_google(self):
+        atoms = {"a": "FeedFetcher-Google", "{etag}o": '"' + "AB" * 32 + '"',
+                 "{x-artbooms-cache-source}o": "local", "{x-artbooms-discovery}o": "partial"}
+        for path in ("/news-sitemap.xml", "/rss", "/rss.xml", "/feed.xml"):
+            with self.subTest(path=path):
+                result = google_context(dict(atoms, U=path))
+                self.assertIn("xml_etag=" + "ab" * 32, result)
+                self.assertIn("req_if_none_match=0 req_if_modified_since=0", result)
+                self.assertIn("discovery=partial cache_source=local", result)
+        self.assertNotIn("xml_etag=", google_context(dict(atoms, U="/healthz")))
+        self.assertNotIn("xml_etag=", google_context(dict(atoms, U="/rss-recent")))
+        self.assertEqual(google_context(dict(atoms, a="Chrome/131", U="/rss")), "")
+
+    def test_xml_trace_rejects_non_digest_etags_and_unrecognized_states(self):
+        atoms = {"a": "Googlebot", "U": "/news-sitemap.xml",
+                 "{etag}o": 'W/"secret-validator"\r\nforged',
+                 "{if-none-match}i": '"secret-request-etag"',
+                 "{if-modified-since}i": "secret-request-date",
+                 "{x-artbooms-cache-source}o": "private-source",
+                 "{x-artbooms-discovery}o": "private-state",
+                 "{x-artbooms-feed-state}o": "stale"}
+        result = google_context(atoms)
+        self.assertIn("xml_etag=- req_if_none_match=1 req_if_modified_since=1", result)
+        self.assertIn("discovery=- cache_source=- feed_state=stale", result)
+        for content in ("\r", "\n", "secret-", "private-", "forged"):
+            self.assertNotIn(content, result)
+
     def test_real_gunicorn_atoms_preserve_status_path_duration_and_fields(self):
         logger = CrawlerLogger.__new__(CrawlerLogger)
-        resp = SimpleNamespace(status="304 Not Modified", sent=0, headers=[])
+        digest = "cd" * 20
+        resp = SimpleNamespace(status="304 Not Modified", sent=0,
+                               headers=[("ETag", f'W/"{digest}"')])
         req = SimpleNamespace(headers=[("host", "rss.artbooms.com"),
-                                       ("rndr-id", "request-123"), ("cf-ray", "abc-FRA")])
+                                       ("rndr-id", "request-123"), ("cf-ray", "abc-FRA"),
+                                       ("If-None-Match", '"private-validator"')])
         environ = {"REQUEST_METHOD": "GET", "RAW_URI": "/rss?key=secret-query",
                    "SERVER_PROTOCOL": "HTTP/1.1", "PATH_INFO": "/rss",
                    "QUERY_STRING": "key=secret-query", "HTTP_USER_AGENT": "Googlebot/2.1",
@@ -77,6 +107,8 @@ class CrawlerLoggingTests(unittest.TestCase):
         line = config.access_log_format % SafeAtoms(actual)
         self.assertIn('path="/rss" status=304 duration=0.001200', line)
         self.assertIn("rndr_id=request-123", line)
+        self.assertIn(f"xml_etag={digest} req_if_none_match=1 req_if_modified_since=0", line)
+        self.assertNotIn("private-validator", line)
         self.assertNotIn("secret-query", line)
         self.assertEqual(config.logger_class, "crawler_logging.CrawlerLogger")
 
