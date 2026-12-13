@@ -36,7 +36,7 @@ def _escape_xml(s: str) -> str:
     )
 
 
-def _xml_response(xml: str, *, source: str = "local") -> Response:
+def _xml_response(xml: str, *, source: str = "local", recent_health=None) -> Response:
     resp = Response(xml, mimetype="application/xml")
     # WebSub permits HTTP resources other than feeds; discovery is via Link.
     # Google hub support for a sitemap XML topic is not guaranteed.
@@ -49,9 +49,9 @@ def _xml_response(xml: str, *, source: str = "local") -> Response:
     resp.headers["Access-Control-Allow-Origin"] = "*"
     resp.headers["Access-Control-Allow-Methods"] = "GET, OPTIONS"
     resp.headers["Access-Control-Allow-Headers"] = "Content-Type"
-    if source == "github":
-        # The persisted snapshot can lag live ingestion. Never validate it as
-        # the current representation or let an intermediary cache the recovery.
+    if source == "github" or recent_health is False:
+        # A GitHub snapshot or an interrupted discovery may miss recent URLs.
+        # Keep known News available without validating an incomplete snapshot.
         resp.headers["Cache-Control"] = "no-store"
         return resp
     resp.headers["Cache-Control"] = "no-cache, max-age=0, must-revalidate"
@@ -90,12 +90,13 @@ def _unavailable_response():
 
 def news_sitemap_view(*, recent_health=None):
     """Publish the last 48 hours from live articles or a marked GitHub fallback."""
-    if recent_health is False:
-        return _unavailable_response()
-
     sources = (("local", _load_local_items), ("github", _load_remote_items))
+    if recent_health is False:
+        sources = sources[:1]
+    elif not LOCAL_FIRST:
+        sources = reversed(sources)
     items = None
-    for source, load in (sources if LOCAL_FIRST else reversed(sources)):
+    for source, load in sources:
         try:
             items = load()
             break
@@ -149,6 +150,8 @@ def news_sitemap_view(*, recent_health=None):
     recent.sort(key=lambda a: a["_url"])
     recent.sort(key=lambda a: a["_pub_dt"], reverse=True)
     recent = recent[:1000]
+    if recent_health is False and not recent:
+        return _unavailable_response()
 
     parts = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -180,4 +183,4 @@ def news_sitemap_view(*, recent_health=None):
         parts.append("  </url>")
 
     parts.append("</urlset>")
-    return _xml_response("\n".join(parts), source=source)
+    return _xml_response("\n".join(parts), source=source, recent_health=recent_health)
