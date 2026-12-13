@@ -27,6 +27,9 @@ MAX_BATCH = max(1, int(os.environ.get("MAX_BATCH", "3")))
 REQUEST_DELAY = max(0.0, float(os.environ.get("REQUEST_DELAY", "0.8")))
 RECENT_MAX_LINKS = max(1, int(os.environ.get("RECENT_MAX_LINKS", "10")))
 RECENT_TIMEOUT = 10
+RECENT_REFRESH_INTERVAL = 600
+# In-memory only; never modify editorial timestamps or the persisted cache schema.
+_recent_refresh_attempts = {}
 FRESH_SOURCE_MAX_AGE = 120
 ARCHIVE_FIELDS = ("cursor", "last_scan", "links_hash")
 
@@ -203,10 +206,17 @@ def generate_recent_items(*, on_new_publication=None):
             if not valid_article(item) or parsed_time(item["published"]) > now:
                 missing.append(url)
             elif (now - parsed_time(item["published"])).total_seconds() < NEWS_SECONDS:
-                refresh.append(url)
+                last_attempt = _recent_refresh_attempts.get(url)
+                if last_attempt is None or time.monotonic() - last_attempt >= RECENT_REFRESH_INTERVAL:
+                    refresh.append(url)
 
         changed_items, unresolved = [], []
+        # Drop obsolete keys; new/unresolved articles are never throttled.
+        for url in list(_recent_refresh_attempts):
+            if url not in links:
+                del _recent_refresh_attempts[url]
         for url in missing + refresh:
+            _recent_refresh_attempts[url] = time.monotonic()
             item, changed = _process_one(url, items.get(url), session, known_items=items)
             if changed:
                 previous, saved = _commit_cache({"items": {item["url"]: item}})
