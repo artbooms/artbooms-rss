@@ -8,7 +8,7 @@ Render avvia `gunicorn app:app`, che legge `gunicorn.conf.py`. Un solo popolator
 
 Ogni 120 secondi (configurabile con `POPULATE_INTERVAL`) il servizio verifica i titoli nativi in `/blog` con una chiave di cache che cambia ogni minuto. Salva ogni nuova pubblicazione appena ne ha verificato l'URL canonico e i metadati. L'archivio ruota in un ciclo separato ogni 900 secondi (`ARCHIVE_INTERVAL`). Un valore vuoto di `RECENT_URL` usa il solo archivio alla frequenza di `POPULATE_INTERVAL`.
 
-Se la scoperta recente si interrompe per più di dieci minuti (`RECENT_MAX_AGE`), il feed recente e la News Sitemap rispondono con `503` e `Retry-After`. `/healthz` espone lo stato della scoperta in `X-Artbooms-Discovery`, incluso `partial` se la raccolta è accessibile e alcuni articoli hanno metadati incompleti. Se la ricostruzione dell'RSS storico fallisce, l'ultima copia valida è identificata da `X-Artbooms-Feed-State: stale` e servita con `no-store` senza ETag.
+Se la scoperta recente si interrompe per più di dieci minuti (`RECENT_MAX_AGE`), la News Sitemap risponde con `503` e `Retry-After`. `/healthz` espone lo stato della scoperta in `X-Artbooms-Discovery`, incluso `partial` se la raccolta è accessibile e alcuni articoli hanno metadati incompleti. Se la ricostruzione dell'RSS storico fallisce, l'ultima copia valida è identificata da `X-Artbooms-Feed-State: stale` e servita con `no-store` senza ETag.
 
 La sitemap legge prima la cache locale aggiornata e usa GitHub come recupero: un nuovo articolo acquisito compare alla richiesta successiva, senza attendere la persistenza remota. Include al massimo 1000 elementi News, pubblicati nelle ultime 48 ore, con data originale. Se non ci sono articoli recenti conserva un URL ordinario senza metadati News.
 
@@ -50,8 +50,7 @@ La proprietà Dominio Search Console è stata verificata il 22 novembre 2026: RS
 
 ## Indirizzi
 
-- RSS storico e topic WebSub: https://rss.artbooms.com/rss
-- RSS recente con i 25 articoli più nuovi, per lettori che interrogano il feed: https://rss.artbooms.com/rss-recent
+- Unico RSS ufficiale, integrale, senza limiti di articoli, e topic WebSub: https://rss.artbooms.com/rss
 - Alias con lo stesso feed: /rss.xml e /feed.xml
 - News sitemap: https://rss.artbooms.com/news-sitemap.xml
 - Cache per persistenza: /cache/download

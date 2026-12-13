@@ -27,7 +27,6 @@ OLD_HOST = "artbooms-rss-x6pc.onrender.com"
 CUSTOM_HOST = "rss.artbooms.com"
 CANONICAL = "https://rss.artbooms.com/rss"
 ALIASES = ("/rss", "/rss.xml", "/feed.xml")
-RECENT_ROUTE = ("/rss-recent", "rss_recent")
 DIAGNOSTICS = (("/feedly-probe.xml", "feedly_probe_view"),
                ("/feedly-discovery-test", "feedly_discovery_view"))
 TEST_AGENT = "ARTBOOMS-Migration-Test/1.0"
@@ -253,13 +252,12 @@ class HostRedirectTests(FlaskMigrationCase):
 
 
 class ProductionBaselineTests(FlaskMigrationCase):
-    def test_route_map_adds_robots_and_recent_feed_and_removes_only_two_diagnostic_routes(self):
+    def test_route_map_adds_robots_and_removes_only_two_diagnostic_routes(self):
         def rules(bundle):
             return {(rule.rule, rule.endpoint): frozenset(rule.methods) for rule in bundle.module.app.url_map.iter_rules()}
         before, after = rules(self.baseline), rules(self.revised)
         self.assertEqual(set(before) - set(after), set(DIAGNOSTICS))
         self.assertEqual(after.pop(("/robots.txt", "robots_txt")), {"GET", "HEAD", "OPTIONS"})
-        self.assertEqual(after.pop(RECENT_ROUTE), {"GET", "HEAD", "OPTIONS"})
         self.assertEqual(after, {key: value for key, value in before.items() if key not in DIAGNOSTICS})
 
     def test_removed_diagnostic_routes_get_head_are_404_on_both_hosts(self):
