@@ -51,7 +51,6 @@ La proprietà Dominio Search Console è stata verificata il 22 novembre 2026: RS
 ## Indirizzi
 
 - Unico RSS ufficiale, integrale, senza limiti di articoli, e topic WebSub: https://rss.artbooms.com/rss
-- Il precedente percorso sperimentale `/rss-recent` reindirizza permanentemente al feed completo; non genera più un feed separato.
 - Alias con lo stesso feed: /rss.xml e /feed.xml
 - News sitemap: https://rss.artbooms.com/news-sitemap.xml
 - Cache per persistenza: /cache/download
