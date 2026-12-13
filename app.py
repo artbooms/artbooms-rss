@@ -29,8 +29,6 @@ from websub import observe_feed, publish_pending, resolve_state_path
 RAW_CACHE_URL = os.environ.get("RAW_CACHE_URL", "https://raw.githubusercontent.com/artbooms/artbooms-rss/main/cache/articles_cache.json")
 USER_AGENT = "ArtboomsRSS/1.0 (+https://www.artbooms.com)"
 FEED_SELF_URL = "https://rss.artbooms.com/rss"
-RECENT_FEED_URL = "https://rss.artbooms.com/rss-recent"
-RECENT_FEED_ITEMS = 25
 FEED_PATH = os.environ.get("FEED_PATH", "feed.xml")
 POPULATE_INTERVAL = max(0.1, float(os.environ.get("POPULATE_INTERVAL", "120")))
 ARCHIVE_INTERVAL = max(POPULATE_INTERVAL, float(os.environ.get("ARCHIVE_INTERVAL", "900")))
@@ -46,7 +44,6 @@ _snapshot = None  # (file token, validated bytes, ETag)
 _source_token = None
 _source_digest = None
 _feed_build_failed = False
-_recent_snapshot = None
 _worker_started_at = None
 _update_lock = threading.Lock()
 _start_lock = threading.Lock()
@@ -467,39 +464,8 @@ def rss():
 
 @app.route("/rss-recent")
 def rss_recent():
-    global _recent_snapshot
-    if request.host.partition(":")[0].lower() == "artbooms-rss-x6pc.onrender.com":
-        return redirect(RECENT_FEED_URL, code=301)
-    status = _recent_status()
-    if status == "stale":
-        return _with_discovery_status(
-            _unavailable("Scoperta delle notizie temporaneamente non aggiornata"), status)
-    try:
-        snapshot = _recent_snapshot
-        token = _file_token(CACHE_PATH)
-        if snapshot is None or token != snapshot[0]:
-            content, token = _read_file(CACHE_PATH)
-            items = [item for item in _cache_entries(json.loads(content)).values()
-                     if item["url"].startswith("https://www.artbooms.com/blog/")]
-            if not items:
-                raise ValueError("Cache senza articoli utilizzabili")
-            items.sort(key=lambda item: item["url"])
-            items.sort(key=lambda item: parsed_time(item["published"]), reverse=True)
-            items = items[:RECENT_FEED_ITEMS]
-            latest = max(
-                parsed_time(item.get("modified")) or parsed_time(item["published"]) for item in items
-            )
-            latest = max(latest, parsed_time(items[0]["published"]))
-            xml = build_rss(items, {
-                "title": "ARTBOOMS", "description": "Ultime notizie di ARTBOOMS",
-                "self": RECENT_FEED_URL, "language": "it-IT", "hub": None, "build_time": latest,
-            }).encode("utf-8")
-            _validate_rss(xml)
-            snapshot = _recent_snapshot = (token, xml, hashlib.sha256(xml).hexdigest())
-        return _with_discovery_status(_rss_response(snapshot[1], snapshot[2]), status)
-    except Exception:
-        logger.exception("RSS recente non disponibile")
-        return _unavailable("Feed recente temporaneamente non disponibile")
+    # Retired short feed: preserve any existing subscriptions via the full feed.
+    return redirect(FEED_SELF_URL, code=301)
 
 
 @app.route("/debug/cache")
@@ -534,9 +500,8 @@ def home():
     return Response('''<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">
 <title>ARTBOOMS</title>
 <meta name="google-site-verification" content="kB6T4eVcha1nR3EBJ3VdvbgYYMQ-WwhxUwG45_5Af60">
-<link rel="alternate" type="application/rss+xml" title="ARTBOOMS" href="https://rss.artbooms.com/rss-recent">
-</head><body><h2>ARTBOOMS</h2><p><a href="/rss-recent">Ultime notizie</a></p>
-<p><a href="/rss">RSS storico completo</a></p>
+<link rel="alternate" type="application/rss+xml" title="ARTBOOMS" href="https://rss.artbooms.com/rss">
+</head><body><h2>ARTBOOMS</h2><p><a href="/rss">RSS completo</a></p>
 <p><a href="/news-sitemap.xml">News sitemap</a></p></body></html>''', mimetype="text/html")
 
 
