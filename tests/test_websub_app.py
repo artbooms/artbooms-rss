@@ -203,7 +203,7 @@ class WebSubApplicationTests(unittest.TestCase):
                 rss = self.client.get("/rss").data
                 self.assertIn(new_url.encode(), rss)
                 self.assertIn(old_url.encode(), rss)
-                self.assertIn(new_url.encode(), self.client.get("/rss-recent").data)
+                self.assertEqual(self.client.get("/rss-recent").status_code, 301)
             finally:
                 stop.set()
                 release_archive.set()
