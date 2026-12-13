@@ -1,5 +1,6 @@
 """Source disagreement and failover; no live HTTP or notification calls."""
 import copy
+import logging
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import tempfile
@@ -270,6 +271,10 @@ class IndependentIngestionTests(unittest.TestCase):
 
 class SquarespaceResponseLoggingTests(unittest.TestCase):
     def test_http_error_records_actual_status_and_retry_after(self):
+        # Other regression modules disable logging globally during discovery.
+        # Restore their previous setting after checking actual log output.
+        self.addCleanup(logging.disable, logging.root.manager.disable)
+        logging.disable(logging.NOTSET)
         response = requests.Response()
         response.status_code = 429
         response.url = BASE + "/blog"
