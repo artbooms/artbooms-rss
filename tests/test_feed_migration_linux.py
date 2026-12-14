@@ -15,7 +15,7 @@ import unittest
 from urllib.parse import urlsplit
 
 import requests
-from test_feed_migration import normalized_feed_brand
+from test_feed_migration import LEGACY_REDIRECTS, NEWS_PATH, assert_rss_discovery, normalized_feed_brand
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -104,7 +104,8 @@ class FeedMigrationGunicornTests(unittest.TestCase):
                 "            raise AssertionError('Redirect invoked production helper: ' + name)\n"
                 "        return original(*args, **kwargs)\n"
                 "    return guarded\n"
-                "for name in ('rebuild_feed', '_load_snapshot', '_read_file', 'generate_items', 'bootstrap_cache', 'start_background'):\n"
+                "for name in ('rebuild_feed', '_load_snapshot', '_read_file', 'generate_items', "
+                "'bootstrap_cache', 'start_background', 'news_sitemap_view'):\n"
                 "    setattr(app, name, guard_helper(getattr(app, name), name))\n"
                 "_original_start_worker = app.start_worker\n"
                 "def ready_start_worker():\n"
@@ -180,6 +181,7 @@ class FeedMigrationGunicornTests(unittest.TestCase):
         status, content, headers = signature(baseline)
         if urlsplit(revised.url).path in RSS_PATHS and status in (200, 304):
             headers["etag"] = self.revised_tag
+            headers["link"] = assert_rss_discovery(self, revised.raw.headers.getlist("Link"))
             if status == 200:
                 headers["content-length"] = str(len(self.revised_rss))
                 if content:
@@ -231,14 +233,15 @@ class FeedMigrationGunicornTests(unittest.TestCase):
         guard = {"X-ARTBOOMS-Test-No-Helpers": "1"}
         hosts = (LEGACY_HOST, LEGACY_HOST.upper(), LEGACY_HOST + ":443", LEGACY_HOST + ":80")
         for host in hosts:
-            for path in RSS_PATHS:
+            for path, target in LEGACY_REDIRECTS.items():
                 with self.subTest(host=host, path=path):
                     get = self.call("GET", path, host, guard)
                     head = self.call("HEAD", path, host, guard)
                     for response in (get, head):
                         self.assertEqual(response.status_code, 301)
-                        self.assertEqual(response.headers["Location"], CANONICAL_FEED)
+                        self.assertEqual(response.headers["Location"], target)
                         self.assertNotIn("ETag", response.headers)
+                        self.assertNotIn("Link", response.headers)
                     self.assertEqual(head.content, b"")
                     self.assertEqual(signature(head)[2], signature(get)[2])
                     self.assertEqual(int(head.headers["Content-Length"]), len(get.content))
@@ -248,15 +251,16 @@ class FeedMigrationGunicornTests(unittest.TestCase):
         self.assertEqual((canonical.scheme, canonical.netloc, canonical.path),
                          ("https", CUSTOM_HOST, "/rss"))
         self.assertEqual((canonical.query, canonical.fragment), ("", ""))
-        for path in RSS_PATHS:
+        for path, target in LEGACY_REDIRECTS.items():
             for method in ("GET", "HEAD"):
                 with self.subTest(path=path, method=method):
                     old = self.call(method, path, LEGACY_HOST)
                     self.assertEqual(old.status_code, 301)
-                    self.assertEqual(old.headers["Location"], CANONICAL_FEED)
+                    self.assertEqual(old.headers["Location"], target)
                     # Follow only by changing Host on the same loopback server.
-                    followed = self.call(method, canonical.path, canonical.netloc)
-                    expected = self.call(method, canonical.path, CUSTOM_HOST, base=self.baseline_url)
+                    target_parts = urlsplit(target)
+                    followed = self.call(method, target_parts.path, target_parts.netloc)
+                    expected = self.call(method, target_parts.path, CUSTOM_HOST, base=self.baseline_url)
                     self.assertEqual(followed.status_code, 200)
                     self.assertNotIn("Location", followed.headers)
                     self.assert_same(expected, followed)
@@ -277,21 +281,23 @@ class FeedMigrationGunicornTests(unittest.TestCase):
             }
             if expected == 301:
                 extra["X-ARTBOOMS-Test-No-Helpers"] = "1"
-            for path in RSS_PATHS:
+            for path, target in LEGACY_REDIRECTS.items():
                 for method in ("GET", "HEAD"):
                     with self.subTest(host=actual, path=path, method=method):
                         response = self.call(method, path, actual, extra)
                         self.assertEqual(response.status_code, expected)
                         if expected == 301:
-                            self.assertEqual(response.headers["Location"], CANONICAL_FEED)
+                            self.assertEqual(response.headers["Location"], target)
                         else:
                             baseline = self.call(method, path, actual, extra, self.baseline_url)
                             self.assert_same(baseline, response)
                             self.assertNotIn("Location", response.headers)
 
     def test_other_production_routes_get_head_bytes_all_headers_match_baseline(self):
-        paths = ("/news-sitemap.xml", "/healthz", "/debug/cache", "/cache/download")
         for host in (CUSTOM_HOST, LEGACY_HOST):
+            paths = ("/healthz", "/debug/cache", "/cache/download")
+            if host == CUSTOM_HOST:
+                paths += (NEWS_PATH,)
             for path in paths:
                 for method in ("GET", "HEAD"):
                     with self.subTest(host=host, path=path, method=method):
@@ -327,7 +333,7 @@ class FeedMigrationGunicornTests(unittest.TestCase):
     def test_legacy_redirects_and_removed_diagnostics_do_not_mutate_cache_or_feed(self):
         before = self.fingerprints()
         guard = {"X-ARTBOOMS-Test-No-Helpers": "1"}
-        for path in RSS_PATHS:
+        for path in LEGACY_REDIRECTS:
             for method in ("GET", "HEAD"):
                 self.assertEqual(self.call(method, path, LEGACY_HOST, guard).status_code, 301)
         for host in (CUSTOM_HOST, LEGACY_HOST):

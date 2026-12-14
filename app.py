@@ -24,11 +24,12 @@ from news_sitemap import NEWS_SITEMAP_URL, news_sitemap_view
 from news_sitemap_websub import notify_news_sitemap_topic
 from news_sitemap_retry import PendingNewsNotifications
 from rss_generator import build_rss
-from websub import observe_feed, publish_pending, resolve_state_path
+from websub import WEBSUB_HUB_URL, observe_feed, publish_pending, resolve_state_path
 
 RAW_CACHE_URL = os.environ.get("RAW_CACHE_URL", "https://raw.githubusercontent.com/artbooms/artbooms-rss/main/cache/articles_cache.json")
 USER_AGENT = "ArtboomsRSS/1.0 (+https://www.artbooms.com)"
 FEED_SELF_URL = "https://rss.artbooms.com/rss"
+LEGACY_RENDER_HOST = "artbooms-rss-x6pc.onrender.com"
 FEED_PATH = os.environ.get("FEED_PATH", "feed.xml")
 POPULATE_INTERVAL = max(0.1, float(os.environ.get("POPULATE_INTERVAL", "120")))
 ARCHIVE_INTERVAL = max(POPULATE_INTERVAL, float(os.environ.get("ARCHIVE_INTERVAL", "900")))
@@ -436,30 +437,35 @@ def _with_discovery_status(response, status):
     return response
 
 
-def _rss_response(content, etag):
+def _rss_response(content, etag, *, stale=False):
     response = Response(content, mimetype="application/rss+xml")
+    response.headers["Link"] = (
+        f'<{FEED_SELF_URL}>; rel="self", <{WEBSUB_HUB_URL}>; rel="hub"'
+    )
+    if stale:
+        response.headers["Cache-Control"] = "no-store"
+        response.headers["X-Artbooms-Feed-State"] = "stale"
+        return response
     response.set_etag(etag)
     response.headers["Cache-Control"] = "no-cache, max-age=0, must-revalidate"
     return response.make_conditional(request)
+
+
+def _is_legacy_render_host():
+    return request.headers.get("Host", "").partition(":")[0].lower() == LEGACY_RENDER_HOST
 
 
 @app.route("/rss")
 @app.route("/rss.xml")
 @app.route("/feed.xml")
 def rss():
-    host = request.headers.get("Host", "").partition(":")[0].lower()
-    if host == "artbooms-rss-x6pc.onrender.com":
+    if _is_legacy_render_host():
         return redirect(FEED_SELF_URL, code=301)
     rebuild_feed()
     snapshot = _load_snapshot()
     if snapshot is None:
         return _unavailable("Feed temporaneamente non disponibile")
-    if _feed_build_failed:
-        response = Response(snapshot[1], mimetype="application/rss+xml")
-        response.headers["Cache-Control"] = "no-store"
-        response.headers["X-Artbooms-Feed-State"] = "stale"
-        return response
-    return _rss_response(snapshot[1], snapshot[2])
+    return _rss_response(snapshot[1], snapshot[2], stale=_feed_build_failed)
 
 
 @app.route("/debug/cache")
@@ -501,6 +507,8 @@ def home():
 
 @app.route("/news-sitemap.xml")
 def news_sitemap():
+    if _is_legacy_render_host():
+        return redirect(NEWS_SITEMAP_URL, code=301)
     status = _recent_status()
     return _with_discovery_status(news_sitemap_view(recent_health=status != "stale"), status)
 
