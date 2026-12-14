@@ -27,6 +27,9 @@ OLD_HOST = "artbooms-rss-x6pc.onrender.com"
 CUSTOM_HOST = "rss.artbooms.com"
 CANONICAL = "https://rss.artbooms.com/rss"
 ALIASES = ("/rss", "/rss.xml", "/feed.xml")
+NEWS_PATH = "/news-sitemap.xml"
+LEGACY_REDIRECTS = {**dict.fromkeys(ALIASES, CANONICAL),
+                    NEWS_PATH: "https://rss.artbooms.com/news-sitemap.xml"}
 DIAGNOSTICS = (("/feedly-probe.xml", "feedly_probe_view"),
                ("/feedly-discovery-test", "feedly_discovery_view"))
 TEST_AGENT = "ARTBOOMS-Migration-Test/1.0"
@@ -99,6 +102,15 @@ def signature(response):
     return response.status_code, response.data, sorted(response.headers.to_wsgi_list())
 
 
+def assert_rss_discovery(test, fields):
+    test.assertEqual(len(fields), 1)
+    test.assertCountEqual(
+        [(link["rel"], link["url"]) for link in requests.utils.parse_header_links(fields[0])],
+        [("self", CANONICAL), ("hub", "https://pubsubhubbub.appspot.com/")],
+    )
+    return fields[0]
+
+
 def normalized_feed_brand(content):
     return (content.replace(b"<title>Artbooms RSS Feed</title>", b"<title>ARTBOOMS</title>", 1)
             .replace(b"<description>Ultimi articoli da Artbooms</description>",
@@ -151,45 +163,46 @@ class FlaskMigrationCase(unittest.TestCase):
 
 
 class HostRedirectTests(FlaskMigrationCase):
-    def test_old_get_head_three_aliases_have_exact_permanent_destination(self):
+    def test_old_get_head_have_exact_permanent_destination(self):
         self.assertEqual(self.revised.module.FEED_SELF_URL, CANONICAL)
-        for path in ALIASES:
+        for path, target in LEGACY_REDIRECTS.items():
             get = self.call(self.revised, path, host=OLD_HOST)
             head = self.call(self.revised, path, "HEAD", OLD_HOST)
             with self.subTest(path=path):
                 self.assertEqual((get.status_code, head.status_code), (301, 301))
-                self.assertEqual(get.headers["Location"], CANONICAL)
-                self.assertEqual(head.headers["Location"], CANONICAL)
+                self.assertEqual(get.headers["Location"], target)
+                self.assertEqual(head.headers["Location"], target)
                 self.assertEqual(head.data, b"")
                 self.assertEqual(sorted(get.headers.to_wsgi_list()), sorted(head.headers.to_wsgi_list()))
                 self.assertEqual(int(head.headers["Content-Length"]), len(get.data))
 
     def test_case_and_ports_preserve_old_hostname_redirect(self):
         for host in (OLD_HOST.upper(), OLD_HOST + ":443", OLD_HOST + ":80", OLD_HOST.upper() + ":443"):
-            for path in ALIASES:
+            for path, target in LEGACY_REDIRECTS.items():
                 for method in ("GET", "HEAD"):
                     with self.subTest(host=host, path=path, method=method):
                         response = self.call(self.revised, path, method, host)
                         self.assertEqual(response.status_code, 301)
-                        self.assertEqual(response.headers["Location"], CANONICAL)
+                        self.assertEqual(response.headers["Location"], target)
 
-    def test_alias_queries_still_redirect_to_exact_canonical_rss(self):
-        for path in ALIASES:
+    def test_alias_queries_redirect_to_exact_canonical_xml(self):
+        for path, target in LEGACY_REDIRECTS.items():
             response = self.call(self.revised, path + "?source=old&attempt=2", host=OLD_HOST)
             self.assertEqual(response.status_code, 301)
-            self.assertEqual(response.headers["Location"], CANONICAL)
+            self.assertEqual(response.headers["Location"], target)
 
     def test_old_conditional_requests_remain_301_without_validators(self):
-        for path in ALIASES:
+        for path, target in LEGACY_REDIRECTS.items():
             for method in ("GET", "HEAD"):
                 for validator in ("*", '"' + self.etag + '"'):
                     with self.subTest(path=path, method=method, validator=validator):
                         response = self.call(self.revised, path, method, OLD_HOST, {
                             "If-None-Match": validator, "If-Modified-Since": "Fri, 01 Jan 2100 00:00:00 GMT"})
                         self.assertEqual(response.status_code, 301)
-                        self.assertEqual(response.headers["Location"], CANONICAL)
+                        self.assertEqual(response.headers["Location"], target)
                         self.assertNotIn("ETag", response.headers)
                         self.assertNotIn("Last-Modified", response.headers)
+                        self.assertNotIn("Link", response.headers)
 
     def test_redirect_happens_before_cache_workers_or_production_helpers(self):
         application = self.revised.module
@@ -201,7 +214,7 @@ class HostRedirectTests(FlaskMigrationCase):
                          "cache_transaction", "atomic_write", "atomic_json"):
                 stack.enter_context(patch.object(application, name,
                     side_effect=AssertionError("Production helper used before redirect: " + name)))
-            for path in ALIASES:
+            for path in LEGACY_REDIRECTS:
                 for method in ("GET", "HEAD"):
                     self.assertEqual(self.call(self.revised, path, method, OLD_HOST).status_code, 301)
         self.assertEqual(state, tuple(getattr(application, name) for name in
@@ -282,10 +295,15 @@ class ProductionBaselineTests(FlaskMigrationCase):
                 for method in ("GET", "HEAD"):
                     for validator, status in ((None, 200), (tag, 304), ("W/" + tag, 304), ("*", 304), ('"different"', 200)):
                         with self.subTest(host=host, path=path, method=method, validator=validator):
-                            responses = self.responses(path, method, host, {"If-None-Match": validator} if validator else {})
-                            self.assert_same(responses, status)
-                            self.assertNotIn("Location", responses[1].headers)
-                            self.assertEqual(responses[1].data, b"" if method == "HEAD" or status == 304 else self.xml)
+                            baseline, revised = self.responses(
+                                path, method, host, {"If-None-Match": validator} if validator else {}
+                            )
+                            baseline_status, body, headers = signature(baseline)
+                            self.assertEqual(baseline_status, status)
+                            discovery = assert_rss_discovery(self, revised.headers.getlist("Link"))
+                            self.assertEqual(signature(revised), (status, body, sorted([*headers, ("Link", discovery)])))
+                            self.assertNotIn("Location", revised.headers)
+                            self.assertEqual(revised.data, b"" if method == "HEAD" or status == 304 else self.xml)
 
     def test_custom_alias_unavailable_503_get_head_match_pinned_baseline(self):
         self.mock_snapshot(False)
@@ -297,6 +315,7 @@ class ProductionBaselineTests(FlaskMigrationCase):
                     self.assertEqual(responses[1].headers["Retry-After"], "120")
                     self.assertEqual(responses[1].headers["Cache-Control"], "no-store")
                     self.assertNotIn("Location", responses[1].headers)
+                    self.assertNotIn("Link", responses[1].headers)
 
     def test_real_custom_feed_from_copied_cache_matches_all_aliases_and_baseline(self):
         original = json.loads((ROOT / "cache/articles_cache.json").read_text(encoding="utf-8"))
@@ -330,6 +349,7 @@ class ProductionBaselineTests(FlaskMigrationCase):
                             else:
                                 revised[key] = signature(response)
                                 self.assertEqual(revised[key], revised["/rss", method])
+                                assert_rss_discovery(self, response.headers.getlist("Link"))
                                 baseline_bytes = expected["/rss", "GET"][1]
                                 normalized = normalized_feed_brand(baseline_bytes)
                                 self.assertEqual(response.data, normalized if method == "GET" else b"")
@@ -359,7 +379,7 @@ class ProductionBaselineTests(FlaskMigrationCase):
                 with self.subTest(host=host, method=method):
                     self.assert_same(self.responses("/healthz", method, host), 200)
 
-    def test_real_sitemap_200_503_get_head_match_baseline_on_both_hosts(self):
+    def test_real_sitemap_200_503_get_head_match_baseline_on_custom_host(self):
         item = {"url": "https://www.artbooms.com/blog/migration-fixture",
                 "title": "Arte & cultura — ARTBOOMS", "published": "2026-10-07T12:00:00Z"}
         for available in (True, False):
@@ -370,19 +390,18 @@ class ProductionBaselineTests(FlaskMigrationCase):
                     for loader in ("_load_local_items", "_load_remote_items"):
                         stack.enter_context(patch.object(news, loader, return_value=[copy.deepcopy(item)]) if available
                             else patch.object(news, loader, side_effect=ValueError("Unavailable fixture")))
-                for host in (CUSTOM_HOST, OLD_HOST):
-                    for method in ("GET", "HEAD"):
-                        with self.subTest(available=available, host=host, method=method):
-                            responses = self.responses("/news-sitemap.xml", method, host)
-                            # Both applications use the current sitemap generator, so
-                            # approved XML changes do not require weaker comparisons.
-                            self.assert_same(responses, 200 if available else 503)
-                            if available and method == "GET":
-                                root = ET.fromstring(responses[1].data)
-                                namespace = "{http://www.google.com/schemas/sitemap-news/0.9}"
-                                keywords = root.findall(".//" + namespace + "keywords")
-                                self.assertEqual(keywords, [])
-                                self.assertEqual(int(responses[1].headers["Content-Length"]), len(responses[1].data))
+                for method in ("GET", "HEAD"):
+                    with self.subTest(available=available, method=method):
+                        responses = self.responses(NEWS_PATH, method)
+                        # Both applications use the current sitemap generator, so
+                        # approved XML changes do not require weaker comparisons.
+                        self.assert_same(responses, 200 if available else 503)
+                        if available and method == "GET":
+                            root = ET.fromstring(responses[1].data)
+                            namespace = "{http://www.google.com/schemas/sitemap-news/0.9}"
+                            keywords = root.findall(".//" + namespace + "keywords")
+                            self.assertEqual(keywords, [])
+                            self.assertEqual(int(responses[1].headers["Content-Length"]), len(responses[1].data))
 
     def test_debug_and_cache_download_use_local_fixture_with_equal_bytes_headers_status(self):
         original = json.loads((ROOT / "cache/articles_cache.json").read_text(encoding="utf-8"))

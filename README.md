@@ -44,7 +44,7 @@ Per mantenere deploy senza interruzioni, un datastore dedicato con transazioni/c
 
 Il sottodominio esterno e consentito con la [cross-submission ufficiale Google](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap#cross-submit): proprieta Search Console verificate che coprano entrambi gli host e invio della sitemap, oppure un riferimento nel robots.txt del sito che ospita gli articoli. La sola accessibilita dell'XML su rss.artbooms.com non dimostra questa associazione.
 
-La proprietà Dominio Search Console è stata verificata il 22 novembre 2026: RSS e news sitemap sono registrati e risultano leggibili. Il canale ufficiale per segnalare una sitemap XML è Search Console o la sua [API sitemaps.submit](https://developers.google.com/webmaster-tools/v1/sitemaps/submit), senza garanzia di lettura immediata. Il servizio mantiene anche un avviso WebSub sperimentale per il topic XML, distinto da quello RSS: la sua accettazione non certifica un recupero o una elaborazione Google News. Il [recupero limitato degli avvisi XML](docs/news-publication-recovery.md) non modifica la persistenza del publisher RSS. Nessun vecchio ping Google o Indexing API viene utilizzato.
+La proprietà Dominio Search Console copre entrambi gli host e contiene RSS e News Sitemap. Il canale ufficiale per segnalare una sitemap XML è Search Console o la sua [API sitemaps.submit](https://developers.google.com/webmaster-tools/v1/sitemaps/submit). Google decide quando tornare a leggerla. Il servizio mantiene anche un avviso WebSub sperimentale per il topic XML, distinto da quello RSS. L'accettazione dell'avviso e il recupero da parte dell'hub sono eventi distinti dalla lettura di Googlebot e dall'acquisizione in Google News. [Registro operativo](docs/registro-news-artbooms.md)
 
 `persist_cache.yml` è attivato dal trigger esterno. Scarica e fonde la cache con l'ultima main, ripete la fusione se main avanza durante il push, protegge schede valide e correzioni manuali e salva soltanto il JSON. Se cambia la cache avvia PWA Memory, che nel proprio repository avvia OneSignal. `keepalive.yml` mantiene attivo il repository. I due workflow RSS usano Ubuntu 24.04.
 
@@ -55,6 +55,8 @@ La proprietà Dominio Search Console è stata verificata il 22 novembre 2026: RS
 - News sitemap: https://rss.artbooms.com/news-sitemap.xml
 - Cache per persistenza: /cache/download
 - Stato del processo: /healthz
+
+L'RSS espone topic canonico e hub sia nei link Atom sia nell'intestazione HTTP `Link`. Il sottodominio Render storico reindirizza con `301` sia l'RSS e i suoi alias sia la News Sitemap verso i rispettivi indirizzi canonici. [Scoperta WebSub](https://www.w3.org/TR/websub/#discovery)
 
 URL/GUID degli articoli e identita del feed rimangono gli stessi. La firma editoriale puntuale e gestita in `editorial_authors.py`; le categorie esplicite in `editorial_taxonomy.py`.
 
