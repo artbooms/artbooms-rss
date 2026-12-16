@@ -15,7 +15,7 @@ import unittest
 from urllib.parse import urlsplit
 
 import requests
-from test_feed_migration import LEGACY_REDIRECTS, NEWS_PATH, assert_rss_discovery, normalized_feed_brand
+from test_feed_migration import LEGACY_REDIRECTS, NEWS_PATH, normalized_feed_brand
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -181,7 +181,7 @@ class FeedMigrationGunicornTests(unittest.TestCase):
         status, content, headers = signature(baseline)
         if urlsplit(revised.url).path in RSS_PATHS and status in (200, 304):
             headers["etag"] = self.revised_tag
-            headers["link"] = assert_rss_discovery(self, revised.raw.headers.getlist("Link"))
+            self.assertNotIn("Link", revised.headers)
             if status == 200:
                 headers["content-length"] = str(len(self.revised_rss))
                 if content:
