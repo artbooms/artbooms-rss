@@ -56,7 +56,7 @@ La proprietà Dominio Search Console copre entrambi gli host e contiene RSS e Ne
 - Cache per persistenza: /cache/download
 - Stato del processo: /healthz
 
-L'RSS espone topic canonico e hub sia nei link Atom sia nell'intestazione HTTP `Link`. Il sottodominio Render storico reindirizza con `301` sia l'RSS e i suoi alias sia la News Sitemap verso i rispettivi indirizzi canonici. [Scoperta WebSub](https://www.w3.org/TR/websub/#discovery)
+L'RSS espone topic canonico e hub nei link Atom, come prima del Goal di dicembre. Il sottodominio Render storico reindirizza con `301` sia l'RSS e i suoi alias sia la News Sitemap verso i rispettivi indirizzi canonici. [Scoperta WebSub](https://www.w3.org/TR/websub/#discovery)
 
 URL/GUID degli articoli e identita del feed rimangono gli stessi. La firma editoriale puntuale e gestita in `editorial_authors.py`; le categorie esplicite in `editorial_taxonomy.py`.
 
