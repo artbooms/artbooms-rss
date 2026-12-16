@@ -24,7 +24,7 @@ from news_sitemap import NEWS_SITEMAP_URL, news_sitemap_view
 from news_sitemap_websub import notify_news_sitemap_topic
 from news_sitemap_retry import PendingNewsNotifications
 from rss_generator import build_rss
-from websub import WEBSUB_HUB_URL, observe_feed, publish_pending, resolve_state_path
+from websub import observe_feed, publish_pending, resolve_state_path
 
 RAW_CACHE_URL = os.environ.get("RAW_CACHE_URL", "https://raw.githubusercontent.com/artbooms/artbooms-rss/main/cache/articles_cache.json")
 USER_AGENT = "ArtboomsRSS/1.0 (+https://www.artbooms.com)"
@@ -327,9 +327,9 @@ def _publish_notifications():
             break
         items[item["url"]] = item
     rebuild_feed()
-    # Keep durable RSS delivery first and isolate network calls from ingestion.
-    if not _feed_build_failed:
-        _notify_websub()
+    # Restore the pre-Goal RSS WebSub retry path, even on a failed rebuild.
+    # The publisher still verifies the publicly available feed before notifying.
+    _notify_websub()
     _notify_news_sitemap(list(items), not _feed_build_failed, saved_items=items)
 
 
@@ -439,9 +439,6 @@ def _with_discovery_status(response, status):
 
 def _rss_response(content, etag, *, stale=False):
     response = Response(content, mimetype="application/rss+xml")
-    response.headers["Link"] = (
-        f'<{FEED_SELF_URL}>; rel="self", <{WEBSUB_HUB_URL}>; rel="hub"'
-    )
     if stale:
         response.headers["Cache-Control"] = "no-store"
         response.headers["X-Artbooms-Feed-State"] = "stale"
