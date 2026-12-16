@@ -102,15 +102,6 @@ def signature(response):
     return response.status_code, response.data, sorted(response.headers.to_wsgi_list())
 
 
-def assert_rss_discovery(test, fields):
-    test.assertEqual(len(fields), 1)
-    test.assertCountEqual(
-        [(link["rel"], link["url"]) for link in requests.utils.parse_header_links(fields[0])],
-        [("self", CANONICAL), ("hub", "https://pubsubhubbub.appspot.com/")],
-    )
-    return fields[0]
-
-
 def normalized_feed_brand(content):
     return (content.replace(b"<title>Artbooms RSS Feed</title>", b"<title>ARTBOOMS</title>", 1)
             .replace(b"<description>Ultimi articoli da Artbooms</description>",
@@ -300,8 +291,8 @@ class ProductionBaselineTests(FlaskMigrationCase):
                             )
                             baseline_status, body, headers = signature(baseline)
                             self.assertEqual(baseline_status, status)
-                            discovery = assert_rss_discovery(self, revised.headers.getlist("Link"))
-                            self.assertEqual(signature(revised), (status, body, sorted([*headers, ("Link", discovery)])))
+                            self.assertNotIn("Link", revised.headers)
+                            self.assertEqual(signature(revised), (status, body, headers))
                             self.assertNotIn("Location", revised.headers)
                             self.assertEqual(revised.data, b"" if method == "HEAD" or status == 304 else self.xml)
 
@@ -349,7 +340,7 @@ class ProductionBaselineTests(FlaskMigrationCase):
                             else:
                                 revised[key] = signature(response)
                                 self.assertEqual(revised[key], revised["/rss", method])
-                                assert_rss_discovery(self, response.headers.getlist("Link"))
+                                self.assertNotIn("Link", response.headers)
                                 baseline_bytes = expected["/rss", "GET"][1]
                                 normalized = normalized_feed_brand(baseline_bytes)
                                 self.assertEqual(response.data, normalized if method == "GET" else b"")

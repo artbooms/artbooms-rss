@@ -107,7 +107,8 @@ class HttpReviewTests(unittest.TestCase):
         self.assertEqual(history.data, first.data)
         self.assertEqual(history.headers["X-Artbooms-Feed-State"], "stale")
         self.assertEqual(history.headers["Cache-Control"], "no-store")
-        self.assertEqual(history.headers.getlist("Link"), first.headers.getlist("Link"))
+        self.assertNotIn("Link", history.headers)
+        self.assertNotIn("Link", first.headers)
         self.assertNotIn("ETag", history.headers)
 
     def test_single_complete_feed_and_removed_short_feed(self):
