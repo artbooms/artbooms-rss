@@ -91,6 +91,20 @@ class WebSubApplicationTests(unittest.TestCase):
         self.public.assert_not_called()
         self.hub.assert_not_called()
 
+    def test_rss_websub_retry_not_skipped_on_failed_rebuild(self):
+        # The previous leader always allowed durable WebSub retries; the
+        # publisher itself checks public GUIDs before contacting the hub.
+        from queue import Queue
+        calls = []
+        with patch.object(app, "_notifications", Queue()), \
+             patch.object(app, "rebuild_feed", return_value=False), \
+             patch.object(app, "_feed_build_failed", True), \
+             patch.object(app, "_notify_websub", side_effect=lambda: calls.append("rss")), \
+             patch.object(app, "_notify_news_sitemap", side_effect=lambda *a, **k: calls.append("news")) as news:
+            app._publish_notifications()
+        self.assertEqual(calls, ["rss", "news"])
+        news.assert_called_once_with([], False, saved_items={})
+
     def reset_application(self):
         app._snapshot = app._source_token = app._source_digest = None
         for name in ("_websub_fresh_app", "_websub_fresh_state"):
