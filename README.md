@@ -89,3 +89,10 @@ Verificare deploy Live, RSS e alias, sitemap, una nuova pubblicazione e la persi
 
 Un RSS leggibile e una sitemap valida aiutano la scoperta e la conservazione dei contenuti; non garantiscono l'indicizzazione, l'inclusione in Google News o impressioni Discover.
 
+
+### Memoria XML completa e recupero dei titoli (30 dicembre 2026)
+
+- `title` resta il titolo editoriale visibile in pagina (News Sitemap conforme alle istruzioni Google); `seo_title` conserva separatamente il titolo SEO Squarespace per RSS, con fallback ai record storici. La migrazione è progressiva e non altera GUID, pubblicazione, autore o archivio; gli hash storici restano validi. Nessun recupero massivo.
+- Il workflow ordina la memoria JSON per pubblicazione (mantiene anche record non utilizzabili), unendo sempre sul main più recente. Salva nello stesso commit `cache/rss_snapshot.xml` e `cache/rss_snapshot.json`. La seconda contiene impronte dei dati editoriali e dell'XML, numero di articoli e versione del generatore. Riutilizza i byte pubblici se corrispondono alla cache fusa; altrimenti genera una copia coerente. Non invia nuove notifiche per manutenzione del solo XML/cursore. Non è una seconda fonte editoriale.
+- Avvio: riusa XML valido soltanto se corrisponde alla cache (copia locale o GitHub), evitando una nuova data di costruzione/ETag. Copia mancante o diversa: ricostruzione prudente dalla cache. Il flusso automatico e l'archivio completo restano invariati. In caso di modifica incompatibile al formato, incrementare `feed_snapshot.VERSION`.
+- Robots del sottodominio dichiara News Sitemap e RSS. Nessun invio ripetuto a Google sullo stesso contenuto. Google non garantisce il download immediato per una sitemap inviata; gli ACK WebSub non dimostrano l'inclusione su Discover. Verificare sulla prossima pubblicazione: pubblicazione → cache → RSS/News XML → ACK → GET Google/ETag → disponibilità effettiva nella superficie News/Discover.

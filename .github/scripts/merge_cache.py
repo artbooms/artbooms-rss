@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from cache_safety import atomic_json, merge_cache
+from cache_safety import atomic_json, merge_cache, ordered_cache
 
 
 def main():
@@ -19,7 +19,9 @@ def main():
     with open(args.candidate, encoding="utf-8") as handle:
         candidate = json.load(handle)
     merged, stats = merge_cache(current, candidate)
-    if merged != current or Path(args.output).resolve() != Path(args.current).resolve():
+    merged = ordered_cache(merged)
+    if (merged != current or list(merged["items"]) != list(current["items"])
+            or Path(args.output).resolve() != Path(args.current).resolve()):
         atomic_json(args.output, merged)
     print(json.dumps(stats, sort_keys=True))
     if stats["candidate_rejected"]:
@@ -30,3 +32,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

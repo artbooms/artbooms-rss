@@ -19,7 +19,8 @@ from article_processor import (
 )
 from cache_safety import atomic_write, atomic_json, cache_entries, cache_transaction, merge_cache
 from cache_safety import parsed_time, with_editorial_authors
-from editorial_taxonomy import categories_for
+from feed_config import FEED_META, FEED_SELF_URL
+from feed_snapshot import input_version, read_local, validate as validate_snapshot, XML_NAME, MANIFEST_NAME
 from news_sitemap import NEWS_SITEMAP_URL, news_sitemap_view
 from news_sitemap_websub import notify_news_sitemap_topic
 from news_sitemap_retry import PendingNewsNotifications
@@ -28,7 +29,6 @@ from websub import feed_versions, observe_feed, publish_pending, resolve_state_p
 
 RAW_CACHE_URL = os.environ.get("RAW_CACHE_URL", "https://raw.githubusercontent.com/artbooms/artbooms-rss/main/cache/articles_cache.json")
 USER_AGENT = "ArtboomsRSS/1.0 (+https://www.artbooms.com)"
-FEED_SELF_URL = "https://rss.artbooms.com/rss"
 LEGACY_RENDER_HOST = "artbooms-rss-x6pc.onrender.com"
 FEED_PATH = os.environ.get("FEED_PATH", "feed.xml")
 POPULATE_INTERVAL = max(0.1, float(os.environ.get("POPULATE_INTERVAL", "120")))
@@ -149,26 +149,20 @@ def rebuild_feed():
         with cache_transaction(FEED_PATH):
             old = _load_snapshot()
             cache_bytes, cache_token = _read_file(CACHE_PATH)
-            entries = _cache_entries(json.loads(cache_bytes))
-            items = [i for i in entries.values() if "/blog/" in i["url"]]
-            if not items:
-                raise ValueError("Nessun articolo utilizzabile")
-            fields = ("url", "title", "description", "author", "published", "modified", "image")
-            editorial = [
-                ({k: i.get(k) for k in fields}, categories_for(i))
-                for i in sorted(items, key=lambda i: i["url"])
-            ]
-            digest = hashlib.sha256(json.dumps(editorial, sort_keys=True, ensure_ascii=True).encode()).hexdigest()
+            items, digest = input_version(json.loads(cache_bytes))
             if (old is not None and digest == _source_digest
                     and _file_token(FEED_PATH) == old[0]):
                 _source_token = cache_token
                 _feed_build_failed = False
                 return False
-            xml = build_rss(items, {
-                "title": "ARTBOOMS", "link": "https://www.artbooms.com",
-                "description": "ARTBOOMS è una rivista di arte contemporanea che pubblica notizie, mostre, analisi, recensioni e approfondimenti su arte, design, fotografia e cultura visiva.", "language": "it-IT",
-                "self": FEED_SELF_URL,
-            })
+            # Reuse a coherent persisted snapshot as-is. Do not assign a new
+            # lastBuildDate or ETag on a restart with unchanged article data.
+            persisted = read_local(CACHE_PATH, items, digest) if old is None else None
+            if persisted is not None:
+                xml = persisted
+                logger.info("RSS ripristinato dalla memoria XML valida")
+            else:
+                xml = build_rss(items, FEED_META)
             if isinstance(xml, tuple):
                 xml = xml[0]
             content = xml.encode("utf-8") if isinstance(xml, str) else xml
@@ -417,6 +411,41 @@ def start_background():
             _background_thread.start()
 
 
+def _restore_remote_snapshot():
+    global _source_token, _source_digest, _feed_build_failed
+    # The cache and snapshot are committed together, but separate HTTP fetches
+    # can still straddle a commit. Verify input and XML hashes before publishing.
+    if _load_snapshot() is not None or os.environ.get("CACHE_BOOTSTRAP_REMOTE", "1") != "1":
+        return
+    if not RAW_CACHE_URL.startswith("https://raw.githubusercontent.com/"):
+        return
+    try:
+        raw, cache_token = _read_file(CACHE_PATH)
+        items, digest = input_version(json.loads(raw))
+        if read_local(CACHE_PATH, items, digest) is not None:
+            return
+        base = RAW_CACHE_URL.rsplit("/", 1)[0] + "/"
+        headers = {"User-Agent": USER_AGENT, "Cache-Control": "no-cache"}
+        meta = requests.get(base + MANIFEST_NAME, headers=headers, timeout=10)
+        meta.raise_for_status()
+        manifest = meta.json()
+        if manifest.get("input_sha256") != digest:
+            return
+        response = requests.get(base + XML_NAME, headers=headers, timeout=15)
+        response.raise_for_status()
+        content = validate_snapshot(response.content, manifest, items, digest)
+        with cache_transaction(FEED_PATH):
+            # Keep a concurrently published valid copy rather than overwrite it.
+            if _load_snapshot() is None and _file_token(CACHE_PATH) == cache_token:
+                atomic_write(FEED_PATH, content)
+                _load_snapshot()
+                _source_token, _source_digest = cache_token, digest
+                _feed_build_failed = False
+                logger.info("RSS ripristinato dalla memoria XML GitHub verificata")
+    except Exception as exc:
+        logger.info("Copia XML GitHub non utilizzabile: ricostruzione dalla cache (%s)", type(exc).__name__)
+
+
 def start_worker():
     # Called after fork by Gunicorn, including when --preload is used.
     global _worker_started_at
@@ -428,6 +457,7 @@ def start_worker():
         if _load_snapshot() is None:
             raise
         logger.exception("Avvio con l'ultimo XML valido; cache da ripristinare")
+    _restore_remote_snapshot()
     rebuild_feed()
     if _load_snapshot() is None:
         raise RuntimeError("Avvio interrotto: nessun feed valido")
@@ -527,7 +557,7 @@ def news_sitemap():
 @app.route("/robots.txt")
 def robots_txt():
     return Response(
-        f"User-agent: *\nDisallow:\n\nSitemap: {NEWS_SITEMAP_URL}\n",
+        f"User-agent: *\nDisallow:\n\nSitemap: {NEWS_SITEMAP_URL}\nSitemap: {FEED_SELF_URL}\n",
         mimetype="text/plain",
     )
 

@@ -25,6 +25,7 @@ class ParserSignals(unittest.TestCase):
     def test_editorial_title_does_not_rewrite_seo(self):
         item = parse_article(URL, html=HTML)
         self.assertEqual(item["title"], HEADLINE)
+        self.assertEqual(item["seo_title"], SEO)
         self.assertEqual(extract_signals(HTML, URL)["title"], SEO)
 
     def test_actual_published_and_modified_remain_distinct(self):
@@ -124,3 +125,4 @@ class AuditSignals(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

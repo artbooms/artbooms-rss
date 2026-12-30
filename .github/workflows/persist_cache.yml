@@ -81,12 +81,17 @@ jobs:
                 "$CANDIDATE" \
                 cache/articles_cache.json
 
-              if [ -z "$(git status --porcelain -- cache/articles_cache.json)" ]; then
+              # Generate or reuse a validated full XML from the *merged* cache.
+              # A cursor-only edit cannot change the snapshot ETag.
+              python feed_snapshot.py cache/articles_cache.json --public
+              CACHE_CHANGED=0
+              if [ -n "$(git status --porcelain -- cache/articles_cache.json)" ]; then CACHE_CHANGED=1; fi
+              if [ -z "$(git status --porcelain -- cache/articles_cache.json cache/rss_snapshot.xml cache/rss_snapshot.json)" ]; then
                 echo "Nessun cambiamento nella cache."
                 exit 0
               fi
 
-              git add cache/articles_cache.json
+              git add cache/articles_cache.json cache/rss_snapshot.xml cache/rss_snapshot.json
               git commit -m "Persist cache $(date -u +'%Y-%m-%dT%H:%M:%SZ') [skip render]"
               REMERGE=0
             fi
@@ -106,7 +111,7 @@ jobs:
 
             if [ "$PUSH_STATUS" -eq 0 ]; then
               echo "Cache persistita correttamente."
-              echo "updated=true" >> "$GITHUB_OUTPUT"
+              if [ "$CACHE_CHANGED" -eq 1 ]; then echo "updated=true" >> "$GITHUB_OUTPUT"; fi
               exit 0
             fi
 
@@ -167,3 +172,4 @@ jobs:
             -d '{"ref":"main"}'
 
           echo "Update PWA Memory richiesto correttamente."
+

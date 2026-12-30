@@ -13,8 +13,8 @@ from article_parser import (
     extract_recent_article_links_from_blog_html, parse_article, fetch_html,
 )
 from cache_safety import (
-    HASH_FIELDS, valid_article, preserve_optional, article_hash,
-    merge_cache, cache_transaction, normalize, atomic_json, with_editorial_author, parsed_time,
+    EDITORIAL_FIELDS, valid_article, preserve_optional, article_hash,
+    merge_cache, cache_transaction, normalize, atomic_json, with_editorial_author, parsed_time, ordered_cache,
 )
 from news_sitemap_retry import NEWS_SECONDS
 
@@ -66,7 +66,9 @@ def _commit_cache(candidate, *, archive_base=None):
             if not candidate["items"]:
                 return current, current
         merged, stats = merge_cache(current, candidate, allow_empty_current=True)
-        if merged != current or not os.path.exists(CACHE_PATH):
+        merged = ordered_cache(merged)
+        if (merged != current or list(merged["items"]) != list(current["items"])
+                or not os.path.exists(CACHE_PATH)):
             atomic_json(CACHE_PATH, merged)
         if stats["invalid"] or stats["stale"] or stats["conflict"]:
             logger.warning("Protezione cache: %s", stats)
@@ -171,7 +173,7 @@ def _process_one(url, existing_item=None, session=None, *, known_items=None):
             logger.warning("Possibile correzione manuale, scheda conservata: %s", url)
             return previous, False
         if all((item.get(k) or "") == (previous.get(k) or "")
-               for k in ("url",) + HASH_FIELDS):
+               for k in ("url",) + EDITORIAL_FIELDS):
             return previous, False
     item["_hash"] = article_hash(item)
     item["_fetched_at"] = _now_iso()
@@ -309,3 +311,4 @@ def generate_items(force=False, *, on_new_publication=None, include_recent=True)
 
 def load_cache():
     return _load_cache()
+

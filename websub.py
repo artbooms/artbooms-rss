@@ -22,8 +22,7 @@ import requests
 from article_processor import CACHE_PATH
 from cache_safety import atomic_json, cache_transaction, _file_lock, _file_unlock
 
-WEBSUB_HUB_URL = "https://pubsubhubbub.appspot.com/"
-FEED_SELF_URL = "https://rss.artbooms.com/rss"
+from feed_config import WEBSUB_HUB_URL, FEED_SELF_URL
 HTTP_TIMEOUT = (3, 10)
 EVENT_TTL = 72 * 3600
 MAX_FEED_CHECKS = 40
