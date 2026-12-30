@@ -266,7 +266,7 @@ class SitemapReviewTests(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.mimetype, "text/plain")
         self.assertEqual(response.get_data(as_text=True).splitlines(),
-                         ["User-agent: *", "Disallow:", "", f"Sitemap: {news.NEWS_SITEMAP_URL}"])
+                         ["User-agent: *", "Disallow:", "", f"Sitemap: {news.NEWS_SITEMAP_URL}", f"Sitemap: {app.FEED_SELF_URL}"])
 
     def test_news_etag_tracks_new_publication_edits_and_expiry(self):
         published = datetime(2026, 10, 6, 12, tzinfo=timezone.utc)

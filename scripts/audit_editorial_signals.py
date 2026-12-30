@@ -230,8 +230,12 @@ def compare(page, cache=None, rss=None, news=None, sitemap=None):
             issue("canonical_mismatch", label, record_url, page["canonical"])
         if record.get("guid") and url_key(record["guid"]) != canonical:
             issue("guid_mismatch", label, record["guid"], page["canonical"])
-        if record.get("title") and normalized(record["title"]) != headline:
-            issue("derived_title_differs_from_h1", label, record["title"], headline, "review")
+        seo = normalized(page.get("seo_name") or page.get("title") or "")
+        allowed_titles = {headline, seo} if label == "RSS" else {headline}
+        if record.get("title") and normalized(record["title"]) not in allowed_titles:
+            issue("derived_title_unrecognized", label, record["title"], seo if label == "RSS" else headline, "review")
+        if label == "cache" and record.get("seo_title") and normalized(record["seo_title"]) != seo:
+            issue("seo_title_mismatch", label, record["seo_title"], seo, "review")
         for key in ("published", "modified"):
             if record.get(key) and instant(record[key]) is None:
                 issue("invalid_or_naive_date", label + "." + key, record[key], "date with timezone")
@@ -324,3 +328,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

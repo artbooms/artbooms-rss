@@ -14,11 +14,12 @@ from urllib.parse import urlsplit
 from editorial_authors import author_for
 
 REQUIRED_FIELDS = ("url", "title", "author", "published")
-OPTIONAL_FIELDS = ("description", "author", "image", "modified")
+OPTIONAL_FIELDS = ("description", "author", "image", "modified", "seo_title")
 HASH_FIELDS = (
     "title", "description", "author",
     "published", "modified", "image",
 )
+EDITORIAL_FIELDS = HASH_FIELDS + ("seo_title",)
 
 _XML_INVALID = re.compile(
     r"[^\x09\x0A\x0D\x20-\uD7FF\uE000-\uFFFD"
@@ -92,6 +93,10 @@ def preserve_optional(incoming, previous=None):
             else isinstance(old, str) and bool(old.strip())
         )
 
+        if not valid and key == "seo_title" and not old_valid:
+            # Missing SEO title must not modify the shape of legacy records.
+            result.pop(key, None)
+            continue
         if not valid:
             result[key] = (
                 old if old_valid
@@ -108,6 +113,11 @@ def article_hash(item):
         item.get(key) if isinstance(item.get(key), str) else ""
         for key in HASH_FIELDS
     )
+    # Old records remain verifiable byte-for-byte; only opt-in records with
+    # a real SEO title extend the historical hash.
+    seo = item.get("seo_title")
+    if isinstance(seo, str) and seo.strip():
+        basis += "\0seo_title\0" + seo
     return hashlib.sha256(
         basis.encode("utf-8", errors="surrogatepass")
     ).hexdigest()
@@ -155,6 +165,18 @@ def atomic_write(path, content):
     finally:
         if os.path.exists(temporary):
             os.remove(temporary)
+
+
+def ordered_cache(data):
+    """Order persisted articles by original publication, without discarding rows."""
+    result = dict(normalize(data, "cache", allow_empty=True))
+    items = result["items"]
+    def key(url):
+        item = items[url]
+        published = parsed_time(item.get("published")) if isinstance(item, dict) else None
+        return published or datetime.min.replace(tzinfo=timezone.utc)
+    result["items"] = {url: items[url] for url in sorted(sorted(items), key=key, reverse=True)}
+    return result
 
 
 def atomic_json(path, data):
@@ -338,7 +360,7 @@ def merge_cache(current, candidate, allow_empty_current=False):
         can_repair_watermark = before is None and after is not None and old_verified and incoming_verified
         same = all(
             (incoming.get(key) or "") == (old.get(key) or "")
-            for key in ("url",) + HASH_FIELDS
+            for key in ("url",) + EDITORIAL_FIELDS
         )
         if same:
             if can_repair_watermark:
@@ -400,3 +422,4 @@ def merge_cache(current, candidate, allow_empty_current=False):
         merged=len(output),
     )
     return merged, stats
+

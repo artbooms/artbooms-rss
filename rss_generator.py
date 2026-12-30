@@ -6,7 +6,7 @@ from html import unescape
 import re
 from cache_safety import valid_article, parsed_time, xml_text, with_editorial_author
 from editorial_taxonomy import categories_for
-from websub import WEBSUB_HUB_URL
+from feed_config import WEBSUB_HUB_URL
 
 logger = logging.getLogger("rss_generator")
 
@@ -51,7 +51,7 @@ def build_rss(items: list, meta: dict):
             logger.warning("Articolo senza titolo e descrizione: %s", it.get("url"))
             continue
 
-        raw_title = xml_text(it.get("title")).strip()
+        raw_title = xml_text(it.get("seo_title")).strip() or xml_text(it.get("title")).strip()
         if not raw_title:
             raw_title = "(senza titolo)"
         title = escape(xml_text(unescape(raw_title)))
@@ -130,3 +130,4 @@ def build_rss(items: list, meta: dict):
 
     logger.info("✅ RSS costruito con %d elementi effettivi.", len(rss_items))
     return rss
+

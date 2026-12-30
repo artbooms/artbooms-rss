@@ -190,7 +190,7 @@ def parse_article(url, html=None, session=None):
     except Exception as e:
         logger.exception("fetch_html failed for %s: %s", url, e)
         return {
-            "url": url, "title": None, "description": None,
+            "url": url, "title": None, "seo_title": None, "description": None,
             "author": None, "published": None, "modified": None,
             "content_text": "", "image": None,
         }
@@ -203,6 +203,11 @@ def parse_article(url, html=None, session=None):
     title = headline.get_text(" ", strip=True) if headline else None
     if not title:
         title = _first_meta(soup, [{"itemprop": "headline"}, {"itemprop": "name"}])
+    # Squarespace exposes the independently edited SEO title as itemprop=name.
+    # Do not let the generic site header substitute for it.
+    seo_title = _first_meta(soup, [{"itemprop": "name"}])
+    if not seo_title and soup.title:
+        seo_title = soup.title.get_text(" ", strip=True)
     canonical = soup.find("link", rel="canonical", href=True)
     canonical_url = (canonical["href"] if canonical is not None
                      else _first_meta(soup, [{"itemprop": "url"}]))
@@ -240,9 +245,11 @@ def parse_article(url, html=None, session=None):
     return {
         "url": canonical,
         "title": title,
+        "seo_title": seo_title,
         "description": description or "",
         "author": author,
         "published": pub_dt.isoformat() if pub_dt else None,
         "modified": mod_dt.isoformat() if mod_dt else None,
         "image": image_url,
     }
+

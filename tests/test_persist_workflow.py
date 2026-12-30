@@ -9,6 +9,7 @@ import sys
 import tempfile
 import unittest
 import yaml
+import feed_snapshot as fs
 from test_regressions import ROOT, VALID, cache, candidate, cs
 
 
@@ -28,8 +29,11 @@ class PersistWorkflowTests(unittest.TestCase):
         (self.seed/'.github/scripts').mkdir(parents=True);(self.seed/'cache').mkdir()
         shutil.copy(ROOT/'cache_safety.py',self.seed/'cache_safety.py')
         shutil.copy(ROOT/'editorial_authors.py',self.seed/'editorial_authors.py')
+        for name in ('feed_snapshot.py', 'feed_config.py', 'rss_generator.py', 'editorial_taxonomy.py'):
+            shutil.copy(ROOT/name,self.seed/name)
         shutil.copy(ROOT/'.github/scripts/merge_cache.py',self.seed/'.github/scripts/merge_cache.py')
         cs.atomic_json(self.seed/'cache/articles_cache.json',cache())
+        fs.persist(self.seed/'cache/articles_cache.json')
         git(self.seed,'add','.');git(self.seed,'commit','-m','initial fixture')
         git(self.seed,'remote','add','origin',str(self.bare));git(self.seed,'push','origin','main')
         git(self.root,'clone','-b','main',str(self.bare),str(self.runner))
@@ -41,20 +45,27 @@ class PersistWorkflowTests(unittest.TestCase):
     def run_step(self,data,git_wrapper=''):
         cs.atomic_json(self.download/'articles_cache.json',data)
         env=os.environ.copy();env.update(RUNNER_TEMP=str(self.download),GITHUB_OUTPUT=str(self.output),
-            PATH=str(Path(sys.executable).parent)+os.pathsep+env['PATH'],GIT_TERMINAL_PROMPT='0')
+            PATH=str(Path(sys.executable).parent)+os.pathsep+env['PATH'],GIT_TERMINAL_PROMPT='0',ARTBOOMS_SNAPSHOT_PUBLIC='0')
         env.update(TEST_RACE_SEED=str(self.seed), TEST_RACE_ONCE=str(self.root/'race'))
         return subprocess.run(['bash','--noprofile','--norc','-e','-o','pipefail','-c',git_wrapper+self.script],cwd=self.runner,env=env,capture_output=True,text=True)
 
     def persisted(self):
         return json.loads(git(self.bare,'show','main:cache/articles_cache.json'))
 
-    def assert_cache_commit(self):
+    def assert_cache_commit(self, snapshot_changed=True):
         message=git(self.bare,'log','-1','--format=%B','main')
         self.assertRegex(message,r'^Persist cache \d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z \[skip render\]$')
         # Render's marker must not suppress GitHub Actions or the PWA dispatch.
         for marker in ('[skip ci]','[ci skip]','[no ci]','[skip actions]','[actions skip]','skip-checks:'):
             self.assertNotIn(marker,message.lower())
-        self.assertEqual(git(self.bare,'diff-tree','--no-commit-id','--name-only','-r','main'),'cache/articles_cache.json')
+        paths = {'cache/articles_cache.json'}
+        if snapshot_changed: paths.update({'cache/rss_snapshot.xml', 'cache/rss_snapshot.json'})
+        self.assertEqual(set(git(self.bare,'diff-tree','--no-commit-id','--name-only','-r','main').splitlines()), paths)
+        # Prove the remote XML and data are from the same commit, even after races.
+        items, digest = fs.input_version(self.persisted())
+        xml = git(self.bare,'show','main:cache/rss_snapshot.xml').encode()
+        manifest = json.loads(git(self.bare,'show','main:cache/rss_snapshot.json'))
+        self.assertEqual(fs.validate(xml,manifest,items,digest),xml)
 
     def test_fetch_latest_then_merge_and_push_only_cache(self):
         # Main advances after checkout, exactly the race the workflow must handle.
@@ -84,7 +95,7 @@ class PersistWorkflowTests(unittest.TestCase):
         self.assertEqual(result.returncode,0,result.stdout+result.stderr)
         self.assertEqual(self.persisted(),incoming)
         self.assertEqual(self.output.read_text().splitlines(),['updated=true'])
-        self.assert_cache_commit()
+        self.assert_cache_commit(snapshot_changed=False)
 
     def test_non_fast_forward_remerges_original_download_with_new_manual_correction(self):
         manual = dict(VALID, title='Editorial correction during push')
@@ -145,6 +156,16 @@ git() {
         self.assertEqual(git(self.bare,'rev-parse','main'),before)
         self.assertNotIn('updated=true',self.output.read_text())
 
+    def test_first_snapshot_without_article_change_does_not_dispatch_pwa(self):
+        git(self.seed, 'rm', 'cache/rss_snapshot.xml', 'cache/rss_snapshot.json')
+        git(self.seed, 'commit', '-m', 'Fixture without snapshot')
+        git(self.seed, 'push', 'origin', 'main')
+        result = self.run_step(cache())
+        self.assertEqual(result.returncode, 0, result.stdout+result.stderr)
+        self.assertEqual(set(git(self.bare,'diff-tree','--no-commit-id','--name-only','-r','main').splitlines()),
+                         {'cache/rss_snapshot.xml','cache/rss_snapshot.json'})
+        self.assertNotIn('updated=true', self.output.read_text())
+
     def test_pwa_trigger_and_dispatch_schedule_are_preserved(self):
         self.assertEqual(set(self.workflow['on']),{'workflow_dispatch'})
         step=self.workflow['jobs']['persist']['steps'][-1]
@@ -168,3 +189,4 @@ git() {
 
 
 if __name__=='__main__':unittest.main(verbosity=2)
+
