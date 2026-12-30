@@ -7004,8 +7004,9 @@
       "published": "2019-04-09T10:56:00+02:00",
       "modified": "2020-02-08T02:51:10+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5cabc3a1517ad400019feb0e/1581126670984/ezgif.com-webp-to-jpg+%288%29.jpg?format=1500w",
-      "_hash": "549a22efcd5a19f47c952611001142034e3e29edb0919da1a514f54de4aa9b4b",
-      "_fetched_at": "2026-10-27T22:10:04.335032+00:00"
+      "_hash": "e470fafa0be0a4085fcd87ffe4e9a259f69a4fdf4ca852e56e085c7f88e27151",
+      "_fetched_at": "2026-12-30T23:14:22.226905+00:00",
+      "seo_title": "Alex Chinneck ha multi-zippato un edificio quattrocentesco di Milano in occasione della Design Week — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/mohamed-lghacham-street-art": {
       "url": "https://www.artbooms.com/blog/mohamed-lghacham-street-art",
@@ -7015,8 +7016,9 @@
       "published": "2019-04-08T11:06:00+02:00",
       "modified": "2020-01-17T02:31:48+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5cc63ff015fcc03ef0e4225b/1579224708541/ostend02019.jpg?format=1500w",
-      "_hash": "d3574d89252a06f30888067498ea16753dd259fedadfa2c0326ced7921b36cdc",
-      "_fetched_at": "2026-10-27T22:10:02.815422+00:00"
+      "_hash": "300aaaaa81dd6ca6546e4a94edeadc2b6fdfd4053d8a8f44db44e021acc8ce27",
+      "_fetched_at": "2026-12-30T23:14:20.821062+00:00",
+      "seo_title": "Mohamed L'Ghacham che trasforma le fotografie vintage in grandi murales — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/christo-jeanne-claude-arc-de-triomphe-impaccettato-parigi": {
       "url": "https://www.artbooms.com/blog/christo-jeanne-claude-arc-de-triomphe-impaccettato-parigi",
@@ -7026,8 +7028,9 @@
       "published": "2019-04-05T10:27:00+02:00",
       "modified": "2020-06-01T02:37:23+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ca676d753450a53329dd136/1590971843712/0L%27Arc+de+Triomphe%2C+Wrapped+-+L%27Arc+de+Triomphe%2C+Wrapped+%28Project+for+Paris%29+Place+de+l%27Etoile+%E2%80%93+Charles+de+Gaulle.jpg?format=1500w",
-      "_hash": "bf6dc41e1c912e993735f62af7799f81cc5f53af0fa742b5ca531e94e8185c70",
-      "_fetched_at": "2026-10-27T22:10:01.114579+00:00"
+      "_hash": "e91f2bfbd4f91f9c26ee5918e776749e5fba9913c55e9a6bb46f8efa3c88f249",
+      "_fetched_at": "2026-12-30T23:14:19.498933+00:00",
+      "seo_title": "La romantica installazione di Christo che impacchetterà l'Arc de Triomphe con corda rossa e 25mila metri quadri di tessuto blu  — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/jr-anamorfosi-the-secret-of-the-great-pyramid-louvre": {
       "url": "https://www.artbooms.com/blog/jr-anamorfosi-the-secret-of-the-great-pyramid-louvre",
@@ -12643,7 +12646,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 510,
-  "last_scan": "2026-12-30T22:59:18.865263+00:00",
+  "cursor": 513,
+  "last_scan": "2026-12-30T23:14:19.010308+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
