@@ -49,7 +49,10 @@ def _delay(delays, count):
 
 
 def _feed_items(content):
-    root = ET.fromstring(content)
+    try:
+        root = ET.fromstring(content)
+    except ET.ParseError as exc:
+        raise ValueError("XML RSS non valido") from exc
     channel = root.find("channel")
     if root.tag != "rss" or root.get("version") != "2.0" or channel is None:
         raise ValueError("RSS 2.0/channel assente")
