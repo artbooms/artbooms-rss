@@ -127,12 +127,14 @@ class WebSubHistoryTests(unittest.TestCase):
         self.assertGreater(len(encoded(document)), 880 * 1024)
         new_guids = {"https://www.artbooms.com/blog/new-%05d" % index for index in range(300)}
         canonical_guids = set(document["state"]["observed_guids"]) | new_guids
+        versions = {guid: {"digest": "a" * 64, "published": None, "modified": None}
+                    for guid in canonical_guids}
         uncompacted = copy.deepcopy(document)
-        publisher._reconcile(uncompacted, canonical_guids, self.now)
+        publisher._reconcile(uncompacted, versions, self.now)
         self.assertGreater(len(encoded(uncompacted)), MAX_DOCUMENT_BYTES)
         fake = FakeGitHubSession(document)
         result = publisher._transaction(self.store(fake), lambda candidate:
-            publisher._reconcile(candidate, canonical_guids, self.now), now=self.now)
+            publisher._reconcile(candidate, versions, self.now), now=self.now)
         self.assertLess(len(encoded(result)), MAX_DOCUMENT_BYTES)
         self.assertEqual(result["completed"], {})
         self.assertEqual(set(result["state"]["observed_guids"]), canonical_guids)
@@ -155,7 +157,8 @@ class WebSubHistoryTests(unittest.TestCase):
                     barrier.wait(timeout=10)
                 return snapshot
         changes = (
-            lambda candidate: publisher._reconcile(candidate, {OLD, NEW, PENDING, LATER}, self.now),
+            lambda candidate: publisher._reconcile(candidate, {guid: {"digest": "a" * 64, "published": None, "modified": None}
+                                                          for guid in (OLD, NEW, PENDING, LATER)}, self.now),
             lambda candidate: publisher._finish(candidate, pending["id"], pending["lease_token"], self.now, accepted=True))
         results, errors = [], []
         def worker(change):
@@ -305,3 +308,4 @@ class WebSubHistoryTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
