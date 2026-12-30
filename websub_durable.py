@@ -31,12 +31,24 @@ _default_store = None
 _default_config = None
 _retry_not_before = 0
 IDLE_CHECK_INTERVAL = 600
+RECENT_REVISION_WINDOW = 48 * 3600
 _idle_checkpoint = None
 logger = legacy.logger
 
 
 def _finite(value):
     return type(value) in (int, float) and math.isfinite(value)
+
+
+def _digest(value):
+    return isinstance(value, str) and len(value) == 64 and all(
+        char in "0123456789abcdef" for char in value)
+
+
+def _validate_versions(versions, guids):
+    if not isinstance(versions, dict) or not set(versions).issubset(guids) or any(
+            not _digest(digest) for digest in versions.values()):
+        raise ValueError("Impronte delle versioni WebSub non valide")
 
 
 def _validate_document(document):
@@ -54,9 +66,18 @@ def _validate_document(document):
     if state["version"] != 2:
         raise ValueError("La migrazione durevole richiede lo stato v2 originale")
     pending_ids = {event["id"] for event in state["pending"]}
+    recent = document.get("recent_revisions", {})
+    if not isinstance(recent, dict) or not set(recent).issubset(state["observed_guids"]):
+        raise ValueError("Memoria versioni RSS non valida")
+    for record in recent.values():
+        if (not isinstance(record, dict) or not _digest(record.get("digest"))
+                or not _finite(record.get("published"))
+                or (record.get("modified") is not None and not _finite(record["modified"]))):
+            raise ValueError("Versione recente RSS non valida")
     for event in state["pending"]:
         if len(set(event["guids"])) != len(event["guids"]):
             raise ValueError("GUID evento durevole duplicati")
+        _validate_versions(event.get("versions", {}), event["guids"])
         if "lease_token" in event or "lease_until" in event:
             if (not isinstance(event.get("lease_token"), str) or not event["lease_token"]
                     or not _finite(event.get("lease_until"))):
@@ -75,6 +96,9 @@ def _validate_document(document):
                 or not 0 <= receipt["feed_checks"] <= legacy.MAX_FEED_CHECKS
                 or not _finite(receipt.get("expires_at"))):
             raise ValueError("Conferma durevole WebSub non valida")
+        _validate_versions(receipt.get("versions", {}), receipt["guids"])
+        if "public_etag" in receipt and not _digest(receipt["public_etag"]):
+            raise ValueError("ETag pubblico della ricevuta non valido")
     return document
 
 
@@ -172,24 +196,59 @@ def _complete(document, event, status, now):
         "status": status, "at": now, "guids": list(event["guids"]),
         "hub_attempts": event["hub_attempts"], "feed_checks": event["feed_checks"],
         "expires_at": event["expires_at"]}
+    if "versions" in event:
+        document["completed"][event["id"]]["versions"] = dict(event["versions"])
+    if status == "accepted" and "public_etag" in event:
+        document["completed"][event["id"]]["public_etag"] = event["public_etag"]
     document["state"]["pending"].remove(event)
 
 
-def _reconcile(document, guids, now):
+def _reconcile(document, versions, now):
     if not _active(document):
         return
     state = document["state"]
+    guids = set(versions)
     new = guids.difference(state["observed_guids"])
     if new:
         state["observed_guids"] = sorted(set(state["observed_guids"]) | guids)
+    # The migration baselines already-known items without replaying the archive.
+    # Only real edits of recent stories get a new event; unchanged bytes, channel
+    # build dates, archive maintenance and restarts do not constitute an edit.
+    previous = document.get("recent_revisions", {})
+    recent = {guid: record for guid, record in previous.items()
+              if 0 <= now - record["published"] < RECENT_REVISION_WINDOW}
+    changed = set(new)
+    for guid, version in versions.items():
+        published = version["published"]
+        if published is None or not 0 <= now - published < RECENT_REVISION_WINDOW:
+            continue
+        old = recent.get(guid)
+        if old is not None:
+            # A stale cache restored on a new worker must not revert a newer
+            # editorial revision already observed by the previous worker.
+            if (old.get("modified") is not None and version.get("modified") is not None
+                    and version["modified"] < old["modified"]):
+                continue
+            if old["digest"] != version["digest"]:
+                changed.add(guid)
+        recent[guid] = version
+    if recent or "recent_revisions" in document:
+        document["recent_revisions"] = recent
+
+    # If a changed story already has an unleased pending notification, that
+    # notification will serve its latest version; do not reset its retry budget.
+    for event in state["pending"]:
+        if not _leased(event, now) and not legacy._exhausted(event, now):
+            changed.difference_update(event["guids"])
+    if changed:
         untouched = next((event for event in reversed(state["pending"])
                           if event["hub_attempts"] == event["feed_checks"] == 0
                           and not _leased(event, now)
                           and 0 <= now - event["created_at"] <= legacy.COALESCE_WINDOW), None)
         if untouched is not None:
-            untouched["guids"] = sorted(set(untouched["guids"]) | new)
+            untouched["guids"] = sorted(set(untouched["guids"]) | changed)
         else:
-            state["pending"].append({"id": uuid.uuid4().hex, "guids": sorted(new),
+            state["pending"].append({"id": uuid.uuid4().hex, "guids": sorted(changed),
                 "hub_attempts": 0, "feed_checks": 0, "created_at": now,
                 "expires_at": now + legacy.EVENT_TTL, "next_attempt_at": 0})
     for event in list(state["pending"]):
@@ -197,28 +256,51 @@ def _reconcile(document, guids, now):
             _complete(document, event, "expired", now)
 
 
-def _reserve_feed(document, token, now):
+def _reserve_feed(document, token, now, versions):
     if not _active(document):
         return
     event = next((candidate for candidate in document["state"]["pending"]
                   if candidate["next_attempt_at"] <= now and not _leased(candidate, now)
                   and not legacy._exhausted(candidate, now)), None)
     if event is not None:
+        # Capture the intended revisions in the same durable transaction as the
+        # reservation. Prefer the newest known recent revision to a cold/stale
+        # instance's local copy. Keep the prior expectation if a URL is absent.
+        recent = document.get("recent_revisions", {})
+        expected = dict(event.get("versions", {}))
+        for guid in event["guids"]:
+            version = recent.get(guid) or versions.get(guid)
+            if version is not None:
+                expected[guid] = version["digest"]
+        event["versions"] = expected
         event["feed_checks"] += 1
         event.update(lease_token=token, lease_until=now + LEASE_SECONDS,
                      next_attempt_at=min(event["expires_at"], now +
                          legacy._delay(legacy.FEED_RETRY_DELAYS, event["feed_checks"])))
 
 
-def _reserve_hub(document, identifier, token, now):
+def _reserve_hub(document, identifier, token, now, public_etag):
     event = _owned(document, identifier, token)
     if (not _active(document) or event is None or not _leased(event, now)
             or now >= event["expires_at"] or event["hub_attempts"] >= legacy.MAX_HUB_ATTEMPTS):
         return
+    if not _revision_current(document, event):
+        # A concurrent publication superseded the checked version. The next
+        # cycle rechecks the public bytes; no hub POST budget is consumed.
+        event.pop("lease_token", None)
+        event.pop("lease_until", None)
+        return
+    event["public_etag"] = public_etag
     event["hub_attempts"] += 1
     event["lease_until"] = now + LEASE_SECONDS
     event["next_attempt_at"] = min(event["expires_at"], now +
         legacy._delay(legacy.HUB_RETRY_DELAYS, event["hub_attempts"]))
+
+
+def _revision_current(document, event):
+    recent = document.get("recent_revisions", {})
+    return all(guid not in recent or recent[guid]["digest"] == digest
+               for guid, digest in event.get("versions", {}).items())
 
 
 def _finish(document, identifier, token, now, accepted=False, terminal=False, retry_after=None):
@@ -268,8 +350,8 @@ def run(content, store=None, now=None):
                 return False
         if not explicit_store:
             _idle_checkpoint = None
-        guids = legacy._feed_guids(content)
-        document = _transaction(store, lambda doc: _reconcile(doc, guids, clock()), now=clock)
+        versions = legacy.feed_versions(content)
+        document = _transaction(store, lambda doc: _reconcile(doc, versions, clock()), now=clock)
         if not _active(document):
             return False
         if not any(event["next_attempt_at"] <= clock() and not _leased(event, clock())
@@ -279,22 +361,22 @@ def run(content, store=None, now=None):
                 _idle_checkpoint = (store, digest, clock())
             return False
         token = uuid.uuid4().hex
-        document = _transaction(store, lambda doc: _reserve_feed(doc, token, clock()), now=clock)
+        document = _transaction(store, lambda doc: _reserve_feed(doc, token, clock(), versions), now=clock)
         event = next((candidate for candidate in document["state"]["pending"]
                       if candidate.get("lease_token") == token), None)
         if event is None or not _leased(event, clock()):
             return False
         identifier = event["id"]
         try:
-            legacy._public_feed_ready(event["guids"])
+            public_etag = legacy._public_feed_ready(event["guids"], event["versions"])
         except Exception as exc:
             retry_after = getattr(exc, "retry_after", None)
             _transaction(store, lambda doc: _finish(doc, identifier, token, clock(),
                                                     retry_after=retry_after), now=clock)
-            logger.warning("WebSub GitHub: feed non pronto, evento %s; POST non consumati", identifier)
+            logger.warning("WebSub GitHub: feed non pronto/versione non confermata, evento %s; POST non consumati", identifier)
             return False
         previous_attempts = event["hub_attempts"]
-        document = _transaction(store, lambda doc: _reserve_hub(doc, identifier, token, clock()), now=clock)
+        document = _transaction(store, lambda doc: _reserve_hub(doc, identifier, token, clock(), public_etag), now=clock)
         event = _owned(document, identifier, token)
         if event is None or event["hub_attempts"] != previous_attempts + 1:
             return False
@@ -304,6 +386,9 @@ def run(content, store=None, now=None):
         event = _owned(document, identifier, token)
         if (not _active(document) or event is None or not _leased(event, clock())
                 or clock() >= event["expires_at"]):
+            return False
+        if not _revision_current(document, event):
+            _transaction(store, lambda doc: _finish(doc, identifier, token, clock()), now=clock)
             return False
         accepted, terminal, retry_after = False, False, None
         try:
@@ -327,8 +412,9 @@ def run(content, store=None, now=None):
             accepted=accepted, terminal=terminal, retry_after=retry_after), now=clock)
         acknowledged = document["completed"].get(identifier, {}).get("status") == "accepted"
         if accepted and acknowledged:
-            logger.info("WebSub GitHub: conferma durevole evento %s (%d GUID), POST %d",
-                        identifier, len(event["guids"]), event["hub_attempts"])
+            logger.info("WebSub GitHub: conferma durevole evento %s (%d GUID), POST %d, "
+                        "RSS ETag=%s (accettazione hub, non distribuzione)",
+                        identifier, len(event["guids"]), event["hub_attempts"], public_etag)
             return True
         return False
     except (StoreError, ValueError, TypeError, KeyError) as exc:
@@ -344,3 +430,4 @@ def run(content, store=None, now=None):
     finally:
         if lock is not None:
             lock.release()
+
