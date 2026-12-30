@@ -452,6 +452,102 @@ class DurablePublisherTests(unittest.TestCase):
     def event(self):
         return self.fake.document()["state"]["pending"][0]
 
+    def recent_feed(self, title="Prima versione", *, modified=None, build=None,
+                    published=None, guid=None):
+        from rss_generator import build_rss
+        instant = datetime.fromtimestamp(self.now, timezone.utc)
+        published = published or (instant - timedelta(minutes=10)).isoformat()
+        item = {"url": guid or self.new, "title": title, "description": "Testo",
+                "author": "natasha barbieri", "published": published,
+                "modified": modified or published, "image": "https://example.org/a.jpg"}
+        return build_rss([item], {"title": "ARTBOOMS", "description": "Arte",
+                         "build_time": build or instant}).encode()
+
+    def test_revision_requires_public_item_match_and_corrected_title_notifies(self):
+        from websub import feed_versions
+        first = self.recent_feed()
+        self.get.return_value = Mock(status_code=200, content=first, headers={})
+        self.assertTrue(self.publisher.run(first, store=self.store(), now=self.now))
+        first_receipt = next(iter(self.fake.document()["completed"].values()))
+        self.assertEqual(first_receipt["public_etag"], hashlib.sha256(first).hexdigest())
+        self.assertEqual(first_receipt["versions"][self.new],
+                         feed_versions(first)[self.new]["digest"])
+        self.now += 60
+        corrected = self.recent_feed("Titolo corretto",
+            published= datetime.fromtimestamp(self.now - 660, timezone.utc).isoformat(),
+            modified=datetime.fromtimestamp(self.now, timezone.utc).isoformat())
+        # A stale CDN response with the right GUID is NOT sufficient.
+        self.assertFalse(self.publisher.run(corrected, store=self.store(), now=self.now))
+        self.assertEqual(self.post.call_count, 1)
+        pending = self.event()
+        self.assertEqual(pending["hub_attempts"], 0)
+        self.assertEqual(pending["versions"][self.new], feed_versions(corrected)[self.new]["digest"])
+        self.now = pending["next_attempt_at"]
+        self.get.return_value = Mock(status_code=200, content=corrected, headers={})
+        self.assertTrue(self.publisher.run(corrected, store=self.store(), now=self.now))
+        self.assertEqual(self.post.call_count, 2)
+        self.assertEqual(len(self.fake.document()["completed"]), 2)
+        # Fresh client and unchanged editorial version do not replay it.
+        self.assertFalse(self.publisher.run(corrected, store=self.store(), now=self.now))
+        self.assertEqual(self.post.call_count, 2)
+
+    def test_stale_feed_header_cannot_consume_hub_attempt(self):
+        content = self.recent_feed()
+        self.get.return_value = Mock(status_code=200, content=content,
+                                     headers={"X-Artbooms-Feed-State": "stale"})
+        self.assertFalse(self.publisher.run(content, store=self.store(), now=self.now))
+        self.post.assert_not_called()
+        self.assertEqual(self.event()["hub_attempts"], 0)
+
+    def test_cold_build_date_and_existing_guid_migration_do_not_replay(self):
+        from websub import feed_versions
+        first = self.recent_feed(guid=self.old)
+        self.assertFalse(self.publisher.run(first, store=self.store(), now=self.now))
+        self.assertIn(self.old, self.fake.document()["recent_revisions"])
+        later = self.recent_feed(guid=self.old,
+            build=datetime.fromtimestamp(self.now + 300, timezone.utc))
+        self.assertNotEqual(first, later)
+        self.assertEqual(feed_versions(first), feed_versions(later))
+        self.assertFalse(self.publisher.run(later, store=self.store(), now=self.now))
+        self.post.assert_not_called()
+
+    def test_old_snapshot_cannot_undo_newer_recent_revision(self):
+        first = self.recent_feed(guid=self.old)
+        self.assertFalse(self.publisher.run(first, store=self.store(), now=self.now))
+        newer = self.recent_feed("Titolo nuovo", guid=self.old,
+                                 modified=datetime.fromtimestamp(self.now, timezone.utc).isoformat())
+        self.get.return_value = Mock(status_code=200, content=newer, headers={})
+        self.assertTrue(self.publisher.run(newer, store=self.store(), now=self.now))
+        known = self.fake.document()["recent_revisions"][self.old]
+        self.assertFalse(self.publisher.run(first, store=self.store(), now=self.now))
+        self.assertEqual(self.fake.document()["recent_revisions"][self.old], known)
+        self.post.assert_called_once()
+
+    def test_edit_while_pending_preserves_deadline_and_retry_budget(self):
+        first = self.recent_feed()
+        self.get.return_value = Mock(status_code=503, content=b"", headers={})
+        self.assertFalse(self.publisher.run(first, store=self.store(), now=self.now))
+        pending = copy.deepcopy(self.event())
+        updated = self.recent_feed("Correzione", modified=datetime.fromtimestamp(
+            self.now, timezone.utc).isoformat())
+        self.assertFalse(self.publisher.run(updated, store=self.store(), now=self.now))
+        self.assertEqual(len(self.fake.document()["state"]["pending"]), 1)
+        self.assertEqual(self.event()["id"], pending["id"])
+        self.assertEqual(self.event()["expires_at"], pending["expires_at"])
+        self.assertEqual(self.event()["feed_checks"], pending["feed_checks"])
+        self.now = pending["next_attempt_at"]
+        self.get.return_value = Mock(status_code=200, content=updated, headers={})
+        self.assertTrue(self.publisher.run(updated, store=self.store(), now=self.now))
+        self.post.assert_called_once()
+
+    def test_archived_edit_does_not_republish(self):
+        published = datetime.fromtimestamp(self.now - 3 * 86400, timezone.utc).isoformat()
+        first = self.recent_feed(guid=self.old, published=published)
+        self.assertFalse(self.publisher.run(first, store=self.store(), now=self.now))
+        updated = self.recent_feed("Titolo vecchio corretto", guid=self.old, published=published)
+        self.assertFalse(self.publisher.run(updated, store=self.store(), now=self.now))
+        self.post.assert_not_called()
+
     def test_canonical_feed_reconciles_one_new_guid_and_persists_ack_across_fresh_clients(self):
         def accepted(*args, **kwargs):
             event = self.event()
@@ -707,6 +803,10 @@ class DurablePublisherTests(unittest.TestCase):
             # the Git Data fake represents the external authoritative state.
             service.runtime.cleanup()
             restored = self.make_service(cache_bytes)
+            # The public feed must now match the intended item's actual bytes,
+            # not a GUID-only synthetic XML with different metadata.
+            self.get.return_value = Mock(status_code=200,
+                content=restored.client.get("/rss").data, headers={})
             restored.application._notify_websub()
             self.post.assert_called_once()
             self.assertEqual(set(self.fake.document()["state"]["observed_guids"]), {self.old, self.new})
@@ -724,3 +824,4 @@ class DurablePublisherTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+

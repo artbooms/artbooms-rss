@@ -82,6 +82,32 @@ class HttpReviewTests(unittest.TestCase):
         self.assertEqual(root.findtext("./channel/item/guid"), ITEM["url"])
         self.assertEqual(root.findtext("./channel/item/pubDate"), old.findtext("./channel/item/pubDate"))
 
+    def test_warm_cache_update_and_cold_reload_produce_same_editorial_feed(self):
+        import websub
+        import article_processor
+        first = self.client.get("/rss")
+        # Use the same merge path as automatic discovery.
+        new = dict(ITEM, url="https://www.artbooms.com/blog/new-revision-test",
+                   title="Nuovo articolo", published="2026-10-02T10:00:00+02:00",
+                   _fetched_at="2026-10-02T10:01:00+02:00")
+        new["_hash"] = cs.article_hash(new)
+        with patch.object(article_processor, "CACHE_PATH", str(self.cache)):
+            article_processor._commit_cache({"items": {new["url"]: new}})
+        warm = self.client.get("/rss", headers={"If-None-Match": first.headers["ETag"]})
+        self.assertEqual(warm.status_code, 200)
+        self.assertIn(new["url"].encode(), warm.data)
+        self.assertEqual(self.client.get("/rss", headers={"If-None-Match": warm.headers["ETag"]}).status_code, 304)
+        persisted = self.cache.read_bytes()
+        # Emulate losing all RAM and the generated XML while preserving JSON.
+        self.feed.unlink()
+        app._snapshot = app._source_token = app._source_digest = None
+        app.start_worker()
+        cold = self.client.get("/rss")
+        self.assertEqual(cold.status_code, 200)
+        self.assertEqual(websub.feed_versions(warm.data), websub.feed_versions(cold.data))
+        self.assertEqual(app._editorial_xml(warm.data), app._editorial_xml(cold.data))
+        self.assertEqual(self.cache.read_bytes(), persisted)
+
     def test_last_modified_cannot_hide_changed_feed_when_etag_misses(self):
         self.client.get("/rss")
         cs.atomic_json(self.cache, cache(dict(ITEM, description="Testo cambiato")))
@@ -309,4 +335,5 @@ class SitemapReviewTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
 

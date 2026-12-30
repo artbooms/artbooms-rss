@@ -6,6 +6,7 @@ POST is inherently ambiguous: WebSub has no publisher idempotency key, so a
 bounded retry may repeat that request (including after a crash before the ack).
 """
 import errno
+import hashlib
 import json
 import logging
 import math
@@ -47,8 +48,11 @@ def _delay(delays, count):
     return delays[min(count - 1, len(delays) - 1)]
 
 
-def _feed_guids(content):
-    root = ET.fromstring(content)
+def _feed_items(content):
+    try:
+        root = ET.fromstring(content)
+    except ET.ParseError as exc:
+        raise ValueError("XML RSS non valido") from exc
     channel = root.find("channel")
     if root.tag != "rss" or root.get("version") != "2.0" or channel is None:
         raise ValueError("RSS 2.0/channel assente")
@@ -65,7 +69,39 @@ def _feed_guids(content):
     guids = [(item.findtext("guid") or "").strip() for item in items]
     if any(not guid for guid in guids) or len(set(guids)) != len(guids):
         raise ValueError("GUID RSS mancanti o duplicati")
-    return set(guids)
+    return dict(zip(guids, items))
+
+
+def _feed_guids(content):
+    return set(_feed_items(content))
+
+
+def feed_versions(content):
+    """Fingerprint the actual item served, not the changing channel build date.
+
+    Dates/metadata remain in the RSS. Ignore whitespace between XML elements;
+    include all item fields (including real editorial modification timestamps).
+    """
+    def semantic(node):
+        return [node.tag, sorted(node.attrib.items()), (node.text or "").strip(),
+                [semantic(child) for child in node]]
+
+    def published_epoch(item):
+        try:
+            dt = parsedate_to_datetime(item.findtext("pubDate") or "")
+            return dt.timestamp() if dt.tzinfo is not None else None
+        except (ValueError, TypeError, OverflowError):
+            return None
+
+    from cache_safety import parsed_time
+    result = {}
+    for guid, item in _feed_items(content).items():
+        modified = parsed_time(item.findtext("{http://purl.org/dc/terms/}modified"))
+        digest = hashlib.sha256(json.dumps(semantic(item), ensure_ascii=True,
+                                          separators=(",", ":")).encode()).hexdigest()
+        result[guid] = {"digest": digest, "published": published_epoch(item),
+                        "modified": modified.timestamp() if modified else None}
+    return result
 
 
 def _validate_state(state):
@@ -295,7 +331,7 @@ def _retry_after(response):
         return None
 
 
-def _public_feed_ready(guids):
+def _public_feed_ready(guids, expected_versions=None):
     response = requests.get(FEED_SELF_URL, headers=dict(HEADERS, **{"Cache-Control": "no-cache"}),
                             timeout=HTTP_TIMEOUT, allow_redirects=False)
     try:
@@ -303,8 +339,18 @@ def _public_feed_ready(guids):
             error = ValueError("Feed pubblico HTTP %s" % response.status_code)
             error.retry_after = _retry_after(response)
             raise error
+        if response.headers.get("X-Artbooms-Feed-State", "").lower() == "stale":
+            raise ValueError("Feed pubblico esplicitamente marcato come obsoleto")
         if not set(guids).issubset(_feed_guids(response.content)):
             raise ValueError("Nuovi GUID non ancora presenti nel feed pubblico")
+        if expected_versions:
+            actual = feed_versions(response.content)
+            if any(actual.get(guid, {}).get("digest") != digest
+                   for guid, digest in expected_versions.items()):
+                raise ValueError("Versione degli articoli nel feed pubblico non aggiornata")
+        # Same hash as the RSS response ETag; correlate with crawler access
+        # logs without treating a GET by us or a hub ACK as reader delivery.
+        return hashlib.sha256(response.content).hexdigest()
     finally:
         response.close()
 
@@ -373,3 +419,4 @@ def publish_pending(state_path=None):
     except Exception:
         logger.warning("WebSub: pubblicazione/stato non disponibile; RSS conservato", exc_info=True)
         return False
+

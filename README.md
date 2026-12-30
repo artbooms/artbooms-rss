@@ -26,7 +26,13 @@ Al primo avvio senza stato, l'archivio costituisce la baseline senza notifiche. 
 
 Un deploy che perda i file locali ricrea la baseline senza ritrasmettere l'archivio; gli eventi non confermati del vecchio stato non sono recuperabili. Anche un restart Render puo sostituire l'istanza e perdere il filesystem temporaneo. Cambiare `WEBSUB_STATE_PATH` non trasferisce automaticamente il JSON precedente: un eventuale trasferimento richiede una procedura coordinata per evitare di ripristinare ACK arretrati. Uno stato corrotto viene conservato e disabilita gli invii finche non viene ripristinato. La persistenza storica della cache resta invariata.
 
-WebSub non fornisce una chiave di idempotenza publisher: un timeout dopo l'accettazione o un crash prima del salvataggio della conferma puo produrre un POST duplicato nel retry limitato. I normali controlli, ricostruzioni, riavvii e cambiamenti dei metadati di GUID esistenti non generano nuovi eventi.
+WebSub non fornisce una chiave di idempotenza publisher: un timeout dopo l'accettazione o un crash prima del salvataggio della conferma puo produrre un POST duplicato nel retry limitato. I normali controlli, ricostruzioni e riavvii non generano nuovi eventi. Il backend locale conserva il comportamento storico dei soli GUID nuovi.
+
+### Memoria delle versioni nel backend GitHub
+
+Con `WEBSUB_BACKEND=github` lo stato durevole registra anche l'impronta semantica dei singoli elementi RSS pubblicati nelle ultime 48 ore. La prima osservazione registra una baseline per i GUID gia noti senza reinviare l'archivio. Una modifica effettiva dei metadati RSS di un articolo recente (incluso il suo vero `dcterms:modified`) viene notificata con lo stesso GUID; `lastBuildDate` del canale, riavvii e aggiornamenti del cursore non causano invii. Gli elementi fuori dalla finestra conservano il comportamento storico dei nuovi GUID. Se un invio e gia in attesa, il controllo usa la versione piu recente nota senza azzerare il budget o la scadenza.
+
+Prima del POST si richiede il topic canonico senza parametri e si controllano HTTP 200, assenza del flag stale, hub/self, GUID e corrispondenza delle versioni degli articoli in attesa. Una risposta vecchia con lo stesso GUID non consuma il budget POST. Una scheda con data di modifica precedente alla versione gia osservata non puo farla regredire. Il controllo registra l'ETag SHA-256 dei byte pubblici, memorizzato come `public_etag` nella ricevuta durevole accettata. Ogni nuova costruzione registra anche le coppie GUID/impronta degli articoli recenti con l'ETag del feed; confrontare `xml_etag` nei log delle richieste Google verificate per ricostruire quale versione e stata scaricata, anche se l'archivio cambia nel frattempo. La ricevuta del hub non attesta ne l'acquisizione in Search/News ne la visualizzazione in Discover. Non si reinviano automaticamente contenuti invariati per tentare di forzare Google.
 
 ### Alternative di persistenza da approvare separatamente
 
@@ -82,3 +88,4 @@ Le prove Gunicorn e di leadership richiedono Linux; le prove Git usano repositor
 Verificare deploy Live, RSS e alias, sitemap, una nuova pubblicazione e la persistenza successiva. Verificare la ricezione reale in Feedly e l'invio della sitemap in Search Console, con proprieta che copra rss.artbooms.com e www.artbooms.com. Il vecchio URL onrender.com richiede l'abilitazione del sottodominio nelle impostazioni Render: il codice non supera un blocco di routing.
 
 Un RSS leggibile e una sitemap valida aiutano la scoperta e la conservazione dei contenuti; non garantiscono l'indicizzazione, l'inclusione in Google News o impressioni Discover.
+

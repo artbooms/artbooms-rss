@@ -41,7 +41,7 @@ class IdlePublisherTests(unittest.TestCase):
         self.stack.enter_context(patch.object(durable, "_store_from_env", return_value=self.store))
         self.stack.enter_context(patch.object(durable, "_retry_not_before", 0))
         self.stack.enter_context(patch.object(durable, "_idle_checkpoint", None))
-        self.public = self.stack.enter_context(patch.object(durable.legacy, "_public_feed_ready"))
+        self.public = self.stack.enter_context(patch.object(durable.legacy, "_public_feed_ready", return_value="a" * 64))
         self.post = self.stack.enter_context(patch.object(durable.requests, "post",
             return_value=Mock(status_code=204, headers={})))
 
@@ -71,6 +71,8 @@ class IdlePublisherTests(unittest.TestCase):
         receipt = next(iter(state["completed"].values()))
         self.assertEqual((receipt["status"], receipt["guids"]), ("accepted", [NEW]))
         self.assertEqual((receipt["hub_attempts"], receipt["feed_checks"]), (1, 1))
+        self.assertEqual(receipt["public_etag"], "a" * 64)
+        self.assertEqual(receipt["versions"][NEW], durable.legacy.feed_versions(feed(OLD, NEW))[NEW]["digest"])
         self.run_cycle(OLD, NEW)
         self.now += 120
         self.run_cycle(OLD, NEW)
@@ -259,3 +261,4 @@ class NewsExperimentTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

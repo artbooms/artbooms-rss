@@ -24,7 +24,7 @@ from news_sitemap import NEWS_SITEMAP_URL, news_sitemap_view
 from news_sitemap_websub import notify_news_sitemap_topic
 from news_sitemap_retry import PendingNewsNotifications
 from rss_generator import build_rss
-from websub import observe_feed, publish_pending, resolve_state_path
+from websub import feed_versions, observe_feed, publish_pending, resolve_state_path
 
 RAW_CACHE_URL = os.environ.get("RAW_CACHE_URL", "https://raw.githubusercontent.com/artbooms/artbooms-rss/main/cache/articles_cache.json")
 USER_AGENT = "ArtboomsRSS/1.0 (+https://www.artbooms.com)"
@@ -184,9 +184,23 @@ def rebuild_feed():
             _feed_build_failed = False
             if changed:
                 logger.info("Feed pubblicato: %d articoli", len(items))
+            published_snapshot = _snapshot
         # Separate notification state never participates in cache/feed writes.
         # Network publication runs only in the background after public readiness.
         observe_feed(_snapshot[1], state_path=resolve_state_path(CACHE_PATH))
+        if changed:
+            # Correlate a crawler GET with the exact recent item versions even
+            # if an unrelated archive edit changes its ETag. Work on immutable
+            # bytes outside the file transaction; never invalidate a valid feed.
+            try:
+                now = time.time()
+                for guid, version in feed_versions(published_snapshot[1]).items():
+                    published = version["published"]
+                    if published is not None and 0 <= now - published < 48 * 3600:
+                        logger.info("RSS revisione pubblica: etag=%s guid=%s digest=%s",
+                                    published_snapshot[2], guid, version["digest"])
+            except Exception:
+                logger.warning("RSS: impronte diagnostiche non disponibili", exc_info=True)
         return changed
     except Exception:
         _feed_build_failed = True
@@ -529,3 +543,4 @@ def wake():
 if __name__ == "__main__":
     start_worker()
     app.run(host="0.0.0.0", port=int(os.getenv("PORT", "10000")), use_reloader=False)
+
