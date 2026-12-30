@@ -71,7 +71,7 @@ class GitHubRateLimitTests(unittest.TestCase):
         with patch.object(websub_durable, "_retry_not_before", 0), \
                 patch.object(websub_durable, "_run_lock", threading.Lock()), \
                 patch.object(websub_durable, "_store_from_env", return_value=store), \
-                patch.object(websub_durable.legacy, "_feed_guids", return_value={"existing-guid"}), \
+                patch.object(websub_durable.legacy, "feed_versions", return_value={"existing-guid": {"digest": "a" * 64, "published": None, "modified": None}}), \
                 patch.object(websub_durable.requests, "post") as hub:
             self.assertFalse(websub_durable.run(b"unused", now=lambda: current[0]))
             self.assertEqual(store.load.call_count, 1)
@@ -87,3 +87,4 @@ class GitHubRateLimitTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
