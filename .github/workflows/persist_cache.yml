@@ -83,7 +83,11 @@ jobs:
 
               # Generate or reuse a validated full XML from the *merged* cache.
               # A cursor-only edit cannot change the snapshot ETag.
-              python feed_snapshot.py cache/articles_cache.json --public
+              if [ "${ARTBOOMS_SNAPSHOT_PUBLIC:-1}" = "1" ]; then
+                python feed_snapshot.py cache/articles_cache.json --public
+              else
+                python feed_snapshot.py cache/articles_cache.json
+              fi
               CACHE_CHANGED=0
               if [ -n "$(git status --porcelain -- cache/articles_cache.json)" ]; then CACHE_CHANGED=1; fi
               if [ -z "$(git status --porcelain -- cache/articles_cache.json cache/rss_snapshot.xml cache/rss_snapshot.json)" ]; then
