@@ -93,6 +93,10 @@ def preserve_optional(incoming, previous=None):
             else isinstance(old, str) and bool(old.strip())
         )
 
+        if not valid and key == "seo_title" and not old_valid:
+            # Missing SEO title must not modify the shape of legacy records.
+            result.pop(key, None)
+            continue
         if not valid:
             result[key] = (
                 old if old_valid
