@@ -5822,8 +5822,10 @@
       "published": "2020-01-23T11:08:00+01:00",
       "modified": "2020-02-04T21:53:18+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e151d83125da30c42f14d20/1580849598363/oscar-oiwa-usc-pacific-asia-museum-01.jpg?format=1500w",
-      "_hash": "99c9d0ca25a6e55b5aacbc8287dc5e286417034774384bfe63497c083d0d0620",
-      "_fetched_at": "2026-10-27T23:25:47.081653+00:00"
+      "_hash": "fcbd116f2a2f71581aec935b45ac8b3bcf274fe677974cef0415c3c1ed5c6fb9",
+      "_fetched_at": "2026-12-31T08:10:02.168453+00:00",
+      "seo_title": "L'enorme disegno di Oscar Oiwa in un museo della California — ARTBOOMS",
+      "seo_description": "L'artista giappobrasiliano Oscar Oiwa ha realizzato un enorme disegno per un museo californiano. L'opera, grande circa 250 metri quadri, copriva tutte le pareti compreso il pavimento e per completarla sono serviti 120 pennarelli neri"
     },
     "https://www.artbooms.com/blog/lumache-aleia-murawski-e-sam-copeland": {
       "url": "https://www.artbooms.com/blog/lumache-aleia-murawski-e-sam-copeland",
@@ -5833,8 +5835,10 @@
       "published": "2020-01-21T10:21:00+01:00",
       "modified": "2020-02-04T21:57:05+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e24d425518cc75eb723f8ab/1580849825805/murawski-7.jpg?format=1500w",
-      "_hash": "053447a773fd4cd57bd77c513c4f5dca5ccc809c70abe531effa03cf58c79422",
-      "_fetched_at": "2026-10-27T23:25:45.720143+00:00"
+      "_hash": "0b6dd39dfc145e4358847f8f1a0dd5cdfd70c9317fe21bdbeeb87acf1185cb7f",
+      "_fetched_at": "2026-12-31T08:10:00.882083+00:00",
+      "seo_title": "Le lumache star dei set di Aleia Murawski e Sam Copeland — ARTBOOMS",
+      "seo_description": "Il duo creativo formato dagli statunitensi Aleia Murawski e Sam Copeland crea dei diorami che rappresentano quartieri residenziali nostalgici,  hotel e fast food anni '50 in cui le lumache recitano da attori protagonisti."
     },
     "https://www.artbooms.com/blog/jan-fabre-sculture-corallo-rosso-cappella-del-pio-monte-della-misericordia-napoli": {
       "url": "https://www.artbooms.com/blog/jan-fabre-sculture-corallo-rosso-cappella-del-pio-monte-della-misericordia-napoli",
@@ -5844,8 +5848,10 @@
       "published": "2020-01-17T10:59:00+01:00",
       "modified": "2020-02-04T21:59:55+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e093dee62f19604dac134ad/1580849995608/fabre-napoli-07.jpg?format=1500w",
-      "_hash": "93559b4c7ab2aa0923a2bce9b1fde8b52bea28532e3067a88dca15cd9bb45963",
-      "_fetched_at": "2026-10-27T23:25:44.247205+00:00"
+      "_hash": "ad27e1b5dcc0ece6ad11ada6f20c1e68ca0c3b4d03c49807a25401db098858e6",
+      "_fetched_at": "2026-12-31T08:09:59.676154+00:00",
+      "seo_title": "Le sculture di corallo rosso di Jan Fabre alla cappella di Napoli — ARTBOOMS",
+      "seo_description": "L'artista belga Jan Fabre ha realizzato quattro grandi sculture, interamente ricoperte di minuscoli ornamenti in corallo rosso, per la Cappella del Pio Monte della Misericordia di Napoli"
     },
     "https://www.artbooms.com/blog/zhanna-kadyrova-animalier-villa-pacchiani-pisa-santa-croce-sull-arno": {
       "url": "https://www.artbooms.com/blog/zhanna-kadyrova-animalier-villa-pacchiani-pisa-santa-croce-sull-arno",
@@ -12810,7 +12816,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 618,
-  "last_scan": "2026-12-31T07:54:58.785477+00:00",
+  "cursor": 621,
+  "last_scan": "2026-12-31T08:09:59.199973+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
