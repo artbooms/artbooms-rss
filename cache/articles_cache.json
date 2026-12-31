@@ -6779,8 +6779,9 @@
       "published": "2019-05-28T10:56:00+02:00",
       "modified": "2019-06-08T23:35:11+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ce9c80515fcc0da648646a1/1560029711471/1FG_G_Tom%C3%A1s+Saraceno_4466.jpg?format=1500w",
-      "_hash": "db607cd0096a50556c3baa728157abee6f72c9ab94a7c3fc863db4a579ffa1f8",
-      "_fetched_at": "2026-10-27T22:24:48.219008+00:00"
+      "_hash": "4d06e90417f12c402cd6072ae24647f424d8f8ee90a334d6ea49cc49b372bf22",
+      "_fetched_at": "2026-12-31T00:54:58.869381+00:00",
+      "seo_title": "Biennale di Venezia 2019| Tomás Saraceno ha messo i ragni a prevedere il futuro in May You Live in Interesting Times — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/banksy-rivendica-murale-venezia-naufrago-bambino": {
       "url": "https://www.artbooms.com/blog/banksy-rivendica-murale-venezia-naufrago-bambino",
@@ -6790,8 +6791,9 @@
       "published": "2019-05-25T09:45:00+02:00",
       "modified": "2019-07-24T00:36:38+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ce811b1c830256f7e605749/1563921398886/banksy-migrant-child-mural-venice-designboom-1.jpg?format=1500w",
-      "_hash": "75a13f823ad6d2884ee7286fc4ba14cf45d3d6a4ed02e8ff445d3ccbed9e80a9",
-      "_fetched_at": "2026-10-27T22:24:46.692878+00:00"
+      "_hash": "aaeae5b44bf2618ae92e567791be0035b8162a2f96b654e7c13a5a4065870696",
+      "_fetched_at": "2026-12-31T00:54:57.764775+00:00",
+      "seo_title": "A Venezia qualcuno ha vinto la lotteria di Banksy. Rivendicato Naufrago Bambino — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/paul-anthony-smith-arte": {
       "url": "https://www.artbooms.com/blog/paul-anthony-smith-arte",
@@ -6801,8 +6803,9 @@
       "published": "2019-05-24T10:30:00+02:00",
       "modified": "2020-01-17T01:18:18+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5cc3a2b9eb3931360f61b3f5/1579220298504/Exhibition-Template_8_1copy.jpg?format=1500w",
-      "_hash": "8c70229246605862a4fbef39d1694bf4cbb1db00accb9ec1a7832709015fd69f",
-      "_fetched_at": "2026-10-27T22:24:45.215546+00:00"
+      "_hash": "195577a8e708f93eb0434ac6a6a352ec2e0b099631fa094724ae89bb224af6eb",
+      "_fetched_at": "2026-12-31T00:54:56.472673+00:00",
+      "seo_title": "Paul Anthony Smith che ammanta di mistero la cultura delle Indie Occidentali punzecchiando migliaia  di volte delle grandi fotografie — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/banksy-pittore-di-strada-biennale-venezia-2019": {
       "url": "https://www.artbooms.com/blog/banksy-pittore-di-strada-biennale-venezia-2019",
@@ -12670,7 +12673,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 531,
-  "last_scan": "2026-12-31T00:39:56.402751+00:00",
+  "cursor": 534,
+  "last_scan": "2026-12-31T00:54:55.882130+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
