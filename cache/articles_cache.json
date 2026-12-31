@@ -4667,8 +4667,10 @@
       "published": "2020-10-07T10:39:00+02:00",
       "modified": "2020-10-15T23:24:50+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f7ce41e03c6d97d0e1c0de4/1602797090941/richter-9.jpg?format=1500w",
-      "_hash": "ce9065bcf4523344937b04e4e9c1564a3d606d499ce9fbb1158cd958fc2bd603",
-      "_fetched_at": "2026-10-28T00:39:18.224282+00:00"
+      "_hash": "c013062efa438af67876e17bef3fb3086a6fcb6882466ccd941777ffb6ef9bf0",
+      "_fetched_at": "2026-12-31T16:55:06.473073+00:00",
+      "seo_title": "Le foto proibite di Chernobyl di Darmon Richter  — ARTBOOMS",
+      "seo_description": "Il fotografo Darmon Richter ci  ha messo sette anni e venti tour nella Zona di Esclusione di Chernobyl, ma alla fine l’ha esplorata completamente.  E' andato anche  dove non avrebbe potuto andare. E ha fotografato tutto."
     },
     "https://www.artbooms.com/blog/toshihiko-shibuya-manabe-garden-generation-8": {
       "url": "https://www.artbooms.com/blog/toshihiko-shibuya-manabe-garden-generation-8",
@@ -4678,8 +4680,10 @@
       "published": "2020-10-06T11:04:00+02:00",
       "modified": "2023-02-23T23:17:00+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f7a46f6c8f18a2d0344b1f9/1677190620675/with+mushrooms.jpg?format=1500w",
-      "_hash": "2f13e2d4b1ae7e05841ec6936757091471038a3f74aea2d125b48c53029be3ee",
-      "_fetched_at": "2026-10-28T00:39:16.820125+00:00"
+      "_hash": "13f401aa5c9734da8cfff580a48a4e21d12370f37749872ce6a59ccd16dd833d",
+      "_fetched_at": "2026-12-31T16:55:04.994202+00:00",
+      "seo_title": "Toshihiko Shibuya tratteggia  l'incantato Manabe Garden — ARTBOOMS",
+      "seo_description": "Sull’isola di Hokkaido, in Giappone,  c’è lo splendido Manabe Garden. Ed è proprio qui che Toshihiko Shibuya ha realizzato la sua ultima installazione: Generation 8. Composta da ben 9mila puntine da disegno"
     },
     "https://www.artbooms.com/blog/juliette-clovis-sculture-in-ceramica-pangolino": {
       "url": "https://www.artbooms.com/blog/juliette-clovis-sculture-in-ceramica-pangolino",
@@ -4689,8 +4693,10 @@
       "published": "2020-10-02T10:26:00+02:00",
       "modified": "2025-12-01T03:19:39+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f67c8efd78cc314d21cf800/1764555579928/ezgif.com-webp-to-jpg.jpg?format=1500w",
-      "_hash": "8fb563437595dda2c70a76a822f1d762efd0e786950a5065ba300ea10b8bc8c4",
-      "_fetched_at": "2026-10-28T00:39:15.616728+00:00"
+      "_hash": "db8e3be57dda4c434030f800886f93f30e36fc33d3e8cbfefe8b5f87ebf864bb",
+      "_fetched_at": "2026-12-31T16:55:03.487737+00:00",
+      "seo_title": "Le ceramiche di Juliette Clovis che si ispirano al pangolino — ARTBOOMS",
+      "seo_description": "olide, vigorse, eppure sfuggenti Sono le sculture  di ceramica di Juliette Clovis che nella sua ultima serie di opere ha scelto di spingersi verso astrazione  Prendendo a modello un pangolino."
     },
     "https://www.artbooms.com/blog/napoli-liberty-palazzo-zevallos-stigliano": {
       "url": "https://www.artbooms.com/blog/napoli-liberty-palazzo-zevallos-stigliano",
@@ -13019,7 +13025,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 723,
-  "last_scan": "2026-12-31T16:40:03.563153+00:00",
+  "cursor": 726,
+  "last_scan": "2026-12-31T16:55:02.894001+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
