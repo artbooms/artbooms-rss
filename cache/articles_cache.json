@@ -5558,8 +5558,9 @@
       "published": "2020-03-12T11:16:00+01:00",
       "modified": "2020-04-24T01:18:26+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e682df61391530a60f92865/1587683906369/luma-arles-tower-frank-gehry-atelier-vincent-hecht_dezeen_1704_col_11.jpg?format=1500w",
-      "_hash": "81c5067b8ab5c7e336dcafb3c68a43cbc64fbb0b3656071ddd3e1e80be22baf1",
-      "_fetched_at": "2026-10-27T23:42:37.210565+00:00"
+      "_hash": "158c15389c65ac6e475980558a292d0106d83902e9dc8a9c9eb71e1a9867fa41",
+      "_fetched_at": "2026-12-31T10:10:03.900031+00:00",
+      "seo_title": "Design di Frank Gehry per Luma Arles. E' terminata la torre ricoperta da 11mila pannelli di alluminio — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/onde-congelate-fotografie-eric-gross": {
       "url": "https://www.artbooms.com/blog/onde-congelate-fotografie-eric-gross",
@@ -5569,8 +5570,10 @@
       "published": "2020-03-10T10:41:00+01:00",
       "modified": "2020-04-24T03:15:52+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e66c62df1442d1a13a9602f/1587690952605/gross-3.jpg?format=1500w",
-      "_hash": "18200c0d3d038c77ad7c3565844617230d976fa2b606ce7d2264505afb15b7cf",
-      "_fetched_at": "2026-10-27T23:42:35.745024+00:00"
+      "_hash": "d9a3f4fa53a9f4a23e30bcc5c64030d870e6b9d8a604884814de1651d1731d1e",
+      "_fetched_at": "2026-12-31T10:10:02.560961+00:00",
+      "seo_title": "Le onde congelate di un lago  fotografate da Eric Gross — ARTBOOMS",
+      "seo_description": "Il fotografo Eric Gross ha fotografato un lago di montagna animato da un succedersi di onde eppure completamente congelato. E' un fernomeno non comune che si verifica solo in condizioni metereologiche particolari."
     },
     "https://www.artbooms.com/blog/takehiro-kishimoto-intaglia-frutta-verdura-con-mukimono": {
       "url": "https://www.artbooms.com/blog/takehiro-kishimoto-intaglia-frutta-verdura-con-mukimono",
@@ -5580,8 +5583,10 @@
       "published": "2020-03-05T11:30:00+01:00",
       "modified": "2025-12-01T03:18:28+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e5c61c6483fcf20336b09de/1764555508806/Takehiro+Kishimoto-01.jpg?format=1500w",
-      "_hash": "a71c3185da8f5e61c1e3d88d6d38f4b8988d8c76757af0c14e3a112d5d089cf0",
-      "_fetched_at": "2026-10-27T23:42:34.360155+00:00"
+      "_hash": "568848ef68da37904bdb21f58df8ee09ab9ddea1d1cfe7463acc673a0670fbfc",
+      "_fetched_at": "2026-12-31T10:10:00.659998+00:00",
+      "seo_title": "Takehiro Kishimoto che intaglia frutta e verdura con il Mukimono — ARTBOOMS",
+      "seo_description": "Lo chef  Takehiro Kishimoto combina l’arte tradizionnale  dell’intaglio  di  frutta e  verdura tahilandese con il mukimono  giapponese per  creare  delle elaborate sculture commestibili."
     },
     "https://www.artbooms.com/blog/palazzo-reale-guggenheim-la-collezione-thannhauser-da-van-gogh-a-picasso-proroga": {
       "url": "https://www.artbooms.com/blog/palazzo-reale-guggenheim-la-collezione-thannhauser-da-van-gogh-a-picasso-proroga",
@@ -12858,7 +12863,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 642,
-  "last_scan": "2026-12-31T09:54:59.767924+00:00",
+  "cursor": 645,
+  "last_scan": "2026-12-31T10:10:00.166973+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
