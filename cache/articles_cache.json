@@ -6020,8 +6020,10 @@
       "published": "2019-12-04T11:16:00+01:00",
       "modified": "2020-01-16T02:20:44+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5de457e95043fe7ceb54a860/1579137644721/Anish+Kapoor%2C+Installation+Image+%E2%94%AC%C2%AE+Anish+Kapoor%2C+Courtesy+Central+Academy+of+Fine+Arts+Museum%2C+Beijing+%2814%29+.jpg?format=1500w",
-      "_hash": "b9c5c88fc350143a059cad869aabc698516d37c106a593fd3898bbe1e2dc44bd",
-      "_fetched_at": "2026-10-27T23:13:11.230450+00:00"
+      "_hash": "317dd3542687994054cc171857f089f2314e70712d88b89c6e96c1d34058fffb",
+      "_fetched_at": "2026-12-31T06:40:01.593467+00:00",
+      "seo_title": "Destierro di Anish Kapoor un buldozer blu oltremare a Pechino — ARTBOOMS",
+      "seo_description": "Per la prima volta in Cina Anish Kapoor inaugura una grande mostra che copre 35 anni di carriera e si articola tra i museo della Central Accademy of Fine Art e il Tempio Ancestrale Imperiale della Città Proibita. Tra le  altre opere  la monumentale Destierro."
     },
     "https://www.artbooms.com/blog/getty-museum-virtual-library-libri-arte-gratis": {
       "url": "https://www.artbooms.com/blog/getty-museum-virtual-library-libri-arte-gratis",
@@ -6031,8 +6033,10 @@
       "published": "2019-12-03T11:08:00+01:00",
       "modified": "2020-02-08T02:50:23+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5de58ff81926db29b14e8cc0/1581126623712/0892366818-1-1080x1364.jpg?format=1500w",
-      "_hash": "24c989ca70ceb4f5a3e97f8878343a909e051ccb5036276dba9c6a2b7216b110",
-      "_fetched_at": "2026-10-27T23:13:09.673524+00:00"
+      "_hash": "5313174a2c76412d7d165b2d5bf137bc852928e803c398528a4e170d117ca0f6",
+      "_fetched_at": "2026-12-31T06:39:59.974574+00:00",
+      "seo_title": "Scarica gratis oltre 300 libri  d'arte del Getty Museum — ARTBOOMS",
+      "seo_description": "La Virtual Library  (biblioteca  virtuale) del Getty Museum mette a disposizione oltre 300  titoli tra cataloghi e libri d'arte che gli utenti possono scaricare gratuitamente.  Dall'istituzione di questo servizio ci sono già stati  circa  400 download"
     },
     "https://www.artbooms.com/blog/camera-western-motel-edward-hopper-virginia-museum-of-fine-arts": {
       "url": "https://www.artbooms.com/blog/camera-western-motel-edward-hopper-virginia-museum-of-fine-arts",
@@ -6042,8 +6046,10 @@
       "published": "2019-11-29T10:33:00+01:00",
       "modified": "2020-01-16T02:25:29+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5de04b3111c57f4363e3bae3/1579137929655/western-motel-edward-hopper-02.jpg?format=1500w",
-      "_hash": "31c1851dffb53d318b54eccd8fc3c0fc80265718718af2424d45d799b40f6d1d",
-      "_fetched_at": "2026-10-27T23:13:08.294106+00:00"
+      "_hash": "254367dc50b38206e6f9c53123106b1415d9332618f1ba35aac3b01f2f28eca9",
+      "_fetched_at": "2026-12-31T06:39:58.797592+00:00",
+      "seo_title": "Dormire in un dipinto di Hopper al museo della Virginia si puo' — ARTBOOMS",
+      "seo_description": "In occasione di una grande mostra dedicata ad Edward Hopper, il Virginia Museum of Fine Arts ha allestito una stanza  che riproduce il dipinto Western Motel di Hopper.  Perfettamente funzionale, permetterà ai visitatori di dormire dentro un quadro."
     },
     "https://www.artbooms.com/blog/bernhard-lang-munich-fotografia-aerea-monaco": {
       "url": "https://www.artbooms.com/blog/bernhard-lang-munich-fotografia-aerea-monaco",
@@ -12775,7 +12781,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 600,
-  "last_scan": "2026-12-31T06:24:58.287223+00:00",
+  "cursor": 603,
+  "last_scan": "2026-12-31T06:39:58.372192+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
