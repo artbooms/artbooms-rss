@@ -5525,8 +5525,10 @@
       "published": "2020-03-18T10:21:00+01:00",
       "modified": "2020-04-24T01:07:50+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e71859b6f15503e9ead2e5f/1587683270781/met-opera-2.jpg?format=1500w",
-      "_hash": "2c791ec5e115ce1ff5bf967acf98a23e5ac975a220ff662f1abd98f1b46186e0",
-      "_fetched_at": "2026-10-27T23:44:42.712397+00:00"
+      "_hash": "e299a2407cc345971848b0277e39584d02894f2661764eb3c1cde09c97a27d69",
+      "_fetched_at": "2026-12-31T10:25:02.927265+00:00",
+      "seo_title": "Al Met Opera spettacoli gratis in hd ogni sera — ARTBOOMS",
+      "seo_description": "Ogni sera uno spettacolo di Brodway. In streming hd e gratis . Il Met Opera alza il sipario su Nightly Opera Stream"
     },
     "https://www.artbooms.com/blog/amabie-lo-yokai-giapponese-sconfiggi-epidemie": {
       "url": "https://www.artbooms.com/blog/amabie-lo-yokai-giapponese-sconfiggi-epidemie",
@@ -5536,8 +5538,10 @@
       "published": "2020-03-17T14:06:00+01:00",
       "modified": "2025-12-01T03:16:39+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e6d7a2417858c7cc88fb1f8/1764555399810/amabie.jpg?format=1500w",
-      "_hash": "724447389b255fa148c8c5c436f9c512bad99567af6970ba44ce8c004ee45709",
-      "_fetched_at": "2026-10-27T23:44:41.247075+00:00"
+      "_hash": "9a494dfacc0102b1fa098d2d9a9273a28ce76151f5bd5c4643f5983e99b22d6e",
+      "_fetched_at": "2026-12-31T10:25:01.695886+00:00",
+      "seo_title": "Amabie lo Yōkai giapponese scongiura - epidemie  — ARTBOOMS",
+      "seo_description": "Gli Yokai sono figure mitologiche giapponesi. Amabie è una di loro, e secondo la leggenda, ha il potere  di sconfiggere le epidemie. Dalla  diffusione del COVID-19. le sue rappresentazioni stanno spopolando sui social"
     },
     "https://www.artbooms.com/blog/hermitage-san-pietroburgo-pubblicit-apple": {
       "url": "https://www.artbooms.com/blog/hermitage-san-pietroburgo-pubblicit-apple",
@@ -5547,8 +5551,10 @@
       "published": "2020-03-13T11:15:00+01:00",
       "modified": "2020-04-24T01:16:47+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e6ad0b26d91381f5976d90d/1587683807249/apple-2.jpg?format=1500w",
-      "_hash": "ead8e1fce16df971377db2b194d733c79af7d60cd9e9095b2ed1a2fc4f2d7e44",
-      "_fetched_at": "2026-10-27T23:44:40.307692+00:00"
+      "_hash": "20a973a50cde2a5d514a2cda815ea49711b59137eeab455787e2152a9e87330a",
+      "_fetched_at": "2026-12-31T10:25:00.370859+00:00",
+      "seo_title": "Con uno spot Apple di 5 ore vedi tutto l'Hermitage — ARTBOOMS",
+      "seo_description": "La Apple ha  girato un film in ripresa continua all'Hermitage di San Pietroburgo.  Realizzato per promuovere la durata della batteria del telefono, lo spot, permette di visitare tutte e 45 le gallerie e di guardare ognuno del 588 capolavori del museo da casa."
     },
     "https://www.artbooms.com/blog/frank-gehry-torre-luma-foundation-arles": {
       "url": "https://www.artbooms.com/blog/frank-gehry-torre-luma-foundation-arles",
@@ -12863,7 +12869,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 645,
-  "last_scan": "2026-12-31T10:10:00.166973+00:00",
+  "cursor": 648,
+  "last_scan": "2026-12-31T10:24:59.959800+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
