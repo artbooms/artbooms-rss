@@ -5426,8 +5426,10 @@
       "published": "2020-04-09T10:59:00+02:00",
       "modified": "2020-04-24T00:40:50+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e64437a190266288c412be9/1587681650661/KAMI+2019.0046.jpg?format=1500w",
-      "_hash": "ee4aa13dcc49acf475fb209c31ce7ab83698d5a080521a5adbac60de1f7bf0a3",
-      "_fetched_at": "2026-10-27T23:50:59.601844+00:00"
+      "_hash": "d588406731a1a0e8ee3569f4670a7da42139b395ed5c6c43cde3b1d6ea2e3381",
+      "_fetched_at": "2026-12-31T11:10:03.371131+00:00",
+      "seo_title": "Le fugaci forme dipinte da Y. Z. Kami nei suoi Night Paintings — ARTBOOMS",
+      "seo_description": "La serie  Night Paintings dell’artista iraniano-americano Y. Z. Kami è composta da una serie di grandi tele quasi completamente dipinte con una sola sfumatura di indaco."
     },
     "https://www.artbooms.com/blog/stormi-di-uccelli-video-e-foto-xavi-bou": {
       "url": "https://www.artbooms.com/blog/stormi-di-uccelli-video-e-foto-xavi-bou",
@@ -5437,8 +5439,10 @@
       "published": "2020-04-08T11:08:00+02:00",
       "modified": "2020-04-24T00:43:28+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e87c1e7a562815d2ecb3029/1587681808988/bou.gif?format=1500w",
-      "_hash": "c617196e94dba518adf7af68a6d814d3178df0b021dc50f1745c59cd8e7b1fcd",
-      "_fetched_at": "2026-10-27T23:50:58.404436+00:00"
+      "_hash": "a9c2b3025e93b01cd6e5ff4c247a5cf2f455819da4ffc5fd9bee9a7b250ba1e8",
+      "_fetched_at": "2026-12-31T11:10:02.291044+00:00",
+      "seo_title": "Stormi di uccelli come ipnotici disegni del fotografo Xavi Bou — ARTBOOMS",
+      "seo_description": "Stormi di uccelli  ma anche singoli volatili nella serie Ornitographies del fotografo Xavi Bou. si tramutano, quando in lievi tratti di matita, quando in energici segni d’inchiostro."
     },
     "https://www.artbooms.com/blog/fans-museo-getty-reinventano-capolavori-da-casa": {
       "url": "https://www.artbooms.com/blog/fans-museo-getty-reinventano-capolavori-da-casa",
@@ -5448,8 +5452,10 @@
       "published": "2020-04-07T10:30:00+02:00",
       "modified": "2020-04-24T00:46:12+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e8934bb1249b62279299e46/1587681972214/getty2.jpg?format=1500w",
-      "_hash": "ee898c026d0eb1610f237ba6098858af525fdeae592f4e3e0589d8afb1573959",
-      "_fetched_at": "2026-10-27T23:50:57.513509+00:00"
+      "_hash": "a0c256814541beb0131f1bbba4d0d8ae149ff5befe2bf9cccc88f3fbc8b808ff",
+      "_fetched_at": "2026-12-31T11:10:00.981043+00:00",
+      "seo_title": "Il  Getty chiede di ricreare i capolavori  con ciò che  si ha in casa — ARTBOOMS",
+      "seo_description": "In migliaia hanno accettato la sfida lanciata dal museo Getty  di ricreare opere d’arte classiche con ciò che avevano in casa durante  la quarantena. Vestiti vecchi, pigiami, scriugamani  ecc."
     },
     "https://www.artbooms.com/blog/pao-hui-kao-arrredamento-in-carta": {
       "url": "https://www.artbooms.com/blog/pao-hui-kao-arrredamento-in-carta",
@@ -12881,7 +12887,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 654,
-  "last_scan": "2026-12-31T10:55:00.064990+00:00",
+  "cursor": 657,
+  "last_scan": "2026-12-31T11:10:00.683510+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
