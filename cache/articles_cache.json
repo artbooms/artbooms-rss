@@ -4601,8 +4601,10 @@
       "published": "2020-10-16T10:32:00+02:00",
       "modified": "2022-01-26T00:01:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f6132f57e60c5574e3d904f/1643151687545/treno-volante.jpg?format=1500w",
-      "_hash": "2a47e4fc16cad1bc94ed85b06f4fd8e533e5abebb68d03f8f53e169398cbbb8c",
-      "_fetched_at": "2026-10-28T00:43:29.609234+00:00"
+      "_hash": "75a112716ed5cb0ea1e89ca310d11181acce7ff86fd3411bd422d367dd254c81",
+      "_fetched_at": "2026-12-31T17:25:06.092093+00:00",
+      "seo_title": "Dal Moma il Treno Volante di Wuppertal in un film hd del 1902 — ARTBOOMS",
+      "seo_description": "l Moma ha un vasto archivio. C'è anche il film “The Flying Train” (“Il Treno Volante”), girato nel 1902 in 68millimetri dalla ferrovia sospesa di Wuppertal in Germania, attiva ancora oggi."
     },
     "https://www.artbooms.com/blog/chen-zhen-short-circuits-pirelli-hangar-bicocca": {
       "url": "https://www.artbooms.com/blog/chen-zhen-short-circuits-pirelli-hangar-bicocca",
@@ -4612,8 +4614,10 @@
       "published": "2020-10-15T11:01:00+02:00",
       "modified": "2022-01-26T00:03:52+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f8775470639bd121f3f96a0/1643151832661/_38A0731.jpg?format=1500w",
-      "_hash": "0b3a9c447278c5850fe4d29cd8a9ab8c6e9ce75cb2f528503434f6b9db52b06c",
-      "_fetched_at": "2026-10-28T00:43:28.401811+00:00"
+      "_hash": "a832a34ab5242b8b0f38ecb241b6e1a51436cd5c5d0693700eaf7e63e3e0fcf7",
+      "_fetched_at": "2026-12-31T17:25:04.794946+00:00",
+      "seo_title": "Il grande Chen Zhen al Pirelli Hangar Bicocca di Milano — ARTBOOMS",
+      "seo_description": "Il Pirelli Hangar Bicocca ospita l’importante retrospettiva “Short-Circuits”  dedicata a Chen Zhen. Uno  degli artisti contemporanei più importanti raccontato da oltre venti grandi installazioni."
     },
     "https://www.artbooms.com/blog/olafur-eliasson-our-glacial-perspectives": {
       "url": "https://www.artbooms.com/blog/olafur-eliasson-our-glacial-perspectives",
@@ -4623,8 +4627,10 @@
       "published": "2020-10-14T11:17:00+02:00",
       "modified": "2022-01-26T00:06:32+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f8619690f3d017e2943d3d4/1643151992377/Our_glacial_perspectives__122780.jpg?format=1500w",
-      "_hash": "e300f036a059e5d4fa1ff64810f69a360fc79ca75e5cb98b4b416ba45854a1ae",
-      "_fetched_at": "2026-10-28T00:43:26.872532+00:00"
+      "_hash": "40e705c0633cdbe756778920766a884d4926561d7520be9ec57f444dfbc7dd86",
+      "_fetched_at": "2026-12-31T17:25:03.430333+00:00",
+      "seo_title": "\"Our Glacial Perspectives\" di Olafur Eliasson — ARTBOOMS",
+      "seo_description": "Sul Grawand del Giogo Alto. “Our Glacial Perspetives” di Olafur Eliasson. è ad un tempo un modo per celebrare  la bellezza delle cime ghiacciate e del cielo attraverso la scultura, ma anche di rivisitare antiche invenzioni."
     },
     "https://www.artbooms.com/blog/edoardo-tresoldi-etherea-back-to-nature-villa-borghese-roma": {
       "url": "https://www.artbooms.com/blog/edoardo-tresoldi-etherea-back-to-nature-villa-borghese-roma",
@@ -13031,7 +13037,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 729,
-  "last_scan": "2026-12-31T17:10:03.511926+00:00",
+  "cursor": 732,
+  "last_scan": "2026-12-31T17:25:03.178498+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
