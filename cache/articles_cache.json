@@ -6581,8 +6581,9 @@
       "published": "2019-07-02T10:36:00+02:00",
       "modified": "2020-01-17T00:15:54+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5d17e7fd1254ff0001937d66/1579216554698/david-cardelus-casa-vicens-59-960x1440%402x.jpg?format=1500w",
-      "_hash": "a54364f6f8c18044b649bb8350fc3e4f31b8d552e2afdead36f687fb6ae1835e",
-      "_fetched_at": "2026-10-27T22:37:26.125865+00:00"
+      "_hash": "9231ab5d22dc3ce14d7dd8128b89f0a2e5ba2351e932816493e38d93d7613209",
+      "_fetched_at": "2026-12-31T02:25:00.183586+00:00",
+      "seo_title": "La psichedelica e cinematografica Casa Vicens di Gaudì nelle fotografie di David Cardelús — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/angelica-mesiti-assembly-padiglione-australia-biennale-arte-venezia-2019": {
       "url": "https://www.artbooms.com/blog/angelica-mesiti-assembly-padiglione-australia-biennale-arte-venezia-2019",
@@ -6592,8 +6593,9 @@
       "published": "2019-06-27T10:16:00+02:00",
       "modified": "2025-12-24T01:29:28+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5d101668db9e920001cfe6ea/1766536168368/Angelica+Mesiti%2C+ASSEMBLY%2C+2019...jpg?format=1500w",
-      "_hash": "222e13c72560a61394a5b5a40a0a99e6d42468611a2a06ec1037c3afb3db64c0",
-      "_fetched_at": "2026-10-27T22:37:24.645596+00:00"
+      "_hash": "e5f67a0292c7eea66cd82586cb329d6a18b339f3644d45fe21f2fa3985ec483c",
+      "_fetched_at": "2026-12-31T02:24:58.499395+00:00",
+      "seo_title": "Biennale di Venezia 2019| Il Padiglione Australia di Angelica Mesiti è un'ode alla Democrazia ambientata a Palazzo Madama — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/euglena-sculture-soffioni": {
       "url": "https://www.artbooms.com/blog/euglena-sculture-soffioni",
@@ -6603,8 +6605,9 @@
       "published": "2019-06-26T09:56:00+02:00",
       "modified": "2020-01-17T00:21:32+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5d0c0f232ccdbe00012dc9ed/1579216892446/euglena-1.jpg?format=1500w",
-      "_hash": "5fdc3564bdadb661b02a4ea286fa9a56c9846b6067d03a6f9db2d368c46d1000",
-      "_fetched_at": "2026-10-27T22:37:23.089064+00:00"
+      "_hash": "c203c23599e7fdd0c25012010ff254e388e49a41e3a88457f5a6fea74e4d21d6",
+      "_fetched_at": "2026-12-31T02:24:57.109021+00:00",
+      "seo_title": "Le minuscole e fragili sculture di (euglena) fatte con i semi dei soffioni — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/mark-justiniani-island-weather-padiglione-filippine-biennale-venezia-2019": {
       "url": "https://www.artbooms.com/blog/mark-justiniani-island-weather-padiglione-filippine-biennale-venezia-2019",
@@ -12688,7 +12691,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 549,
-  "last_scan": "2026-12-31T02:09:56.802505+00:00",
+  "cursor": 552,
+  "last_scan": "2026-12-31T02:24:56.678483+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
