@@ -4931,8 +4931,10 @@
       "published": "2020-07-01T10:31:00+02:00",
       "modified": "2020-07-01T14:33:18+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5efa95e936cf091faeb570ba/1593606798444/3.+De+Sphaera+particolare.jpg?format=1500w",
-      "_hash": "c008920c49b47433b3dd1749ece39e3247413b1ea3a323bdfdb549f9ab1ffe0d",
-      "_fetched_at": "2026-10-28T00:22:29.867135+00:00"
+      "_hash": "074b5830393eed7c4dc56b3bae1adfd5a59128cdfbd73cc4587058efb048782c",
+      "_fetched_at": "2026-12-31T14:55:04.448784+00:00",
+      "seo_title": "Sfoglia antichi manoscritti in hd! E' nata Estense Digital Library — ARTBOOMS",
+      "seo_description": "E’ nata Estense Digital Library. Che, con  750mila pagine e 10mila libri online, è la biblioteca più innovativa e accessibile d’Italia.  L’unica a usare tecnologia  IIIF che consente di confrontare, annotare e condividere e ovviamente sfogliare antichi documenti. Tutti in hd."
     },
     "https://www.artbooms.com/blog/nino-migliori-stragedia-strage-ustica-ex-chiesa-san-mattia-bologna": {
       "url": "https://www.artbooms.com/blog/nino-migliori-stragedia-strage-ustica-ex-chiesa-san-mattia-bologna",
@@ -4942,8 +4944,10 @@
       "published": "2020-06-30T11:07:00+02:00",
       "modified": "2020-06-30T11:07:44+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ef930b82801f1255c15654e/1593508064705/04_Nino_Migliori_Stragedia-01.jpg?format=1500w",
-      "_hash": "3b479a1b30dc047f0025ebb16ce9f3770c2dff647245307646bf2c2845426084",
-      "_fetched_at": "2026-10-28T00:22:28.515060+00:00"
+      "_hash": "6e42a1c33ad3f3e580f751210a84a1898d6e4a4d3663f2b53babdb493533fb42",
+      "_fetched_at": "2026-12-31T14:55:03.429977+00:00",
+      "seo_title": "La \"Stragedia\" di Ustica nelle splendide foto di Nino Migliori — ARTBOOMS",
+      "seo_description": "A Bologna  “Nino Migliori: Stragedia”, commemora l'anniversario della Strage di Ustica, con un'installazione audio-video, in cui compaiono, rielaborate, le fotografie scattate da Nino Miglioriai resti del DC-9 . Di notte. Usando solo la luce di una candela."
     },
     "https://www.artbooms.com/blog/larthur-jafa-love-is-the-message-the-messsage-is-deth-streaming-palazzo-grassi": {
       "url": "https://www.artbooms.com/blog/larthur-jafa-love-is-the-message-the-messsage-is-deth-streaming-palazzo-grassi",
@@ -4953,8 +4957,10 @@
       "published": "2020-06-26T11:01:00+02:00",
       "modified": "2020-06-28T03:36:38+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ef548e6e2d6737ff9db778b/1593308198213/HMSG_EXH_MESSAGE_2017_014.jpg?format=1500w",
-      "_hash": "eeb99f1943247b7ec1a679f3ab74c3ec35d813551958df32a73bbccaae98d798",
-      "_fetched_at": "2026-10-28T00:22:27.111590+00:00"
+      "_hash": "8357aae724311e0c0a869faa83d9976cb0ccea5549687a52ee3daf262a1c8096",
+      "_fetched_at": "2026-12-31T14:55:02.411325+00:00",
+      "seo_title": "Love is the Message, The Messsage is Deth di Arthur Jafa — ARTBOOMS",
+      "seo_description": "Il video ritmico e toccante dell’artista afroamericano Arthur Jafa, “Love is the Message, The Message is Deth”,   si potrà vedere in streaming per 48 ore. E’ la prima volta che succede."
     },
     "https://www.artbooms.com/blog/pittura-pastorale-3d-captain-boomer-londra": {
       "url": "https://www.artbooms.com/blog/pittura-pastorale-3d-captain-boomer-londra",
@@ -12971,7 +12977,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 699,
-  "last_scan": "2026-12-31T14:40:02.101714+00:00",
+  "cursor": 702,
+  "last_scan": "2026-12-31T14:55:01.977708+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
