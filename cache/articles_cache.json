@@ -4271,8 +4271,10 @@
       "published": "2021-03-16T11:05:00+01:00",
       "modified": "2022-01-24T00:58:57+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/604bf3d43a18b50d359afed7/1642982337427/motoi-yamamoto-cherry-setouchi-art-museum-installazione-04.jpg?format=1500w",
-      "_hash": "8ad3c616447970471552bf74cbe39c899cf91142be663137634ca0b12b4de02f",
-      "_fetched_at": "2026-10-28T01:04:30.674595+00:00"
+      "_hash": "355ac464b06ca24f5d6caa4280c132dfc2afe7f01e3a36e75799949413f4e6c5",
+      "_fetched_at": "2026-12-31T19:55:07.740756+00:00",
+      "seo_title": "Motoi Yamamoto ha disegnato 100mila petali di ciliegio col sale — ARTBOOMS",
+      "seo_description": "L’installazione si chiama \"Sakura Shibefuru\" (Petali di Ciliegio che Cadono).  Realizzata dall’artista Motoi  Yamamoto, per il Setouchi City Art Museum, rappresenta 100mila petali di ciliegio. Disegnati  a mano con cristalli di sale marino."
     },
     "https://www.artbooms.com/blog/alberonero-monte-immagine-vallo-di-nera": {
       "url": "https://www.artbooms.com/blog/alberonero-monte-immagine-vallo-di-nera",
@@ -4282,8 +4284,10 @@
       "published": "2021-03-12T11:09:00+01:00",
       "modified": "2022-01-24T01:01:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5fac6f2ec2244972c6fef4e4/1642982487972/Alberonero_Monte+Immagine+%C2%A9+Roberto+Conte_4.jpg?format=1500w",
-      "_hash": "797ba813819949ee97d7808bea1f07ca36de75dc42cb56b6b648924f7a76f0cd",
-      "_fetched_at": "2026-10-28T01:04:29.311674+00:00"
+      "_hash": "33d86988b6f54739732f59ccd28703f468211d7792dbbcb79d7baeed2baaf3d9",
+      "_fetched_at": "2026-12-31T19:55:06.487242+00:00",
+      "seo_title": "Il paesaggio umbro di Alberonero colorato e minimale — ARTBOOMS",
+      "seo_description": "Lo scorso autunno Alberonero ha realizzato una serie di installazioni nel comune di Vallo di Nera. Le opere, con le loro sfumature di colori vivi, fuse in un paesaggio malinconico, erano  una celebrazione alla natura attraverso sottii artifici."
     },
     "https://www.artbooms.com/blog/same-energy-motore-di-ricerca-visuale": {
       "url": "https://www.artbooms.com/blog/same-energy-motore-di-ricerca-visuale",
@@ -4293,8 +4297,10 @@
       "published": "2021-03-11T11:14:00+01:00",
       "modified": "2022-01-24T01:03:47+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6028795f400c6f3e5b7e3746/1642982627916/same-5-960x523%402x.jpg?format=1500w",
-      "_hash": "22b19b68a427c3446ec8fa808445918054fdd28942bf1ea6ba4165e22830c0be",
-      "_fetched_at": "2026-10-28T01:04:27.802994+00:00"
+      "_hash": "f3edc3e1d79df82dcce4b935a6adb99733b6cd4bf2eb7a4ba2687549a0cd767b",
+      "_fetched_at": "2026-12-31T19:55:04.761964+00:00",
+      "seo_title": "Il motore di ricerca visuale Same Energy compara foto e non parole — ARTBOOMS",
+      "seo_description": "La ricerca per immagini è ancora lontana dall’essere perfetta. Il motore di ricerca visuale “Same Energy”, cerca di raddrizzare  il tiro e offrire immagi simili per modelli, pattern, composizioni e non solo per oggetti rappresentato"
     },
     "https://www.artbooms.com/blog/snow-pallet-13-di-toshihiko-shibuya": {
       "url": "https://www.artbooms.com/blog/snow-pallet-13-di-toshihiko-shibuya",
@@ -13091,7 +13097,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 759,
-  "last_scan": "2026-12-31T19:40:05.162412+00:00",
+  "cursor": 762,
+  "last_scan": "2026-12-31T19:55:04.479431+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
