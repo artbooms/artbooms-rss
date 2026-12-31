@@ -5063,8 +5063,10 @@
       "published": "2020-06-10T11:02:00+02:00",
       "modified": "2020-06-10T11:02:09+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5edd7200a396f00bd0d282aa/1591779729195/grzeca-1.jpg?format=1500w",
-      "_hash": "c39f71895de8a731929908a2af84deffc36466d0eeadc0624679599459572f60",
-      "_fetched_at": "2026-10-28T00:14:06.089786+00:00"
+      "_hash": "8dc5a06bab982116b3fa91dfa681d3b02d3e3b157cd416d405c70aa409204449",
+      "_fetched_at": "2026-12-31T13:55:03.731574+00:00",
+      "seo_title": "\"Black Lives Matter\", il murale della discordia a Washington DC — ARTBOOMS",
+      "seo_description": "Sembrava un gesto spontaneo ma il murale \"Black Lives Matter\" comparso a Washington DC, ha in realtà origini più prosaiche. E non è piaciuto per niente al movimento  di cui porta il nome."
     },
     "https://www.artbooms.com/blog/banksy-flag-opera-per-george-floyd-e-black-lives-matter": {
       "url": "https://www.artbooms.com/blog/banksy-flag-opera-per-george-floyd-e-black-lives-matter",
@@ -5074,8 +5076,10 @@
       "published": "2020-06-09T11:18:00+02:00",
       "modified": "2020-06-09T11:19:31+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5edc08013e8b82209bfe3b0a/1591694371068/bamksy-flag.jpg?format=1500w",
-      "_hash": "5b8d0c8f7e81b9db5e46c8857a7075cd279e99c890193f91ad9a7190719bc5a5",
-      "_fetched_at": "2026-10-28T00:14:04.802242+00:00"
+      "_hash": "d99c84a2ac3ed1ad0c4395626f400fdc31c2564a7632372367af4dc1e1b5902e",
+      "_fetched_at": "2026-12-31T13:55:02.716975+00:00",
+      "seo_title": "\"Flag\" di Banksy per George Floyd e a Black Lives  Matter — ARTBOOMS",
+      "seo_description": "Banksy ha realizzato una nuova opera. Si tratta di un dipinto che parte dal ricordo di George Floyd per esprimere il sostegno  dell'artista al movimento Black Lives Matter."
     },
     "https://www.artbooms.com/blog/shepard-fairey-obey-opere-europa": {
       "url": "https://www.artbooms.com/blog/shepard-fairey-obey-opere-europa",
@@ -5085,8 +5089,10 @@
       "published": "2020-06-07T01:00:00+02:00",
       "modified": "2020-06-07T01:17:57+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ed584c8da27ce7c81e0e083/1591485477630/Obey-Paris-Knowledge-mural-1.jpg?format=1500w",
-      "_hash": "b648249bd1514fbb9f18157e6321824eaa5452130122e442af37641d17130c50",
-      "_fetched_at": "2026-10-28T00:14:03.486740+00:00"
+      "_hash": "4a2b3eda7b2432eb800c3eb08765db538a1ddb68bdc357722c7cbb5c2949d267",
+      "_fetched_at": "2026-12-31T13:55:01.676802+00:00",
+      "seo_title": "Le opere più belle d’Europa di Shepard Fairey (Obey) — ARTBOOMS",
+      "seo_description": "Le opere dell’artista statunitense Shepard Fairey (in arte Obey), attraversano la cultura in modo democratico. Amico di Banksy, famoso per aver ritratto Obama, è autore di manifesti, dipinti, poster, adesivi. Ma i murali sono forse tra le sue creazioni più amate.  Ecco i più belli  d'Europa!"
     },
     "https://www.artbooms.com/blog/han-cao-fotografie-ricamate-quarantine-collection": {
       "url": "https://www.artbooms.com/blog/han-cao-fotografie-ricamate-quarantine-collection",
@@ -12947,7 +12953,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 687,
-  "last_scan": "2026-12-31T13:40:02.095344+00:00",
+  "cursor": 690,
+  "last_scan": "2026-12-31T13:55:01.397185+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
