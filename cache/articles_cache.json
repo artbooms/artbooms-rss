@@ -5921,8 +5921,10 @@
       "published": "2019-12-18T11:47:00+01:00",
       "modified": "2020-01-16T01:27:49+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5df6c6043b2bfa139f0fb72b/1579134469865/idropulitriceart-03.jpg?format=1500w",
-      "_hash": "57fdc9921d8f60754cc2e9fbcdb2036cd1e7f9a1d1552d746f4cfb1cc4150e24",
-      "_fetched_at": "2026-10-27T23:19:28.978796+00:00"
+      "_hash": "6351c9a634e9e05a6dc75fe37ae79298227920b3f4946ac87263829d0fbd4e06",
+      "_fetched_at": "2026-12-31T07:25:01.675003+00:00",
+      "seo_title": "Dianna Wood decora i vialetti sporchi con l'idropulitrice — ARTBOOMS",
+      "seo_description": "La statunitense Dianna Wood usa l'idropulitrice sui vialetti sporchi del vicinato per disegnare uccelli, farfalle, rami, fiori e decorazioni  varie. Il metodo che usa è simile a quello delle tecniche grafiche tradizionali."
     },
     "https://www.artbooms.com/blog/patrick-jacobs-diorami-nocturnes-mostra-thepoolnyc": {
       "url": "https://www.artbooms.com/blog/patrick-jacobs-diorami-nocturnes-mostra-thepoolnyc",
@@ -5932,8 +5934,10 @@
       "published": "2019-12-17T10:52:00+01:00",
       "modified": "2020-01-16T01:32:19+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5df40f4757c4c44adce3021c/1579134739857/17.jpg?format=1500w",
-      "_hash": "1681145e941f4d60fdf72dc9fe43c8a27cedb43eb5edc66e83e9d666609c8ece",
-      "_fetched_at": "2026-10-27T23:19:27.603548+00:00"
+      "_hash": "af187ec355eddeb58c0f8e5312cdba1b26cdb7528dc0ed969b4b8ef62a5fee63",
+      "_fetched_at": "2026-12-31T07:25:00.353051+00:00",
+      "seo_title": "I diorami di Patrick Jacobs in cui il paesaggio si fa ambiguo — ARTBOOMS",
+      "seo_description": "L'artista statunitense Patrick Jacobs  realizza  degli  elaborati diorami. Paesaggi iperrealisti composti da centinaia di minuscole sculture, venati d'inquietudine, che prendono spunto dalla pittura classica ma anche da broschures di antiparassitari per il giardinaggio."
     },
     "https://www.artbooms.com/blog/zemer-peled-sculture-ceramica": {
       "url": "https://www.artbooms.com/blog/zemer-peled-sculture-ceramica",
@@ -5943,8 +5947,10 @@
       "published": "2019-12-14T10:38:00+01:00",
       "modified": "2025-12-01T03:19:40+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e0a8a98bb6d5e7d703037bd/1764555580093/Pair-by-the-sea_2.jpg?format=1500w",
-      "_hash": "83814d6d3acf35248692280213ceb9fbe83726af2b7731e1ecec0449296d83e0",
-      "_fetched_at": "2026-10-27T23:19:26.198753+00:00"
+      "_hash": "e7f659f162750a2190591ab23bfaeac8a601b4500a46ef9c59a5572f79aa623a",
+      "_fetched_at": "2026-12-31T07:24:59.040575+00:00",
+      "seo_title": "Come coralli le sculture di ceramica di  Zemer Peled  — ARTBOOMS",
+      "seo_description": "L'artista di origini israeliane Zemer Peled crea delle grandi e complesse sculture con migliaia di  frammenti di ceramica tagliati e  colorati a mano. Le opere rappresentano coralli, spugne marine, foglie, fiori, piante grasse..."
     },
     "https://www.artbooms.com/blog/rob-kesseler-micrografia-colorata": {
       "url": "https://www.artbooms.com/blog/rob-kesseler-micrografia-colorata",
@@ -12792,7 +12798,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 609,
-  "last_scan": "2026-12-31T07:09:58.800206+00:00",
+  "cursor": 612,
+  "last_scan": "2026-12-31T07:24:58.582604+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
