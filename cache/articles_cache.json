@@ -6548,8 +6548,9 @@
       "published": "2019-07-18T11:16:00+02:00",
       "modified": "2025-07-24T22:50:01+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5d2bb7e36bef550001e398a6/1753390201806/3-Leng-Jun-Peintures-ultra-re%CC%81alistes-1.jpg?format=1500w",
-      "_hash": "3a61a2c84db28120709a26643a45581637852f7fe435a55d36c2260cf0f3b5a9",
-      "_fetched_at": "2026-10-27T22:39:32.790600+00:00"
+      "_hash": "2251fcb0d246b97487d033558261b73c09d529a0db4cdb801178998a53797d7a",
+      "_fetched_at": "2026-12-31T02:40:00.147305+00:00",
+      "seo_title": "I ritratti iperrealisti del pittore Leng Jun, tanto dettagliati da sembrare fotografie — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/edward-burtynsky-anthropocene-mast-bologna": {
       "url": "https://www.artbooms.com/blog/edward-burtynsky-anthropocene-mast-bologna",
@@ -6559,8 +6560,9 @@
       "published": "2019-07-17T11:03:00+02:00",
       "modified": "2020-01-19T22:15:13+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5d14ccd025a83a00016e6452/1579468513494/10.+Saw+Mills+%231+Lagos+Nigeria+2016_WEB.jpg?format=1500w",
-      "_hash": "2ca5e223348083fe1b0691b78e197c0ef681e08e4dda4d9d9feda61bead1017e",
-      "_fetched_at": "2026-10-27T22:39:31.624256+00:00"
+      "_hash": "7b340d9b18b30ff9d66624a4dc80527e83fd39fe657c8d7fa29b203cb64b1792",
+      "_fetched_at": "2026-12-31T02:39:59.130582+00:00",
+      "seo_title": "La desolazione maestosa di Edward Burtynsky e un massiccio uso di nuove tecnologie raccontano l' Anthropocene al MAST di Bologna — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/peeta-murale-stadt-wand-kunst-2019": {
       "url": "https://www.artbooms.com/blog/peeta-murale-stadt-wand-kunst-2019",
@@ -6570,8 +6572,9 @@
       "published": "2019-07-16T10:35:00+02:00",
       "modified": "2020-01-17T00:14:50+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5d2a6aa580735f00016f75a7/1579216490282/1906-SWK-PEETA-8010-960x640%402x.jpg?format=1500w",
-      "_hash": "170f01d6e8c2a5b6e0a55acf69dd908ed7a777d7670adcd15d2f866fc240ab06",
-      "_fetched_at": "2026-10-27T22:39:30.146378+00:00"
+      "_hash": "3aec553d6193e8fada4cb36bd75c614fad9c23b3891bc667b34cae6e7de1196d",
+      "_fetched_at": "2026-12-31T02:39:57.871857+00:00",
+      "seo_title": "Peeta il writer italiano che crea architetture impossibili con l'anamorfismo — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/casa-vicens-gaudi-fotografia-architettonica-david-cardelus": {
       "url": "https://www.artbooms.com/blog/casa-vicens-gaudi-fotografia-architettonica-david-cardelus",
@@ -12691,7 +12694,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 552,
-  "last_scan": "2026-12-31T02:24:56.678483+00:00",
+  "cursor": 555,
+  "last_scan": "2026-12-31T02:39:56.990823+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
