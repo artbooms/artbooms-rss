@@ -4568,8 +4568,10 @@
       "published": "2020-10-22T11:06:00+02:00",
       "modified": "2022-01-25T23:54:40+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f63d6dcf844820e7cf77add/1643151280441/teamlab-flower-bombing-home.jpg?format=1500w",
-      "_hash": "59363ccbc51226ecdaa3da0d0126b94e7678af618afa6bba17d9e318f1a6a4ac",
-      "_fetched_at": "2026-10-28T00:45:35.557473+00:00"
+      "_hash": "0193e1f17f4c6cffbc21e734f2cac3936197521f8759548d427ca2e03daddc03",
+      "_fetched_at": "2026-12-31T17:40:06.718980+00:00",
+      "seo_title": "Disegna l'opera interattiva di TeamLab  'Flowers Bombing Home'  — ARTBOOMS",
+      "seo_description": "Il collettivo TeamLab,, qualche mese fa ha creato una nuova opera d’arte interattiva. .Si chima “Flowers Bombing Home”e permette di guardare da casa, il video. E disegnare i fiori che compariranno in tv."
     },
     "https://www.artbooms.com/blog/helidon-xhixha-luce-la-rinascita-di-venezia": {
       "url": "https://www.artbooms.com/blog/helidon-xhixha-luce-la-rinascita-di-venezia",
@@ -4579,8 +4581,10 @@
       "published": "2020-10-21T10:54:00+02:00",
       "modified": "2022-01-25T23:57:31+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f8f6a95381d6c52e330be83/1643151451271/Iceberg.jpg?format=1500w",
-      "_hash": "30189a4c8e52f749519f2e373fa02260c71432cfbd1f0225cf71d863e002cd41",
-      "_fetched_at": "2026-10-28T00:45:34.213982+00:00"
+      "_hash": "1fcb7325907a7a0f124593543ae7ce6c0281685dfc5d8f755d8eeaf2011f69ea",
+      "_fetched_at": "2026-12-31T17:40:05.460069+00:00",
+      "seo_title": "Pesa 700 kg la scultura di Helidon Xhixha  che fluttua in laguna — ARTBOOMS",
+      "seo_description": "A Venezia è in  corso il progetto “Luce, la Rinascita di Venezia” dedicato all'artista Helidon Xhixha. In cui sculture pesantissime diventano munumenti alla  luce e alla malleabilità dell'acqua."
     },
     "https://www.artbooms.com/blog/banksyhula-hop-girl-murale-nottingham": {
       "url": "https://www.artbooms.com/blog/banksyhula-hop-girl-murale-nottingham",
@@ -4590,8 +4594,10 @@
       "published": "2020-10-20T10:50:00+02:00",
       "modified": "2022-01-25T23:59:42+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f8cc6a35688f32ed1276415/1643151582784/banksy-hula-hop-girl-artbooms-03.jpg?format=1500w",
-      "_hash": "7824250002a5add8ff8f03c1b1aaf5dffef0132d9fdd022276d7771dff6898e4",
-      "_fetched_at": "2026-10-28T00:45:33.006488+00:00"
+      "_hash": "8da036f20e310d8a472209c384dd423bdec37dcda8af056399e3c572e6fb9fc0",
+      "_fetched_at": "2026-12-31T17:40:04.085540+00:00",
+      "seo_title": "\"Hula-Hop Girl\" di Banksy a Nottingham ha rischiato grosso — ARTBOOMS",
+      "seo_description": "Comparso a Nottingham, il murale \"Hula-Hop Girl\" di Nottingham, ha subito fatto pensare a Banksy. Ma alcuni esperti si dicevano scettici. Poi l'artita non ha autenticato l'opera..."
     },
     "https://www.artbooms.com/blog/moma-film-treno-volante-1902": {
       "url": "https://www.artbooms.com/blog/moma-film-treno-volante-1902",
@@ -13037,7 +13043,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 732,
-  "last_scan": "2026-12-31T17:25:03.178498+00:00",
+  "cursor": 735,
+  "last_scan": "2026-12-31T17:40:03.589620+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
