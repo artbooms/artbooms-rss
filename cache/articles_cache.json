@@ -5327,8 +5327,10 @@
       "published": "2020-04-28T10:29:00+02:00",
       "modified": "2024-07-24T03:02:14+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ea4e4133459dd34b68af021/1721782934376/collage.jpg?format=1500w",
-      "_hash": "f6f3f3beb824c238de97ace458690858226ba0e77dd6511da1c7cd4e3e8fde91",
-      "_fetched_at": "2026-10-27T23:57:16.939388+00:00"
+      "_hash": "33a4fbae0ed0cd2602feba9ff72d9b3e5280bda6029149c0b089b18d3d1b8f51",
+      "_fetched_at": "2026-12-31T11:55:04.186437+00:00",
+      "seo_title": "La febbre dell'Horror dei Musei in Quarantena — ARTBOOMS",
+      "seo_description": "Si chiama #CreepiestObject e stà avendo un successone. Ci sono clown sinistri creature mostruose e giocattoli da brivido. E’ la sfida social tra musei a condividere gli oggetti più inquietanti conservati nelle loro sale."
     },
     "https://www.artbooms.com/blog/ragazza-col-timpaano-perforato-di-banksy-con-mascherina": {
       "url": "https://www.artbooms.com/blog/ragazza-col-timpaano-perforato-di-banksy-con-mascherina",
@@ -5338,8 +5340,10 @@
       "published": "2020-04-23T10:18:00+02:00",
       "modified": "2020-05-21T02:44:39+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ea0c2d561bed428d92d8b62/1590021879628/banksy-face-mask.jpeg?format=1500w",
-      "_hash": "2104c3a42fced148ef085e24c3affce5871373685ebc29429d01d7af5c266095",
-      "_fetched_at": "2026-10-27T23:57:15.412478+00:00"
+      "_hash": "a36d7c47e7b7bd758a21255c16be6bc041e4422d99ce3af1b0a2fb03ca723021",
+      "_fetched_at": "2026-12-31T11:55:02.381180+00:00",
+      "seo_title": "\"Ragazza col timpano perforato\" di Banksy mette la mascherina — ARTBOOMS",
+      "seo_description": "Sul graffito “Girl with the Pierced Eardrum'“  di Banksy a Bristol, durante l’epidemia di coronavirus, ha fatto la sua comparsa una mascherina. A intervenire sul murale potrebbe essere stato lo stesso artista."
     },
     "https://www.artbooms.com/blog/maschera-del-medico-della-peste-originale": {
       "url": "https://www.artbooms.com/blog/maschera-del-medico-della-peste-originale",
@@ -5349,8 +5353,10 @@
       "published": "2020-04-22T11:00:00+02:00",
       "modified": "2020-05-21T02:46:35+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e9f6d0828c15b3565bc74b7/1590021995615/curator-battle-creepiest-object-yorkshire-museum-1.jpg?format=1500w",
-      "_hash": "25b7f62e2c27a53153dd6837e0b15993649bb67c1c98632e1e888b0f6ab0eadf",
-      "_fetched_at": "2026-10-27T23:57:14.469286+00:00"
+      "_hash": "2d43c2349749dbb3e752e59fe6ec133d14315164bc6f688d5e61c2eb4f627c7a",
+      "_fetched_at": "2026-12-31T11:55:01.092223+00:00",
+      "seo_title": "La maschera del medico della peste antenata delle mascherine anti COVID — ARTBOOMS",
+      "seo_description": "Sembra un buffo costume con tanto di becco invece è  una maschera del medico della peste. Ed è da questo curioso  capo  d’abbigliamento che discende la moderna tenutada corsia  anti-coronavisus."
     },
     "https://www.artbooms.com/blog/visite-guidate-3d-gallerie-estensi": {
       "url": "https://www.artbooms.com/blog/visite-guidate-3d-gallerie-estensi",
@@ -12899,7 +12905,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 663,
-  "last_scan": "2026-12-31T11:40:00.673777+00:00",
+  "cursor": 666,
+  "last_scan": "2026-12-31T11:55:00.492758+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
