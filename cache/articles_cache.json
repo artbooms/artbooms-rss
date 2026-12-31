@@ -4469,8 +4469,10 @@
       "published": "2021-02-10T10:25:00+01:00",
       "modified": "2022-01-25T23:24:19+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/60024774b887ce0fe95bbd36/1610762104218/135768489_425860105282239_3868063402093792714_n.jpg?format=1500w",
-      "_hash": "680fc0623218c6e8a916c927dda6f285d989af0f3b57497f58e428709756e6e3",
-      "_fetched_at": "2026-10-28T00:51:53.365968+00:00"
+      "_hash": "1a89ec00f1b203252d2d87820ec3fc7c0b5cdf9f4ccb47f6410794fecd0c7e5b",
+      "_fetched_at": "2026-12-31T18:25:06.830416+00:00",
+      "seo_title": "L'incantevole corto d'animazione in stop motion di Turtle Studio — ARTBOOMS",
+      "seo_description": "\"H0_pe 02\"  (o \"Hope\") è il nuovo mini-film d'animazione del gruppo Turtle Studio Animation. Realizzato in stop motion, con pazienza e personaggi in materiali riciclati. E' un romantico e divertente corto di fantascienza da guardare tutto d'un fiato."
     },
     "https://www.artbooms.com/blog/uffizidamangiare-gallerie-degli-uffizi-firenze": {
       "url": "https://www.artbooms.com/blog/uffizidamangiare-gallerie-degli-uffizi-firenze",
@@ -4480,8 +4482,10 @@
       "published": "2021-02-09T10:44:00+01:00",
       "modified": "2022-01-25T23:26:54+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6010a974647813173c2c8645/1643149614512/uffizi-da-mangiare-1.jpg?format=1500w",
-      "_hash": "81307f58f1d2599fad761f6c84f4aff41383d3152d9cffdd324ea63ad1520e33",
-      "_fetched_at": "2026-10-28T00:51:52.233286+00:00"
+      "_hash": "1e47a458e2521de3d3746c443649f6722d45ef0bd6342755a21451aaaa6850bb",
+      "_fetched_at": "2026-12-31T18:25:05.517211+00:00",
+      "seo_title": "I video di ricette ispirate ai dipinti delle Gallerie degli Uffizi — ARTBOOMS",
+      "seo_description": "Le Gallerie degli Uffizi di Firenze hanno recentemente lanciato #uffizidamangiare (#uffizitoeat) in cui ogni settimana un cuoco famoso propone una ricetta ispirata a un dipinto conservato nel museo."
     },
     "https://www.artbooms.com/blog/yasuhiro-suzuki-zip-fastener-ship": {
       "url": "https://www.artbooms.com/blog/yasuhiro-suzuki-zip-fastener-ship",
@@ -4491,8 +4495,10 @@
       "published": "2020-11-18T11:04:00+01:00",
       "modified": "2022-01-25T23:33:37+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5fab238223c54b53432f0679/1643150017821/yasuhiro-suzuki-zip-fastner-ship-02.jpg?format=1500w",
-      "_hash": "ce656c34d39b06cd406cdf1e52081164c118808a2fdddb22721e8b6e19f1b6a9",
-      "_fetched_at": "2026-10-28T00:51:50.797953+00:00"
+      "_hash": "e71b6b9a59dc786d8f302f2ceb38b0f54bae13a655a4b28399cb50e426180da7",
+      "_fetched_at": "2026-12-31T18:25:04.230727+00:00",
+      "seo_title": "Yasuhiro Suzuki crea una nave-zip che apre le acque del fiume Sumida  — ARTBOOMS",
+      "seo_description": "il designer giapponese. Yasuhiro Suzuki, per il DESIGNART di Tokyo ha trasformato una barca in una grande zip, per farla poi sfrecciare sulla  superficie del fiume Sumida di Tokyo."
     },
     "https://www.artbooms.com/blog/daisugi": {
       "url": "https://www.artbooms.com/blog/daisugi",
@@ -13055,7 +13061,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 741,
-  "last_scan": "2026-12-31T18:10:04.196884+00:00",
+  "cursor": 744,
+  "last_scan": "2026-12-31T18:25:03.791362+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
