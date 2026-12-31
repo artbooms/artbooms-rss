@@ -6251,8 +6251,10 @@
       "published": "2019-10-24T11:18:00+02:00",
       "modified": "2020-01-19T22:14:22+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5daba7dec8d49d796dee9f2c/1579468462017/coral-16.jpg?format=1500w",
-      "_hash": "a2a5a8192757d988ce4a4e181e56451e581085a08f8384a8fb1a9b8c64a5f24b",
-      "_fetched_at": "2026-10-27T22:58:27.409513+00:00"
+      "_hash": "cf236822f227f776b252bd517d91404cb43be53c33a6b7cff7c3e4622cbbcd81",
+      "_fetched_at": "2026-12-31T04:55:00.274493+00:00",
+      "seo_title": "Le fotografie eleganti e surreali di Cristina Coral — ARTBOOMS",
+      "seo_description": "Cristina Coral scatta fotografie che ritraggono giovani donne, dal volto spesso coperto, in ambienti vintage. Le fantasie  degli abiti giocano con le tappezzerie  floreal, gli arredi retrò coi chiaroscuri. Tutto è immobile e misterioso."
     },
     "https://www.artbooms.com/blog/keith-haring-the-grace-house-mural": {
       "url": "https://www.artbooms.com/blog/keith-haring-the-grace-house-mural",
@@ -6262,8 +6264,10 @@
       "published": "2019-10-23T10:25:00+02:00",
       "modified": "2020-01-16T22:51:13+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5daf65beaad4fe4c69329fc0/1579211473964/image+%287%29.jpg?format=1500w",
-      "_hash": "346a220a2d3aba00d33db43286ee7ead4de70078921d323597e05eb4e6a12e9e",
-      "_fetched_at": "2026-10-27T22:58:25.897343+00:00"
+      "_hash": "cf990d1c57f647ccfdd753b7fc0a985a19ef2391f2eda8288edd2dc2959d6457",
+      "_fetched_at": "2026-12-31T04:54:59.199616+00:00",
+      "seo_title": "Va all'asta sezionato il murale  di Grace House di Keith Haring — ARTBOOMS",
+      "seo_description": "Il prossimo novembre andrà all'asta The Grace House Mural. Sarà il primo murale dello  scomparso  artista statunitense Keith Haring a essere venduto.  Lungo circa 26 metri è stato necessario dividerlo in 16 pezzi"
     },
     "https://www.artbooms.com/blog/banksy-bbay-e-come-comprare-su-banksy-gdp": {
       "url": "https://www.artbooms.com/blog/banksy-bbay-e-come-comprare-su-banksy-gdp",
@@ -6273,8 +6277,10 @@
       "published": "2019-10-22T11:02:00+02:00",
       "modified": "2020-01-16T22:55:13+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5dae1cfbb11ecf3bce51180b/1579211713634/gdp-7-1-960x1053%402x.jpg?format=1500w",
-      "_hash": "d9408290e9f84719c984134d57c1b2e312ae3b156c9e7a9e624c6ffa67f6ec00",
-      "_fetched_at": "2026-10-27T22:58:24.753567+00:00"
+      "_hash": "5ab4dd660bab08769c69e645b89c61c4caeac6b36bf0e342a6de16db30f22c4b",
+      "_fetched_at": "2026-12-31T04:54:58.173832+00:00",
+      "seo_title": "Aperto GrossDomesticProduct  Banksy lancia Bbay — ARTBOOMS",
+      "seo_description": "Ha inaugurato la settimana scorsa  lo shop online di Banksy GrossDomesticProduct (GDP). . E come se non fosse abbastanza  l'artista ha annunciato l’apertura del sito Bbay. Ma è davvero così facile comprare  su GDP? E che cos’è Bbay’"
     },
     "https://www.artbooms.com/blog/alex-da-corte-rubber-pencil-devil-biennale-arte-venezia-2019": {
       "url": "https://www.artbooms.com/blog/alex-da-corte-rubber-pencil-devil-biennale-arte-venezia-2019",
@@ -12733,7 +12739,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 579,
-  "last_scan": "2026-12-31T04:39:58.063558+00:00",
+  "cursor": 582,
+  "last_scan": "2026-12-31T04:54:57.584586+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
