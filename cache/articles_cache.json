@@ -4403,8 +4403,10 @@
       "published": "2021-02-19T10:54:00+01:00",
       "modified": "2022-01-25T23:14:59+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/602c694034ff0f63b8a5a162/1643148899550/stan-duglas-penn+station1-01.jpg?format=1500w",
-      "_hash": "bba8ea35d5c6ea1782237b0bd435adf38831a8f8ada1e9501fa6c3ba8a32ed3f",
-      "_fetched_at": "2026-10-28T00:56:05.908878+00:00"
+      "_hash": "ec5777c0130177b3fccf74ea2c31df439c37617919d3a2866fb5d109a331daee",
+      "_fetched_at": "2026-12-31T18:55:07.258281+00:00",
+      "seo_title": "Stan Douglas fa rivivere la scomparsa Penn Station di New York  — ARTBOOMS",
+      "seo_description": "L’artista Stan Douglas, ha ricostruito con un pionieristico mix di computer grafica e fotografia digitale la vita e l'architettura della New York Penn Station, scomparsa nel '63 per far posto al Madison Square Garden."
     },
     "https://www.artbooms.com/blog/mimmo-rotella-e-il-cinema": {
       "url": "https://www.artbooms.com/blog/mimmo-rotella-e-il-cinema",
@@ -4414,8 +4416,10 @@
       "published": "2021-02-18T10:24:00+01:00",
       "modified": "2025-12-01T03:17:20+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/602da5c016cabf35771b8620/1764555440726/107.jpg?format=1500w",
-      "_hash": "e78c45f734b43310969db0518e1cc1f0197e8b27d77058a0244be46c8cff3154",
-      "_fetched_at": "2026-10-28T00:56:04.153356+00:00"
+      "_hash": "d2c156ac17731e0b7283c1a5daf68fe38403e77e1c7941f72401626b28e7cc06",
+      "_fetched_at": "2026-12-31T18:55:05.613229+00:00",
+      "seo_title": "Contributi: Mimmo Rotella e il Cinema — ARTBOOMS",
+      "seo_description": "Il Cinema ha influenzato moltissimi artisti in tutto il mondo. Tuttavia l’artista contemporaneo di origine calabrese Mimmo Rotella è stato uno dei pochi a trovare nella Settima Arte la sua vera musa ispiratrice."
     },
     "https://www.artbooms.com/blog/qiu-zhijie-racing-against-time-galleria-continua-online": {
       "url": "https://www.artbooms.com/blog/qiu-zhijie-racing-against-time-galleria-continua-online",
@@ -4425,8 +4429,10 @@
       "published": "2021-02-17T10:14:00+01:00",
       "modified": "2021-02-17T10:14:08+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6029aed3fcd7254f1bae1024/1613553248332/QIU_2016dh.jpg?format=1500w",
-      "_hash": "aa04611b4dc41bdd56e29298f11f0b6552b8e44640f4be763a4a5d1442db660c",
-      "_fetched_at": "2026-10-28T00:56:02.897468+00:00"
+      "_hash": "2e0997944e6be85aa049e5fa141a3df2ac093ae4bb8b2a239ef92f3798ab77c2",
+      "_fetched_at": "2026-12-31T18:55:04.557900+00:00",
+      "seo_title": "Come antichi bassorilievi le carte di Qiu Zhijie — ARTBOOMS",
+      "seo_description": "L'artista Qiu Zhijie è considerato un intellettuale a tutto tondo. Adesso la sua serie“Racing Against Time”, è in mostra su Continua XXL Online, lo spazio espositivo virtuale di Galleria Continua."
     },
     "https://www.artbooms.com/blog/claudia-fontes-sculture-porcellana-foreigners": {
       "url": "https://www.artbooms.com/blog/claudia-fontes-sculture-porcellana-foreigners",
@@ -13067,7 +13073,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 747,
-  "last_scan": "2026-12-31T18:40:04.604761+00:00",
+  "cursor": 750,
+  "last_scan": "2026-12-31T18:55:04.103717+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
