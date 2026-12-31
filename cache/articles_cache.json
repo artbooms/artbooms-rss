@@ -4304,8 +4304,10 @@
       "published": "2021-03-10T10:49:00+01:00",
       "modified": "2022-01-24T01:07:13+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/604671c6ebf70a30ffb9f2c6/1642982833162/2021+February+27th%289%29best100.jpg?format=1500w",
-      "_hash": "4b90e2dc265e1a41d563dbd1d313474fed749d84c63d7ad0d98b09273b7e64b5",
-      "_fetched_at": "2026-10-28T01:02:24.826732+00:00"
+      "_hash": "74997c9539429326513d369454e315f7ae99a1405dfbb7fe3fe1dd20d7a2572b",
+      "_fetched_at": "2026-12-31T19:40:14.177384+00:00",
+      "seo_title": "Snow Pallet di Toshihiko Shibuya: diario un paesaggio innevato — ARTBOOMS",
+      "seo_description": "Si chiama semplicemente “Snow Pallet 13”, il tredicesimo capitolo della serie di arte invernale di Toshihiko Shibuya. Quasi un diario per immagini dell’impatto delle mutazioni del clima sull'estremo nord del Giappone."
     },
     "https://www.artbooms.com/blog/scene-de-rue-montmartre-vincent-van-gogh": {
       "url": "https://www.artbooms.com/blog/scene-de-rue-montmartre-vincent-van-gogh",
@@ -4315,8 +4317,10 @@
       "published": "2021-03-09T10:35:00+01:00",
       "modified": "2022-01-24T01:09:57+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/604698971a9ff50388dda9b5/1642982997105/van-gogh-scena+di+strada+a+montmartre.jpg?format=1500w",
-      "_hash": "f9ee9c763f2e2e01aee75245e830324248592d2b46e0db0838549e43ce8be8bd",
-      "_fetched_at": "2026-10-28T01:02:23.054034+00:00"
+      "_hash": "4cfdf2842a85131b9b94694dcf4eaa5766212512d46c123cef84de8839cbff0e",
+      "_fetched_at": "2026-12-31T19:40:12.866328+00:00",
+      "seo_title": "Un dipinto di Van Gogh per la prima volta dal 1887 sarà visibile — ARTBOOMS",
+      "seo_description": "Il prossimo marzo 2021 “Scène de rue à Montmartre (Impasse des Deux Frères et le Moulin à Poivre)” (“Scena di strada a Montmartre”) di Vincent Van Gogh, verrà esposto per la prima volta da quando venne dipinto nel 1887. Dal 1920 di proprietà della stessa famiglia francese."
     },
     "https://www.artbooms.com/blog/la-ferita-jr-palazzo-strozzi-firenze": {
       "url": "https://www.artbooms.com/blog/la-ferita-jr-palazzo-strozzi-firenze",
@@ -4326,8 +4330,10 @@
       "published": "2021-03-04T11:17:00+01:00",
       "modified": "2022-01-24T01:12:48+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/60400ae6aa1f0c61537f254b/1642983168084/JR.jpg?format=1500w",
-      "_hash": "d000ee56876b2ffb2ccf6d8aa3086b1b0a3686a3da2b402950bb4c89f6632328",
-      "_fetched_at": "2026-10-28T01:02:21.658356+00:00"
+      "_hash": "d2e9a931b476dc3cfab4363bf427cddd778669244d9eaa1806b0afe0ffc7a988",
+      "_fetched_at": "2026-12-31T19:40:05.819844+00:00",
+      "seo_title": "La Ferita\" di JR su di Palazzo Strozzi — ARTBOOMS",
+      "seo_description": "L'artista JR è stato chiamato a reinterpretare la facciata d Palazzo Strozzi. Il progetto d'arte pubblica si intitola “La Ferita” (\"The Wound\") e rappresentare una riflessione sulle difficoltà  di accedere alla cultura in tempi  di COVID-19."
     },
     "https://www.artbooms.com/blog/daniel-kordan-fotografie-lucciole-stagione-amori-giappone": {
       "url": "https://www.artbooms.com/blog/daniel-kordan-fotografie-lucciole-stagione-amori-giappone",
@@ -13085,7 +13091,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 756,
-  "last_scan": "2026-12-31T19:25:04.272161+00:00",
+  "cursor": 759,
+  "last_scan": "2026-12-31T19:40:05.162412+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
