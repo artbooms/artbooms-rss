@@ -6713,8 +6713,9 @@
       "published": "2019-06-06T10:27:00+02:00",
       "modified": "2020-01-17T00:53:02+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5cf833b733d1c10001a02da1/1579218782470/Luis-Egidio-Melenez_1200.jpg?format=1500w",
-      "_hash": "ef814b5ea304109615adb4e555763d581160983a2f92d24deef52cae16f5e610",
-      "_fetched_at": "2026-10-27T22:29:01.401242+00:00"
+      "_hash": "132c4801fda833fe758b04426c094c707cc19ad733b4ebb21bf7cf5041385156",
+      "_fetched_at": "2026-12-31T01:24:59.466101+00:00",
+      "seo_title": "Nella serie fotografica 'Not Longer Life' le nature morte degli  antichi maestri rappresentano frutta imballata in plastica — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/harald-thys-e-jos-de-gruyte-mondo-cane-padiglione-belgio-biennale-di-venezia-2019": {
       "url": "https://www.artbooms.com/blog/harald-thys-e-jos-de-gruyte-mondo-cane-padiglione-belgio-biennale-di-venezia-2019",
@@ -6724,8 +6725,9 @@
       "published": "2019-06-05T10:45:00+02:00",
       "modified": "2020-01-17T01:02:50+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5cf45fad047dab0001b3efb9/1579219370220/FG_G_Belgio_5887.jpg?format=1500w",
-      "_hash": "aa42f3f7c60ededc329be48be97700e87464bd3f7116db1d19c7fa6e8bf219ea",
-      "_fetched_at": "2026-10-27T22:28:59.636499+00:00"
+      "_hash": "fe97283bb8f05b63f3c717fe876dea862e45b94165c218dad27c7782d74d458f",
+      "_fetched_at": "2026-12-31T01:24:58.206194+00:00",
+      "seo_title": "Biennale di Venezia 2019| Il 'Mondo Cane' di Harald Thys e Jos de Gruyter che hanno riempito il Padiglione del Belgio di fantocci che si muovono e parlano da soli — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/cosmo-eggs-padiglione-giappone-biennale-arte-venezia-2019-tsunamiishi-motoyuki-shitamichi": {
       "url": "https://www.artbooms.com/blog/cosmo-eggs-padiglione-giappone-biennale-arte-venezia-2019-tsunamiishi-motoyuki-shitamichi",
@@ -6735,8 +6737,9 @@
       "published": "2019-06-04T10:20:00+02:00",
       "modified": "2020-01-17T01:05:37+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5cf1bc1853e83c0001351aee/1579219537236/1FG_G_Giappone_02.jpg?format=1500w",
-      "_hash": "8352c80378553577104f60685e881e90f16ca224c0e7027713f75c6011e91039",
-      "_fetched_at": "2026-10-27T22:28:58.117275+00:00"
+      "_hash": "89ccf92184a3a024d3e8d5e8c5e94787a787b1f2a8709d3f3781b1e3fadccd8c",
+      "_fetched_at": "2026-12-31T01:24:56.761360+00:00",
+      "seo_title": "Biennale di Venezia 2019| 'Cosmo-Eggs' il Padiglione Giappone che parla d'ecologia. Tra tsunamiishi, racconti di antichi miti e flauti che suonano da soli — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/guglia-notre-dame-da-rifare-gagosian-an-exhibition-for-notre-dame": {
       "url": "https://www.artbooms.com/blog/guglia-notre-dame-da-rifare-gagosian-an-exhibition-for-notre-dame",
@@ -12676,7 +12679,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 537,
-  "last_scan": "2026-12-31T01:09:55.967845+00:00",
+  "cursor": 540,
+  "last_scan": "2026-12-31T01:24:55.983951+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
