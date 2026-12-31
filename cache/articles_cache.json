@@ -4535,8 +4535,10 @@
       "published": "2020-10-28T10:52:00+01:00",
       "modified": "2020-10-28T10:52:37+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f936caeaa9f2a01f18293d4/1603878757788/tomas-saraceno-moving-atmospheres-1.jpg?format=1500w",
-      "_hash": "ec9cfa3354c8bb1d2c4746d8bb4ff3ced3b3d716725da5163a31da1fc396e65a",
-      "_fetched_at": "2026-10-28T00:47:41.500800+00:00"
+      "_hash": "a67af205936ff029cb13eeb885e0b2df0832f0da16363737fbfb005d27db75bd",
+      "_fetched_at": "2026-12-31T17:55:06.723854+00:00",
+      "seo_title": "Con il nuovo prototipo di Tomás Saraceno volare  diventa  green — ARTBOOMS",
+      "seo_description": "Mentre a Firenze, è ancora in corso la mostra “Aria\",  Tomás Saraceno ha presentato “Moving Atmospheres” al Garage Museum di Mosca. Anche in questo caso si tratta di un prototipo delle sue mongolfiere hi-tech che volano senza usare combustibile."
     },
     "https://www.artbooms.com/blog/ai-weiwei-coronation-film-covid-19-wuhan": {
       "url": "https://www.artbooms.com/blog/ai-weiwei-coronation-film-covid-19-wuhan",
@@ -4546,8 +4548,10 @@
       "published": "2020-10-27T10:55:00+01:00",
       "modified": "2022-01-25T23:43:42+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f47129484d6da29b1883330/1643150622684/coronation-06.jpg?format=1500w",
-      "_hash": "74501d005cbaacd4c57ffb28e4ffcb64b8f89dd33657245a8719a93d54da4c12",
-      "_fetched_at": "2026-10-28T00:47:40.244454+00:00"
+      "_hash": "89dc1a50ce0349e607ac3fb45541aa66152f6a47015d49e691ab86679d3f8c7d",
+      "_fetched_at": "2026-12-31T17:55:05.190582+00:00",
+      "seo_title": "La Cina da dimenticare di Coronation il film di Ai Weiwei sul COViD — ARTBOOMS",
+      "seo_description": "Con il film Coronation, Ai Weiwei torna a parlare di Cina. Ritratta durante il lockdown di Whuan come unn gigante senza cuore, tanto efficiente quanto crudele.. Coronation è il primo lungometraggio sulla pandemia di COVD 19."
     },
     "https://www.artbooms.com/blog/sideline-collective-la-bibbia-in-ordine-alfabetico": {
       "url": "https://www.artbooms.com/blog/sideline-collective-la-bibbia-in-ordine-alfabetico",
@@ -4557,8 +4561,10 @@
       "published": "2020-10-23T10:43:00+02:00",
       "modified": "2022-01-25T23:52:30+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f91fd10da7d4152f0965b8c/1643151150233/bible-the-in-alphabetical-order-5.jpg?format=1500w",
-      "_hash": "ff328dbdb157d40765aa7e732f2fdd9f71e2ddda26896ee57102359497353dfa",
-      "_fetched_at": "2026-10-28T00:47:38.800952+00:00"
+      "_hash": "cc7309f15e9ae6ddbbb08f46b624136db9093004cbcf2a7f3d1785cc43efc54e",
+      "_fetched_at": "2026-12-31T17:55:03.912331+00:00",
+      "seo_title": "Sideline Collective mette  le parole della Bibbia in ordine alfabetico — ARTBOOMS",
+      "seo_description": "Il collettivo Sideline Collective, ha messo in ordine alfabetico la Bibbia. Ognuna delle parole, pubblicate nelle 1.364 pagine della Bibbia di Re Giacomo, sono state accorpate e spostate. Svelando dei significati altrimenti nascosti del testo."
     },
     "https://www.artbooms.com/blog/teamlab-arte-interattiva-flowers-bombing-home": {
       "url": "https://www.artbooms.com/blog/teamlab-arte-interattiva-flowers-bombing-home",
@@ -13043,7 +13049,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 735,
-  "last_scan": "2026-12-31T17:40:03.589620+00:00",
+  "cursor": 738,
+  "last_scan": "2026-12-31T17:55:03.307563+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
