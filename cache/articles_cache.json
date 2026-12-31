@@ -5756,8 +5756,10 @@
       "published": "2020-02-04T11:12:00+01:00",
       "modified": "2020-02-27T22:38:05+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e3757550bbd9407604a98b3/1582839485728/49263820398_e96222b594_k.jpg?format=1500w",
-      "_hash": "72928b9d76410c99b80cb9b8bbd0e12793dc23d4d16c7718249313d72233cf24",
-      "_fetched_at": "2026-10-27T23:29:58.899553+00:00"
+      "_hash": "deab1747125ea230e2bf576ec0b7f529498730444ed59609ad872500a343fd43",
+      "_fetched_at": "2026-12-31T08:40:02.777487+00:00",
+      "seo_title": "Gratis da Biodiversity Heritage Library 150mila antiche illustrazioni — ARTBOOMS",
+      "seo_description": "150mila immagini ad alta risoluzione di antiche illustrazioni botaniche, schizzi di animali e diagrammi sono disponibili  gratuitamente per il download sul sito della Biodiversity Heritage Library. La biblioteca virtuale mette a disposizione anche ricerche scientifiche di tutto il mondo"
     },
     "https://www.artbooms.com/blog/saad-qureshi-something-about-paradise-yorkshire-sculpture-park": {
       "url": "https://www.artbooms.com/blog/saad-qureshi-something-about-paradise-yorkshire-sculpture-park",
@@ -5767,8 +5769,10 @@
       "published": "2020-01-31T10:30:00+01:00",
       "modified": "2020-02-21T22:04:42+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e0e8b409567dd14f481e716/1582319082805/saad-qureshi-yorkshire-sculpture-park-09.jpg?format=1500w",
-      "_hash": "3c719f9aa871cd986579eace9bd9b303254c8f3ed2838d002914e934b9e0a6e1",
-      "_fetched_at": "2026-10-27T23:29:57.409958+00:00"
+      "_hash": "3d1f547c9384c2f03cd9e4248d1581b304e1868c672f0c184d4950306d1db98f",
+      "_fetched_at": "2026-12-31T08:40:01.494586+00:00",
+      "seo_title": "Yorkshire Sculpture Park |  Il paradiso dell'artista  Saad Qureshi — ARTBOOMS",
+      "seo_description": "L'artista britannico Saad Qureshi scolpisce delle città surreali frutto dei ricordi e delle convinzioni  di persone diverse per fede, personalità e cultura. Recentemente i  suoi  paesaggi architettonici  hanno dato forma all'idea  di paradiso. Something about Paradise è in mostra  nello Yorkshire Sculpture Park"
     },
     "https://www.artbooms.com/blog/sun-yuan-and-peng-yu-st-regis-rome": {
       "url": "https://www.artbooms.com/blog/sun-yuan-and-peng-yu-st-regis-rome",
@@ -5778,8 +5782,10 @@
       "published": "2020-01-30T10:00:00+01:00",
       "modified": "2022-11-18T22:48:30+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e30cb271ffb7a17cbb7a743/1668808110057/SUN_2013_02de.jpg?format=1500w",
-      "_hash": "8de342b4a0050afe9c48891944853bd7424274c6818255f401e4eeca2a809157",
-      "_fetched_at": "2026-10-27T23:29:55.999552+00:00"
+      "_hash": "a9e881ca4f81814f3936b06c7977baf702c4c92888f967b7dddd6f071c918440",
+      "_fetched_at": "2026-12-31T08:40:00.064779+00:00",
+      "seo_title": "Le sculture surreali e iperrealiste di Sun Yuan & Peng Yu — ARTBOOMS",
+      "seo_description": "Gli artisti cinesi Sun Yuan & Peng Yu hanno messo in scena nel lussuoso St Regis di Roma un mondo onirico e disturbante. Con le opere 'Teenager Teenager', 'Didn’t notice what I am doing' e 'If I Died', hanno messo insieme un gruppo di sculture talmente iperrealiste da sembrare vive."
     },
     "https://www.artbooms.com/blog/daniel-arsham-sculture-cristallo-paris-3020-perrotin": {
       "url": "https://www.artbooms.com/blog/daniel-arsham-sculture-cristallo-paris-3020-perrotin",
@@ -12822,7 +12828,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 624,
-  "last_scan": "2026-12-31T08:24:59.094501+00:00",
+  "cursor": 627,
+  "last_scan": "2026-12-31T08:39:59.484968+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
