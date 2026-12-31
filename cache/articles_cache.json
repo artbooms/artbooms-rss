@@ -4997,8 +4997,10 @@
       "published": "2020-06-19T10:29:00+02:00",
       "modified": "2020-06-19T10:29:56+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5eebf8e05c651f4ccd96c70a/1592555396254/design+retro-giapponese-finestre.jpg?format=1500w",
-      "_hash": "13f81a75c48603669828e1b295784b7398328035c0963547b707b9cc1e1e42a0",
-      "_fetched_at": "2026-10-28T00:18:17.884742+00:00"
+      "_hash": "fdb95a0d27e5ddb808e84002a19ff43e3b37ce7dccbc8adaa59df691effead75",
+      "_fetched_at": "2026-12-31T14:25:04.446067+00:00",
+      "seo_title": "Design giapponese retrò: finestre ad angolo arrotondato  — ARTBOOMS",
+      "seo_description": "Le finestre ad angolo arrotondato emanano un design retrò tutto giapponese. E.quando le si guarda non si può non pensare a: cartoni animati, illustrazioni o fumetti."
     },
     "https://www.artbooms.com/blog/sculture-marmo-carrara-fabio-viale-performance": {
       "url": "https://www.artbooms.com/blog/sculture-marmo-carrara-fabio-viale-performance",
@@ -5008,8 +5010,10 @@
       "published": "2020-06-18T11:28:00+02:00",
       "modified": "2020-06-18T11:28:18+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ee6a49bac46160bd54f7bfc/1592472498594/7L9A0648.jpg?format=1500w",
-      "_hash": "77afa9e5297a1a7bfe5fa368d96bf1556f45c11d9ea16ab36ecc9e766f4e434a",
-      "_fetched_at": "2026-10-28T00:18:16.521107+00:00"
+      "_hash": "f6f09a7c3d90a2cbc9a538289bc3e04bf94231c7b0765a72c6da13bc46f3a311",
+      "_fetched_at": "2026-12-31T14:25:03.228122+00:00",
+      "seo_title": "Le sculture in marmo di Carrara di Fabio Viale che rotolano in fondo alla cava — ARTBOOMS",
+      "seo_description": "Fabio Viale è un virtuoso della  scultura in marmo. Conosce talmente bene il  materiale  che ne usa diversi tipi . A quello di Carrara è dedicata la performance “Root’la”  ambientata proprio nelle cave più famose d’Italia."
     },
     "https://www.artbooms.com/blog/florentijn-hofman-bospolder-fox-rotterdam": {
       "url": "https://www.artbooms.com/blog/florentijn-hofman-bospolder-fox-rotterdam",
@@ -5019,8 +5023,10 @@
       "published": "2020-06-17T10:56:00+02:00",
       "modified": "2020-06-17T10:56:52+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ee7fcaf5878276f8e049e63/1592384212803/florentijn-hofman-bospolder-fox-01.jpg?format=1500w",
-      "_hash": "723ffc1addc5b97f2f45b44967900202323a1969b80c6f5266f243468b0cd76b",
-      "_fetched_at": "2026-10-28T00:18:15.136355+00:00"
+      "_hash": "eaae799dfeac9b50289ef9914f01228e3272c3aeece4f05c9d9e359e8e8fafaf",
+      "_fetched_at": "2026-12-31T14:25:02.219162+00:00",
+      "seo_title": "La mega vople di Florentijn Hofman fa la guardia a Rotterdam — ARTBOOMS",
+      "seo_description": "L’ultima opera d’arte pubblica dell’artista olandese Florentijn Hofman, si intitola  “Bospolder Fox”.  La scultura colorata rappresenta una volpe lunga ben  16 metri, con un sacchetto in bocca."
     },
     "https://www.artbooms.com/blog/ritratti-olio-contemporanei-amy-sherald": {
       "url": "https://www.artbooms.com/blog/ritratti-olio-contemporanei-amy-sherald",
@@ -12959,7 +12965,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 693,
-  "last_scan": "2026-12-31T14:10:01.970562+00:00",
+  "cursor": 696,
+  "last_scan": "2026-12-31T14:25:01.764772+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
