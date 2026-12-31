@@ -3842,8 +3842,10 @@
       "published": "2021-11-05T11:03:00+01:00",
       "modified": "2022-01-17T23:51:11+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/618479499f3e3963f9c8792b/1636071753237/yee-2-960x877%402x.jpg?format=1500w",
-      "_hash": "9413f10968b1eec8742cf070ed6ac0f8fc32c49ec88d099ae53bedb7f4df0ab7",
-      "_fetched_at": "2026-10-28T01:31:46.784075+00:00"
+      "_hash": "132c57128a84b1ca051fca93ba8ca19e210a2c3de1c89b71f9b3047fac5ac869",
+      "_fetched_at": "2026-12-31T23:10:09.406420+00:00",
+      "seo_title": "Le eleganti sculture riparate con il kintsugi da Yeesookyung — ARTBOOMS",
+      "seo_description": "La Corea non è solo Squid Game. Anzi. Ne sono un esempio le sculture riparate con il kintsugi dll'artista Yeesookyung  della serie “Translated Vase\". Giià incluse nella Biennale di Venezia, sono raffinate e sottilmente inquietanti"
     },
     "https://www.artbooms.com/blog/zhu-jinshi-boat": {
       "url": "https://www.artbooms.com/blog/zhu-jinshi-boat",
@@ -3853,8 +3855,10 @@
       "published": "2021-11-04T10:53:00+01:00",
       "modified": "2022-01-17T23:54:12+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6174a0993f41f3134dcb4b2e/1642460052760/jinshi-3-960x640%402x.jpg?format=1500w",
-      "_hash": "ef61ac1733f075c2fe31452318b5513e139bd95fc4e2abba7394836c1bd4194e",
-      "_fetched_at": "2026-10-28T01:31:45.410017+00:00"
+      "_hash": "978c92b4d071d8aebe1ca4320e81ad14cb8856d390dfb157febf4a20dbc7d902",
+      "_fetched_at": "2026-12-31T23:10:08.360782+00:00",
+      "seo_title": "\"Boat\" di Zhu Jinshi, fatta con 12mila fogli di carta di riso — ARTBOOMS",
+      "seo_description": "L’artista Zhu Jinshi è famoso per le opere astratte ma è anche autore di numerose installazioni. Una di queste è  “Boat”, composta da bambù, fili di cotone e 12mila di fogli di carta di riso."
     },
     "https://www.artbooms.com/blog/jeff-koons-balloon-monkey": {
       "url": "https://www.artbooms.com/blog/jeff-koons-balloon-monkey",
@@ -3864,8 +3868,10 @@
       "published": "2021-10-29T10:53:00+02:00",
       "modified": "2025-12-07T05:35:45+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/617b4a067f3c695231d317e3/1635469830927/cortile-2-cphotoelabialkowskaoknostudio.jpg?format=1500w",
-      "_hash": "75ab67906d9e645dc8483e0a32babb28dbdcae95e9e5caf94a1cc52493c4c502",
-      "_fetched_at": "2026-10-28T01:31:44.250625+00:00"
+      "_hash": "ed9dc27e3c30bf790d42ba5da27baecc7e2d4941bf8efd93484872e32ea32706",
+      "_fetched_at": "2026-12-31T23:10:07.296375+00:00",
+      "seo_title": "Balloon Monkey, la scimmiona di Jeff Koons ora in versione arte pubblica — ARTBOOMS",
+      "seo_description": "Ecco cosa significa Balloon Monkey (Blue) di Jeff Koons che resterà nel cortile di Palazzo Strozzi da vedere e fotografare gratis per tutta la durata della mostra Shine. Ovviamente da osservare ascoltando I’m a Koons fan."
     },
     "https://www.artbooms.com/blog/mschf-andy-warhol-fairies": {
       "url": "https://www.artbooms.com/blog/mschf-andy-warhol-fairies",
@@ -13169,7 +13175,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 798,
-  "last_scan": "2026-12-31T22:55:05.871053+00:00",
+  "cursor": 801,
+  "last_scan": "2026-12-31T23:10:06.663694+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
