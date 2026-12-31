@@ -5393,8 +5393,10 @@
       "published": "2020-04-15T10:42:00+02:00",
       "modified": "2020-04-24T00:28:40+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e96203667a3ae08070ea400/1587680920199/quit-ensemble.jpg?format=1500w",
-      "_hash": "8c5679760f527e6d988581f90a7eacf7983213c4ac8fcb29a7b8be15dedd9195",
-      "_fetched_at": "2026-10-27T23:53:06.030345+00:00"
+      "_hash": "050586676321e588d92f4235cd8ba841a18f7021f9e8ef502d947a3afaab3e48",
+      "_fetched_at": "2026-12-31T11:25:04.082173+00:00",
+      "seo_title": "Quiet ensemble tra stelle, ortaggi musicisti e insetti disegnatori — ARTBOOMS",
+      "seo_description": "Il duo di artisti romani Quiet Ensemble usa elettronica, meccanica e informatica per creare degli spettacoli impossibili. In cui gli ortaggi suonano, i faretti ballano e gli insetti disegnano."
     },
     "https://www.artbooms.com/blog/itsuo-kobayashi-illustrazioni-cibo-giapponese": {
       "url": "https://www.artbooms.com/blog/itsuo-kobayashi-illustrazioni-cibo-giapponese",
@@ -5404,8 +5406,10 @@
       "published": "2020-04-14T10:52:00+02:00",
       "modified": "2025-12-01T03:16:39+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e93b7c63f49493c11828f8e/1764555399215/kobayashi-1.jpg?format=1500w",
-      "_hash": "f1bda46c080d15b46322a5d533b901438f398e41cea58d1d1dbf5ee5a66f2c27",
-      "_fetched_at": "2026-10-27T23:53:04.805765+00:00"
+      "_hash": "eb7b74c1d14b8bb3f51c7fc0fab65440731ea5fffa50aac92f8dc400995d4ff2",
+      "_fetched_at": "2026-12-31T11:25:02.343234+00:00",
+      "seo_title": "Itsuo Kobayashi da 32 anni disegna tutto quello che mangia — ARTBOOMS",
+      "seo_description": "bayashi da 32 anni  documenta ogni suo pasto. Scrive, mette delle note, a volte incolla gli  scontrini, ma soprattutto disegna.  Illustrazioni dettagliate di ogni piatto che gli è capitato di provare o di cucinare."
     },
     "https://www.artbooms.com/blog/mciehlangelo-pistoletto-film-autoritratto-attraverso-mio-padre": {
       "url": "https://www.artbooms.com/blog/mciehlangelo-pistoletto-film-autoritratto-attraverso-mio-padre",
@@ -5415,8 +5419,10 @@
       "published": "2020-04-10T10:50:00+02:00",
       "modified": "2020-04-24T00:39:13+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e8fc2ee8d142251c7ae6738/1587681553501/unnamed.jpg?format=1500w",
-      "_hash": "f7dfa54ee515841b96087ede613d13cba31d53c391e5abd96478d2e362db5f79",
-      "_fetched_at": "2026-10-27T23:53:03.413897+00:00"
+      "_hash": "8da82a0bcdbab86072db59e29448e19609d992d596497f2ad00762a5f3651b4b",
+      "_fetched_at": "2026-12-31T11:25:01.071535+00:00",
+      "seo_title": "Gratis fino a domanil film-racconto di Michelangelo Pistoletto — ARTBOOMS",
+      "seo_description": "Gratis su Vimeo solo per 24 ore,  film-racconto “Autoritratto attraverso mio padre” in cui Michelangelo Pistoletto  parla di se e del padre Ettore Pistoletto."
     },
     "https://www.artbooms.com/blog/y-z-kami-night-paintings-gagosian-roma": {
       "url": "https://www.artbooms.com/blog/y-z-kami-night-paintings-gagosian-roma",
@@ -12887,7 +12893,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 657,
-  "last_scan": "2026-12-31T11:10:00.683510+00:00",
+  "cursor": 660,
+  "last_scan": "2026-12-31T11:25:00.264388+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
