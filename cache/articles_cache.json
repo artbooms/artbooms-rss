@@ -6218,8 +6218,10 @@
       "published": "2019-10-30T10:27:00+01:00",
       "modified": "2020-01-16T03:41:28+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5db7956b6b9341031f2fc468/1579142488603/Mt-Tamalpais-Didymium-squamulosum-extreme-macro-FS112.jpg?format=1500w",
-      "_hash": "812f8db488a5d4792296f97dfbd24d98a233aa07bb18d4919e92993c98d7db51",
-      "_fetched_at": "2026-10-27T23:00:33.963519+00:00"
+      "_hash": "3896e6dce066240444009df193ca6076591ede307d5d938e5c4118767e106e18",
+      "_fetched_at": "2026-12-31T05:10:01.849293+00:00",
+      "seo_title": "Macrofotografia: gli incredibili  funghi di  Alison Pollack — ARTBOOMS",
+      "seo_description": "La fotografa non professionista  Alison Pollack con i suoi dettagliati scatti documenta la varietà di bizzarri piccoli funghi  e di microscopici funghi mucillaginosi. Per farlo usa la macrofotografia"
     },
     "https://www.artbooms.com/blog/cerith-wyn-evans-the-illuminating-gas-pirelli-hangar-bicocca": {
       "url": "https://www.artbooms.com/blog/cerith-wyn-evans-the-illuminating-gas-pirelli-hangar-bicocca",
@@ -6229,8 +6231,10 @@
       "published": "2019-10-29T10:15:00+01:00",
       "modified": "2020-01-16T03:44:56+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/5db4ebd1519e397b8fdac892/1572137942809/Cerith-Wyn-Evans-Forms-in-Space--by-Light-%28in-Time%29-2017-%28high-res%29-2.jpg?format=1500w",
-      "_hash": "975b4144fd056cb20d97eca710812194ed45f2f8b3ce505c59cdedb5b736b46f",
-      "_fetched_at": "2026-10-27T23:00:32.535945+00:00"
+      "_hash": "9ab132f0a7343f8c58af399161351210ae448a3655af7aa62973badc4720b88b",
+      "_fetched_at": "2026-12-31T05:10:00.437342+00:00",
+      "seo_title": "Cerith Wyn Evans - The Illuminating Gas -  Pirelli Hangar Bicocca — ARTBOOMS",
+      "seo_description": "L'artista concettuale gallese Cerith Wyn Evans è il protagonista della mostra \"---the illuminationg gas\" al Pirelli Hangar Bicocca di Milano. Si tratta della più grande esposizione mai realizzata sul suo lavoro"
     },
     "https://www.artbooms.com/blog/kathleen-ryan-sculture-frutta": {
       "url": "https://www.artbooms.com/blog/kathleen-ryan-sculture-frutta",
@@ -6240,8 +6244,10 @@
       "published": "2019-10-25T11:07:00+02:00",
       "modified": "2020-01-16T04:34:45+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/5daa6331ba16583e195e3081/1571447608910/kathleenryan-06.jpg?format=1500w",
-      "_hash": "5a5cc71dd3b32f9937af0b6ea39e163793a998cc6f7195da522b4d9b6dc850b0",
-      "_fetched_at": "2026-10-27T23:00:31.014946+00:00"
+      "_hash": "a21959449a67c8be3f9542ea724551233d7422e947bbeea75c8d6f53770370a7",
+      "_fetched_at": "2026-12-31T05:09:58.564414+00:00",
+      "seo_title": "Kathleen Ryan scolpisce  limoni ammuffiti coperti  di  pietre preziose — ARTBOOMS",
+      "seo_description": "L'artista statunitense Kathleen Ryan crea sculture che  rappresentano frutta coperta di muffe. Per colorarle applica centinaia di piccole gemme preziose e semi-preziose sulla superficie di ognuna."
     },
     "https://www.artbooms.com/blog/cristina-coral-fotografia": {
       "url": "https://www.artbooms.com/blog/cristina-coral-fotografia",
@@ -12739,7 +12745,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 582,
-  "last_scan": "2026-12-31T04:54:57.584586+00:00",
+  "cursor": 585,
+  "last_scan": "2026-12-31T05:09:58.005984+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
