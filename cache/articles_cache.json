@@ -4238,8 +4238,10 @@
       "published": "2021-03-19T10:40:00+01:00",
       "modified": "2022-01-24T00:50:55+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6053c8d946333f16efccf9c8/1642981855716/museo1.jpg?format=1500w",
-      "_hash": "3a166b89c54e7054c4235af4dbb31e16cfb0be866d65c61e574023ca6bbae56b",
-      "_fetched_at": "2026-10-28T01:06:35.929935+00:00"
+      "_hash": "94caf595c2192b8e6ec438e4becc3488c801cdca2940d7841feee218fde1f5d4",
+      "_fetched_at": "2026-12-31T20:10:08.354520+00:00",
+      "seo_title": "Museo il motore di ricerca delle immagini di capolavori gratis online — ARTBOOMS",
+      "seo_description": "Che lo si chiami Search Engine o  Motore di Ricerca, Museo, è rivoluzionario. Permette, infatti, di trovare immagini di opere d'arte in licenza Creative Commons (cioè gratis online) da un unico sito."
     },
     "https://www.artbooms.com/blog/serge-attukwei-clottey-desert-x-coachella-biennale": {
       "url": "https://www.artbooms.com/blog/serge-attukwei-clottey-desert-x-coachella-biennale",
@@ -4249,8 +4251,10 @@
       "published": "2021-03-18T10:42:00+01:00",
       "modified": "2022-01-24T00:53:34+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/60513455f30d7a7c24aba6e8/1642982014313/Serge+Attukwei+Clottey+-03.jpg?format=1500w",
-      "_hash": "22456250797fe37874ea9a2c54c8f81d276c56d4afb500a7b0e0c1360ed3b5a8",
-      "_fetched_at": "2026-10-28T01:06:35.026335+00:00"
+      "_hash": "bab9591589e2c8d44f6ec02c14060c7efbabceba872a93f7084ab37fc5141729",
+      "_fetched_at": "2026-12-31T20:10:06.906721+00:00",
+      "seo_title": "2 enormi mosaici di plastica riciclata di Serge Attukwei Clottey — ARTBOOMS",
+      "seo_description": "L’artista Serge Attukwei Clottey in occasione della Biennale d’Arte di Coachella Desert X, ha creato due sculture site-specific. Intitolate “The Wishing Well” rappresentano cubi monumentali in mosaico di plastica riciclata."
     },
     "https://www.artbooms.com/blog/chiharu-shiota-installazione-artistica-temporanea-konig-galerie": {
       "url": "https://www.artbooms.com/blog/chiharu-shiota-installazione-artistica-temporanea-konig-galerie",
@@ -4260,8 +4264,10 @@
       "published": "2021-03-17T10:47:00+01:00",
       "modified": "2022-01-24T00:56:26+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/604cb46a6d3505175406b210/1642982186272/chiharu-shiota.jpg?format=1500w",
-      "_hash": "584ecba2b5e58350f0e71da3b2801c58dc57b38d366cfeae4b609ce182126c5d",
-      "_fetched_at": "2026-10-28T01:06:33.698317+00:00"
+      "_hash": "fe73108c6f39c94eaa2d21d436ccbd70b2a12f14a3a06668229d6003e753f0a9",
+      "_fetched_at": "2026-12-31T20:10:05.663435+00:00",
+      "seo_title": "Chiharu Shiota fa volare 10mila lettere alla König Galerie — ARTBOOMS",
+      "seo_description": "La St. Agnes Church della König Galerie di Berlino è uno spazio brutalista, sede dell'ultima installazione artistica temporanea di Chiharu Shiota . Intitolata “I Hope...\" è un opera immersiva, rossa, ricca, ispirata al lavoro che realizzò per la Biennale di Venezia."
     },
     "https://www.artbooms.com/blog/motoi-yamamoto-setouchi-city-art-museum-petali-ciliegio-dl-sale": {
       "url": "https://www.artbooms.com/blog/motoi-yamamoto-setouchi-city-art-museum-petali-ciliegio-dl-sale",
@@ -13097,7 +13103,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 762,
-  "last_scan": "2026-12-31T19:55:04.479431+00:00",
+  "cursor": 765,
+  "last_scan": "2026-12-31T20:10:05.099472+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
