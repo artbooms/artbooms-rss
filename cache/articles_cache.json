@@ -5789,8 +5789,10 @@
       "published": "2020-01-29T10:22:00+01:00",
       "modified": "2020-02-04T21:42:38+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e128bc108c15a57c85e77e9/1580848958872/arsham-4.jpg?format=1500w",
-      "_hash": "4c06883a8a416f6794cec076b603560ab77623b5fc83bb28734a6264f06fc03f",
-      "_fetched_at": "2026-10-27T23:27:53.115576+00:00"
+      "_hash": "75e1f668ac1809fbbd52765920007e1ad0806f39dd6e596b154faba679d15810",
+      "_fetched_at": "2026-12-31T08:25:02.120714+00:00",
+      "seo_title": "I capolavori iconici che Daniel Arsham ha costellato di cristalli — ARTBOOMS",
+      "seo_description": "L'artista Daniel Arsham, ha realizzato una serie  di sculture che riproducono in modo impeccabile capolavori come la Venere di Milo o il Mosè di Michelangelo, e le ha punteggiate di crepe da cui emergono cristalli colorati . Sono state presente alla Galleria Perrotin di Parigi nel corso della mostra \"Paris 3020\"."
     },
     "https://www.artbooms.com/blog/mast-bologna-uniform-into-the-work-out-of-the-work": {
       "url": "https://www.artbooms.com/blog/mast-bologna-uniform-into-the-work-out-of-the-work",
@@ -5800,8 +5802,10 @@
       "published": "2020-01-28T10:31:00+01:00",
       "modified": "2020-02-04T21:44:06+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e2b7e581129d962cb93ef65/1580849046119/1.+Paola+Agosti_1.jpg?format=1500w",
-      "_hash": "321a4d7fc0da9eb64436ee1b456a86c728b97c61dc3e6f9ac601f8b0c2d0adbd",
-      "_fetched_at": "2026-10-27T23:27:51.692264+00:00"
+      "_hash": "0af0e14a3232c56898ebc5f771c9b3ab06e3087c2e10786700785b823f35d29d",
+      "_fetched_at": "2026-12-31T08:25:00.833989+00:00",
+      "seo_title": "Con Uniform il  MAST di Bologna  si mette in divisa — ARTBOOMS",
+      "seo_description": "La mostra UNIFORM del MAST di Bologna è un viaggio nelle professioni dalle più comuni alle elitarie attraverso l'abbigliamento. Composta dalla collettiva \"La divisa da lavoro nelle immagini di 44 fotografi\" e dalla  personale “Ritratti Industriali” dell’artista americano Walead Beshty, che immortala i lavoratori dell'arte."
     },
     "https://www.artbooms.com/blog/libro-taschen-ukiyo-e-woodblock-wonders": {
       "url": "https://www.artbooms.com/blog/libro-taschen-ukiyo-e-woodblock-wonders",
@@ -5811,8 +5815,10 @@
       "published": "2020-01-24T10:54:00+01:00",
       "modified": "2020-02-04T21:49:45+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e0fb819ec3e206c5fabbe29/1580849385395/xl-japanese_woodblock_prints-cover_01168.jpg?format=1500w",
-      "_hash": "fb7dcc4461924ef9291384576ced8b09ee5528518633bcee2c9b2dcdf79a867b",
-      "_fetched_at": "2026-10-27T23:27:50.290239+00:00"
+      "_hash": "a977572d8c6f40110ff5e5fc6983bf3152baf2ffdd87114252d084c7249b21b3",
+      "_fetched_at": "2026-12-31T08:24:59.643874+00:00",
+      "seo_title": "Le Ukiyo-e in versione XXL. In uno spettacolare libro TASCHEN — ARTBOOMS",
+      "seo_description": "La casa editrice TASCHEN ha appena messo in commercio  \"Japanese Woodblock Prints\", un libro che esplora la storia e la varietà delle xilografie giapponesi, o stampe su blocchi di legno, nel periodo che va dagli esordi delle ukiyo-e  fino al 1938. E lo fa in formato XXL"
     },
     "https://www.artbooms.com/blog/oscar-oiwa-murale-california": {
       "url": "https://www.artbooms.com/blog/oscar-oiwa-murale-california",
@@ -12816,7 +12822,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 621,
-  "last_scan": "2026-12-31T08:09:59.199973+00:00",
+  "cursor": 624,
+  "last_scan": "2026-12-31T08:24:59.094501+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
