@@ -6317,8 +6317,10 @@
       "published": "2019-10-15T11:04:00+02:00",
       "modified": "2019-10-26T23:33:21+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/5da4e2f10aa8e53a81f1c7b9/1571087095061/Tse-2-Credit-Ka-Man-Tse-for-Times-Square-Arts.jpg?format=1500w",
-      "_hash": "e6e6d0c5f6ea2b7c4501fb12f0c1d7d9252ff91551409c5a782efd6ee848ba4e",
-      "_fetched_at": "2026-10-27T22:54:15.532444+00:00"
+      "_hash": "64751d05ee67444ee35653c594223714397c042a3512af9118d62df3c5bb327f",
+      "_fetched_at": "2026-12-31T04:25:00.866021+00:00",
+      "seo_title": "Kehinde Wiley svela la scultura \"Rumors of War\" a Time Square — ARTBOOMS",
+      "seo_description": "Kehinde Wiley, noto per aver realizzato il ritratto di Obama, ha recentemente presentato la sua prima scultura monumentale. Intitolata \"Rumors  of War\" rimarrà a Time Square fino al prossimo inverno e rappresenta un giovane di colore in sella a un cavallo."
     },
     "https://www.artbooms.com/blog/zhanna-kadyrova-mosaici-market-second-hand-biennale-arte-venezia-2019": {
       "url": "https://www.artbooms.com/blog/zhanna-kadyrova-mosaici-market-second-hand-biennale-arte-venezia-2019",
@@ -6328,8 +6330,10 @@
       "published": "2019-10-11T11:18:00+02:00",
       "modified": "2020-01-16T23:40:24+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/5d6c4c674f45fb000127c36c/1567378539182/AVZ_arsenale-69_ZHANNA+KADYROVA-4297.jpg?format=1500w",
-      "_hash": "df65b9af02aef1bd480be42bde1b8d2897451af21ec68c8f83f8ee4bc936a670",
-      "_fetched_at": "2026-10-27T22:54:13.903048+00:00"
+      "_hash": "77753ef98e7ed3f8418cba78fe7b5be753138be2f7e1efc2e794c53cbd54683d",
+      "_fetched_at": "2026-12-31T04:24:59.281934+00:00",
+      "seo_title": "Biennale di Venezia| I mosaici di Zhanna Kadyrova — ARTBOOMS",
+      "seo_description": "L'artista ucraina Zhanna Kadyrova crea mosaici tridimensionali con materiali di recupero come piastrelle in ceramaica. Ha partecipato alla Bennale arte di Venezia 2019 con i progetti Market e Second Hand"
     },
     "https://www.artbooms.com/blog/lakin-ogunbanwo-e-wa-wo-mi-ritratti-spose-nigeriane": {
       "url": "https://www.artbooms.com/blog/lakin-ogunbanwo-e-wa-wo-mi-ritratti-spose-nigeriane",
@@ -6339,8 +6343,10 @@
       "published": "2019-10-10T10:20:00+02:00",
       "modified": "2019-10-26T23:35:52+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/5d9e74568e617c1f4a78e127/1570665561311/veil-5-1.jpg?format=1500w",
-      "_hash": "81172e59baa3c308de52c84c06f3b447e05b4b94c59760609287681a9913b8fc",
-      "_fetched_at": "2026-10-27T22:54:11.962353+00:00"
+      "_hash": "3c9041bf7f3354b4a32816cf9120cfa676d8f6fdd516de85bcb53a0e8fdc86bf",
+      "_fetched_at": "2026-12-31T04:24:57.908778+00:00",
+      "seo_title": "i sontuosi ritratti delle spose nigeriane di Lakin Ogunbanwo — ARTBOOMS",
+      "seo_description": "Le serie di ritratti wá wo mi del fotografo Lakin Ogunbanwo si ispira alla pittura  rinascimentale  e mostra le donne nigeriane il giorno del matrimonio. Agghindate con tanto complessi quanto colorati abiti e copricapi."
     },
     "https://www.artbooms.com/blog/andreas-lolis-scultura-iperrealista-marmo-biennale-venezia-2019": {
       "url": "https://www.artbooms.com/blog/andreas-lolis-scultura-iperrealista-marmo-biennale-venezia-2019",
@@ -12721,7 +12727,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 573,
-  "last_scan": "2026-12-31T04:09:57.671056+00:00",
+  "cursor": 576,
+  "last_scan": "2026-12-31T04:24:57.398788+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
