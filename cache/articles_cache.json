@@ -4898,8 +4898,10 @@
       "published": "2020-07-07T11:15:00+02:00",
       "modified": "2020-10-16T00:59:44+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f03b082bbac0c209a03da0c/1602802784803/akesson-5.jpg?format=1500w",
-      "_hash": "8f4593d032ff35570edf9bbfa6271da204687b6fc1fb43e818721deb2c3fa303",
-      "_fetched_at": "2026-10-28T00:24:35.247559+00:00"
+      "_hash": "2fd1c7e09c8310f3a7e083d6cf19b73f2c81a37abbe5dac46692efdb6b80f1e2",
+      "_fetched_at": "2026-12-31T15:10:05.423924+00:00",
+      "seo_title": "La pittura iperrealista e surreale di Markus Åkesson — ARTBOOMS",
+      "seo_description": "Pittore e scultore, l’artista svedese Markus Åkesson, fa soprattutto ritratti. Decoratissimi ritratti, tanto che i soggetti alla fine non si vedono più, completamente coperti da stoffe stampate."
     },
     "https://www.artbooms.com/blog/gonzalo-borondo-insurrecta-segovia": {
       "url": "https://www.artbooms.com/blog/gonzalo-borondo-insurrecta-segovia",
@@ -4909,8 +4911,10 @@
       "published": "2020-07-03T10:49:00+02:00",
       "modified": "2020-07-03T10:49:44+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5efe7294529d2c2a9dae14d1/1593766184117/1_CS_Insurrecta_Borondo_photo+Roberto+Conte_XII.jpg?format=1500w",
-      "_hash": "66fa835114b83250feb2059a6d9425a612aff2f7971550a755b4ee97565fd4d5",
-      "_fetched_at": "2026-10-28T00:24:34.112483+00:00"
+      "_hash": "f4679f6978ba60392908eb194a7048346479f6526532aaa33bd1b535e090a3d6",
+      "_fetched_at": "2026-12-31T15:10:04.402848+00:00",
+      "seo_title": "32 opere di Gonzalo Borondo in mostra sulle strade di Segovia — ARTBOOMS",
+      "seo_description": "L’artista Gonzalo Borondo con “Insurrecta” si è superato.  Composta da 32 grandi lavori collocati sui cartelloni pubblicitari, la mostra, ha trasformato la città  spagnola di Segovia in un museo a cielo aperto."
     },
     "https://www.artbooms.com/blog/pontiac-ghost-car-prima-auto-trasparente": {
       "url": "https://www.artbooms.com/blog/pontiac-ghost-car-prima-auto-trasparente",
@@ -4920,8 +4924,10 @@
       "published": "2020-07-02T10:47:00+02:00",
       "modified": "2020-07-02T23:42:11+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5eeff18871a53670488a4daf/1593726131084/pontiac-ghost-car-1.jpg?format=1500w",
-      "_hash": "c13c3d0772bf08818e7ddc69ce172ccbab27082a374af675d70ae8b286e42e68",
-      "_fetched_at": "2026-10-28T00:24:33.038413+00:00"
+      "_hash": "888aaea3d7bab5ec2edff2224b9e1da90bb7fae66d8a45f0da0400861caaf7cc",
+      "_fetched_at": "2026-12-31T15:10:03.386843+00:00",
+      "seo_title": "La Pontiac Ghost Car, nel '39 la prima automobile trasparente — ARTBOOMS",
+      "seo_description": "Era il 1939 quando la Pontiac Ghost Car venne presentata alla Fiera  Mondiale di New York. Era un’automobile con la carrozzeria in plexigls, completamente trasparente. La prima vettura trasparente mai creata."
     },
     "https://www.artbooms.com/blog/estense-digital-library-biblioteca-online-iiif": {
       "url": "https://www.artbooms.com/blog/estense-digital-library-biblioteca-online-iiif",
@@ -12977,7 +12983,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 702,
-  "last_scan": "2026-12-31T14:55:01.977708+00:00",
+  "cursor": 705,
+  "last_scan": "2026-12-31T15:10:02.686268+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
