@@ -6185,8 +6185,10 @@
       "published": "2019-11-06T11:00:00+01:00",
       "modified": "2020-01-17T00:54:01+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5d8a75fdc9232e35b3f93c14/1579218841208/squirrel-4.jpg?format=1500w",
-      "_hash": "4d0a87bc4e0718bab8a2ab50ad30f5309973a8f6f923f66232b1e2e4113901d0",
-      "_fetched_at": "2026-10-27T23:02:40.046581+00:00"
+      "_hash": "d20c37b3ba8de9cb33bffdba09de4616d266605b5d448e96ab129adda4656489",
+      "_fetched_at": "2026-12-31T05:25:00.671355+00:00",
+      "seo_title": "Dick van Duijn fotografa uno scoiattolo mentre annusa i fiori — ARTBOOMS",
+      "seo_description": "Il fotografo olandese Dick van Duijn ha scattato una poetica  serie di immagini che mostrano uno scoiattolo di terra mentre annusa deliziato un fiore giallo. Le foto sono diventate virali."
     },
     "https://www.artbooms.com/blog/serge-attukwei-clottey-mostra-lorenzelli-arte-milano-e-yellow-brick-road-accra": {
       "url": "https://www.artbooms.com/blog/serge-attukwei-clottey-mostra-lorenzelli-arte-milano-e-yellow-brick-road-accra",
@@ -6196,8 +6198,10 @@
       "published": "2019-11-05T11:01:00+01:00",
       "modified": "2020-01-16T03:36:19+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5dbe35070ba1c504ec8d8099/1579142179354/S5.jpg?format=1500w",
-      "_hash": "dbbb53e54c9165c598b2fef158dfadccfc71080d51b6ee9d1f17c88130c28731",
-      "_fetched_at": "2026-10-27T23:02:38.655821+00:00"
+      "_hash": "da8afaa888fb7388314dd568140e07253caaddf97051a11bf5740c64f255f00b",
+      "_fetched_at": "2026-12-31T05:24:59.274173+00:00",
+      "seo_title": "La Strada di Mattoni Gialli di Serge Attukwei Clottey  — ARTBOOMS",
+      "seo_description": "L'artista Serge Attukwei Clottey  crea dei coloratissimi tessuti, unendo delle tessere di plastica riciclata,. A volte le sue opere sono molto grandi. Il progetto Yellow Brick Road (in corso), per esempio, prevede che le strade e le  case di un intero quartiere di Accra vengano ricoperte dai suoi arazzi"
     },
     "https://www.artbooms.com/blog/bernhard-lang-fotografia-aerea-roma": {
       "url": "https://www.artbooms.com/blog/bernhard-lang-fotografia-aerea-roma",
@@ -6207,8 +6211,10 @@
       "published": "2019-10-31T10:44:00+01:00",
       "modified": "2020-01-16T03:39:51+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/5db64c4bc853f67fa1899474/1572228174246/bernhard-lang-roma.-02.jpg?format=1500w",
-      "_hash": "18c277d9cad79291f970fd0e7f2ebcd0c3896f49896ee98f8f9f5a0de890b587",
-      "_fetched_at": "2026-10-27T23:02:37.233181+00:00"
+      "_hash": "264414759019e74905cf01bc710766ba9705ba54bd3f2895118f3d63f14e7d44",
+      "_fetched_at": "2026-12-31T05:24:58.244343+00:00",
+      "seo_title": "Roma come un plastico nella  fotografia aerea di Bernhard Lang   — ARTBOOMS",
+      "seo_description": "La serie \"Roma - European City Places\" del progetto \"Aerial Views\" di Bernhard Lang ritrae la città eterna attraverso la fotografia aerea. Dall'alto, Roma sembra la miniatura di se stessa. Un plastico sovraffollato ed eccentrico."
     },
     "https://www.artbooms.com/blog/alison-pollack-macrofotografia-funghi": {
       "url": "https://www.artbooms.com/blog/alison-pollack-macrofotografia-funghi",
@@ -12745,7 +12751,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 585,
-  "last_scan": "2026-12-31T05:09:58.005984+00:00",
+  "cursor": 588,
+  "last_scan": "2026-12-31T05:24:57.770449+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
