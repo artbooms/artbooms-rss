@@ -4205,8 +4205,10 @@
       "published": "2021-03-25T10:43:00+01:00",
       "modified": "2022-01-24T00:44:39+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6056a4c81043a842bb986fc9/1642981479973/naoki-onogawa-sculture-origami-08.jpg?format=1500w",
-      "_hash": "3e02dc363eadac458710ab177efcfb4cf5359a211140d8dcd37ecd8adb343ae5",
-      "_fetched_at": "2026-10-28T01:08:42.120608+00:00"
+      "_hash": "e27f90525cb4325b3f8e9cd87b10f312ebc98c57f2abfb8e7deed76b25bc34aa",
+      "_fetched_at": "2026-12-31T20:25:07.849799+00:00",
+      "seo_title": "Le minuscole gru di carta di Naoki Onogawa come mute preghiere — ARTBOOMS",
+      "seo_description": "Naoki Onogawa parte da elementi semplici: origami di gru della manciuria.  Fa migliaia di sculture di carta, e poi le dispone su dei supporti a bonsai. Le sue opere suscitano stupore per i minuscoli orizuro che si accalcano massivi e armoniosi."
     },
     "https://www.artbooms.com/blog/game-changer-banksy-cifra-record-asta": {
       "url": "https://www.artbooms.com/blog/game-changer-banksy-cifra-record-asta",
@@ -4216,8 +4218,10 @@
       "published": "2021-03-24T10:24:00+01:00",
       "modified": "2022-01-24T00:47:04+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/605a5c6e5b46b25759140455/1642981624712/banksy-game-changer-01.jpg?format=1500w",
-      "_hash": "88c5dfc9f8b8cf27e73e2225e496d148927ebb514bb2accf6e2e06abafc45ab0",
-      "_fetched_at": "2026-10-28T01:08:40.732838+00:00"
+      "_hash": "9e26f34fbe028b0586c2eeccca625752a0a0db5fe32ba9ad003e28a05fe022f5",
+      "_fetched_at": "2026-12-31T20:25:06.587708+00:00",
+      "seo_title": "Game Changer di Banksy battuto all'asta per 19 e 400milioni di euro — ARTBOOMS",
+      "seo_description": "\"Game Changer\" di Banksy, realizzato durante la pandemia e donato all’ospedale di Southampton, è arrivato ieri in asta alla cifr di 16,7 milioni di sterline. Un prezzo record mai raggiunto dall’artista. Il ricavato andrà in beneficienza ma le quotazioni restano."
     },
     "https://www.artbooms.com/blog/jr-palazzo-strozzi-la-ferita-the-wound-anamorfosi": {
       "url": "https://www.artbooms.com/blog/jr-palazzo-strozzi-la-ferita-the-wound-anamorfosi",
@@ -4227,8 +4231,10 @@
       "published": "2021-03-23T10:02:00+01:00",
       "modified": "2022-01-24T00:49:26+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/605905cdd881927b3c6e8f72/1642981766315/La+Ferita_Photo+by+JR.jpg?format=1500w",
-      "_hash": "7ebba7f79287815ebb72cbcf087a659d61e31eb9fe59b51413fb5de706ee6757",
-      "_fetched_at": "2026-10-28T01:08:39.238679+00:00"
+      "_hash": "56da484a7d7a352887f382c52710939c81c217c6dde76257cce22e04f0233c8b",
+      "_fetched_at": "2026-12-31T20:25:05.276330+00:00",
+      "seo_title": "Con l'anamorfosi JR apre \"La Ferita\" su Palazzo Strozzi  — ARTBOOMS",
+      "seo_description": "E’ un gioco di specchi, dove l’anamorfosi e il bianco e nero, servono all’artista JR ad amplificare l'inganno. Qualcosa non torna. Palazzo Strozzi è vero ma immaginario. Servirebbe un’indagine. “La Ferita” (“The Wound\") l'opera d'arte pubblica misteriosa a Firenze."
     },
     "https://www.artbooms.com/blog/museo-motore-di-ricerca-immagini-creative-commons": {
       "url": "https://www.artbooms.com/blog/museo-motore-di-ricerca-immagini-creative-commons",
@@ -13103,7 +13109,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 765,
-  "last_scan": "2026-12-31T20:10:05.099472+00:00",
+  "cursor": 768,
+  "last_scan": "2026-12-31T20:25:04.778015+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
