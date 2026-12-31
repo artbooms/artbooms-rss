@@ -4964,8 +4964,10 @@
       "published": "2020-06-25T11:09:00+02:00",
       "modified": "2020-06-25T11:09:43+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5eed61c78ba0fa6692cdbb67/1593076183461/pasture.jpg?format=1500w",
-      "_hash": "d1caed9870733e31a2e0fea0d21d0ab7965ef814234c6b9753ceb1f26f5e3e59",
-      "_fetched_at": "2026-10-28T00:20:23.801140+00:00"
+      "_hash": "bca9c45d06de0874c6ab670104c9ff25b16921022c17584f10c88f22736b6f1e",
+      "_fetched_at": "2026-12-31T14:40:04.594379+00:00",
+      "seo_title": "La pittura pastorale 3d di Captain Boomer  usa mucche vere — ARTBOOMS",
+      "seo_description": "Con l’opera “Pasture with Cows” il collettivo di artisti Captain Boomer ha rinnovato il genere della pittura pastorale. L'hanno fatto creandone una versione 3d con mucche vere e una mega cornice."
     },
     "https://www.artbooms.com/blog/liceu-piante-concerto-bioceno": {
       "url": "https://www.artbooms.com/blog/liceu-piante-concerto-bioceno",
@@ -4975,8 +4977,10 @@
       "published": "2020-06-24T10:31:00+02:00",
       "modified": "2020-06-24T10:31:34+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ef290d8bf47d37aaf1d385d/1592987494651/liceu-3.jpg?format=1500w",
-      "_hash": "c604c1be59ea4938a9d26982be447f2b1c62f859776e2e7b0419856c701fb832",
-      "_fetched_at": "2026-10-28T00:20:22.511410+00:00"
+      "_hash": "20376096b74fa702c2a8cc6abc785fd52c77f994e7364507c5c8711a6e6f0f7b",
+      "_fetched_at": "2026-12-31T14:40:03.587140+00:00",
+      "seo_title": "Il teatro Liceu inaugura con 2292 piante come spettatori — ARTBOOMS",
+      "seo_description": "no il Gran Teatre de Liceu di Barcellona ha riaperto al pubblico. E che  pubblico! Al “Concierto Bioceno” (Concerto per il Biocene), infatti, hanno assistito ben 2292 piante."
     },
     "https://www.artbooms.com/blog/artbasel-online-viewing-rooms-giugno-2020": {
       "url": "https://www.artbooms.com/blog/artbasel-online-viewing-rooms-giugno-2020",
@@ -4986,8 +4990,10 @@
       "published": "2020-06-23T11:03:00+02:00",
       "modified": "2020-10-16T00:36:15+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ef146cb324dc82b402904b4/1602801375099/ABB19__Unlimited__Galerie_Ruediger_Schoettle__Thu_Van_Tran__PR_03_HiRes.jpg?format=1500w",
-      "_hash": "6fb423371de41a8059c10d039f52d8693f6d7e3dfe4e09be48a0b505bdfc77d1",
-      "_fetched_at": "2026-10-28T00:20:21.182199+00:00"
+      "_hash": "f50e3085101c4778366dc577648ad666b368ec2387f8a73cd729052ba688c364",
+      "_fetched_at": "2026-12-31T14:40:02.598383+00:00",
+      "seo_title": "Fai un giro nella fiera d'arte più famosa! Artbasel è online — ARTBOOMS",
+      "seo_description": "Artbasel Online Viewing Rooms  si potrà visitare fino al 26 giugno 2020. Un evento da non perdere  che segna la fine del dibattito su digitale si o no. Perchè Artbasel Online ha  fatto affari!"
     },
     "https://www.artbooms.com/blog/design-retro-giapponese-finestre": {
       "url": "https://www.artbooms.com/blog/design-retro-giapponese-finestre",
@@ -12965,7 +12971,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 696,
-  "last_scan": "2026-12-31T14:25:01.764772+00:00",
+  "cursor": 699,
+  "last_scan": "2026-12-31T14:40:02.101714+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
