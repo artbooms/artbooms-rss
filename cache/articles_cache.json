@@ -3875,8 +3875,10 @@
       "published": "2021-10-28T11:11:00+02:00",
       "modified": "2022-01-18T00:00:15+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61786f0c9d5e643b653924eb/1642460415712/slide3.jpg?format=1500w",
-      "_hash": "4ec297f34dc1fe36844c75b56624b1619544bef2f122923a8c61664930a912ec",
-      "_fetched_at": "2026-10-28T01:29:40.883532+00:00"
+      "_hash": "54de4018f14352112b1c1cf789ae1b99cb4cde9074055764b35aa16419c992bc",
+      "_fetched_at": "2026-12-31T22:55:09.173702+00:00",
+      "seo_title": "MSCHF ha venduto per 250 dollari un Warhol pagato 20mila — ARTBOOMS",
+      "seo_description": "Il collettivo newyorkese MSCHF ha messo in vendita “Fairies”, un disegno di Andy Warhol, pagnato 20 mila dollari, per 250. L’hanno nascosto in mezzo a 999 copie identiche."
     },
     "https://www.artbooms.com/blog/a-r-penck-museo-arte-mendrisio": {
       "url": "https://www.artbooms.com/blog/a-r-penck-museo-arte-mendrisio",
@@ -3886,8 +3888,10 @@
       "published": "2021-10-27T11:10:00+02:00",
       "modified": "2022-01-18T00:02:25+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61773b36a391a956e3e1224e/1642460545799/2.+PENCK+The+battlefield+%28Il+campo+di+battaglia%291989+%281%29.jpg?format=1500w",
-      "_hash": "cd56df93497b0ecd8c268ccb7e81fdefd1768dfbca83a10d2c8da5617bc6b1d8",
-      "_fetched_at": "2026-10-28T01:29:39.823071+00:00"
+      "_hash": "5e3aa25eac216afc201a3fdb4456c4c00698b80759de5641c15a777d8567d68d",
+      "_fetched_at": "2026-12-31T22:55:07.787697+00:00",
+      "seo_title": "A.R. Penck l'artista che veniva dalla  DDR, ammirato da Haring e Baquiat — ARTBOOMS",
+      "seo_description": "A guardare alcune opere di A.R. Penck sembra di vedere il lavoro di Haring o quello di Basquiat. Non a caso entrambi lo ammiravano.il Museo d’arte di Mendrisio ora che gli dedica una grande  retrospettiva."
     },
     "https://www.artbooms.com/blog/shoplifter-artista-installazioni-capelli": {
       "url": "https://www.artbooms.com/blog/shoplifter-artista-installazioni-capelli",
@@ -3897,8 +3901,10 @@
       "published": "2021-10-26T10:54:00+02:00",
       "modified": "2022-01-18T00:05:50+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/615dff103d1cdc35ea2740bf/1642460750458/shoplifter-1.jpg?format=1500w",
-      "_hash": "2521831ef90ea83d4283311f35edfa73f0ed9e0e67c36e0df704adbdf81c218f",
-      "_fetched_at": "2026-10-28T01:29:38.035431+00:00"
+      "_hash": "fe7185f801fe9f77cb72c701fc4531d3cc3b6792c80dd8f1de35b2e988184675",
+      "_fetched_at": "2026-12-31T22:55:06.496273+00:00",
+      "seo_title": "Le psichedeliche installazioni  di capelli dell'artista Shoplifter — ARTBOOMS",
+      "seo_description": "L’artista islandese Shoplifter che crea coloratissime sculture di capelli, sarà la prima donna islandese a possedere un museo tutto suo . Il centro si chiamerà Höfuðstöðin (Reykjavik) ed ospiterà in modo permanente l'installazione che presentò alla Biennale di Venezia 2019."
     },
     "https://www.artbooms.com/blog/sadeck-waff-tutting-paralimpiadi-tokyo": {
       "url": "https://www.artbooms.com/blog/sadeck-waff-tutting-paralimpiadi-tokyo",
@@ -13163,7 +13169,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 795,
-  "last_scan": "2026-12-31T22:40:06.176539+00:00",
+  "cursor": 798,
+  "last_scan": "2026-12-31T22:55:05.871053+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
