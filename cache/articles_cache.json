@@ -5492,8 +5492,10 @@
       "published": "2020-03-31T10:33:00+02:00",
       "modified": "2025-12-07T05:51:35+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e7d2dd1799501307323b606/1765083095694/jeff-koons.jpg?format=1500w",
-      "_hash": "64c76db5b1a49852aea352863f74d65994a7c141cf62e8ee168fcfd871f4d582",
-      "_fetched_at": "2026-10-27T23:46:48.639827+00:00"
+      "_hash": "a3ad4cf53e3efb1e0b40fb8a5932896e3c7ff4994891659ca51645804ecb1066",
+      "_fetched_at": "2026-12-31T10:40:03.657884+00:00",
+      "seo_title": "Video di Koons, Saraceno, Abramovic e Weiwei per  l'Italia — ARTBOOMS",
+      "seo_description": "Ai Weiwei, Tomás Saraceno, Marina Abramović  e adesso Jeff Koons. Sono già quattro i video messaggi di sostegno raccolti da Palazzo Strozzi nel nuovo spazio digitale IN CONTATTO. nato per continuare a dialogare  col  pubblico durante la pandemia."
     },
     "https://www.artbooms.com/blog/tour-virtuale-kathleen-ryan-bad-fruits": {
       "url": "https://www.artbooms.com/blog/tour-virtuale-kathleen-ryan-bad-fruits",
@@ -5503,8 +5505,10 @@
       "published": "2020-03-20T10:48:00+01:00",
       "modified": "2020-04-24T01:03:42+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e6ebec56089275b7c895808/1587683022353/ezgif.com-webp-to-jpg.jpg?format=1500w",
-      "_hash": "111658d7c11b26d0bf6e777704685553088a0edc42cb4d18b7809f950c4afce6",
-      "_fetched_at": "2026-10-27T23:46:47.340988+00:00"
+      "_hash": "490555ae198d07bda992e7180895e91d81560273c5afb67f8647e1d021aa55da",
+      "_fetched_at": "2026-12-31T10:40:02.052881+00:00",
+      "seo_title": "Tour virtuale tra la frutta preziosa dell'artista Kathleen Ryan — ARTBOOMS",
+      "seo_description": "Le nuove  opere dell'artista Kathleen Ryan sono in mostra alla FRANÇOIS GHEBALY di Los Angeles che ha allestito un tour virtuale.  La galleria non è l'unica a mettere a disposizione spazi espositivi digitali.  Molto attesi quelli che aprirà Art Basel."
     },
     "https://www.artbooms.com/blog/monterey-bay-aquarium-live-cams-acquario-genova-video-3d": {
       "url": "https://www.artbooms.com/blog/monterey-bay-aquarium-live-cams-acquario-genova-video-3d",
@@ -5514,8 +5518,10 @@
       "published": "2020-03-19T10:15:00+01:00",
       "modified": "2020-04-24T01:06:04+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e72ab8d89c868691b561c6b/1587683164616/Senza+titolo-1.jpg?format=1500w",
-      "_hash": "0dcffe941c3e7ee1c520c37d17c83d1f4b7fa427acec1dfcbf41be288d031ef2",
-      "_fetched_at": "2026-10-27T23:46:45.893810+00:00"
+      "_hash": "862288b3cd56e9c03cbfc1a829f6a2db5d7b21fc1e7461485bb9f1d863af71d3",
+      "_fetched_at": "2026-12-31T10:40:00.759483+00:00",
+      "seo_title": "Guarda gli animali nei video degli acquari di Monterey e Genova — ARTBOOMS",
+      "seo_description": "Chiusi per l’emergenza sia l’Acquario di Monterey Bay che quello di Genova permettono al pubblico di godere degli splendidi pesci e animali attraverso una live cam e video 3d."
     },
     "https://www.artbooms.com/blog/met-opera-nightly-opera-spettacoli-streaming-gratis": {
       "url": "https://www.artbooms.com/blog/met-opera-nightly-opera-spettacoli-streaming-gratis",
@@ -12869,7 +12875,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 648,
-  "last_scan": "2026-12-31T10:24:59.959800+00:00",
+  "cursor": 651,
+  "last_scan": "2026-12-31T10:40:00.284563+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
