@@ -4502,8 +4502,10 @@
       "published": "2020-11-17T10:38:00+01:00",
       "modified": "2022-01-25T23:36:28+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f9a0a5050b92707a1f4a477/1643150188462/daisugi-1.jpg?format=1500w",
-      "_hash": "547b7088d8f1572de9dc093f5a1d40d0180cc3ce9670f03b2db3937ce936b758",
-      "_fetched_at": "2026-10-28T00:49:47.423500+00:00"
+      "_hash": "bd47c2f97438b57ff9dd44d339dd7376ad12f0f8c8c345038e4ceebaa1f22363",
+      "_fetched_at": "2026-12-31T18:10:07.562418+00:00",
+      "seo_title": "Il Daisugi una tecnica per far crescere alberelli sugli alberi — ARTBOOMS",
+      "seo_description": "Il daisugi è una tecnica giapponese di silvicultora, nata 600 anni fa, ma utilizzata ancora oggi. Consiste nel far crescere sulla cima di solidi esemplari di cedro di Kitayama degli alberi leggeri, alti e  diritti."
     },
     "https://www.artbooms.com/blog/shepard-fairey-obey-voting-rights-human-rights-milwaukee": {
       "url": "https://www.artbooms.com/blog/shepard-fairey-obey-voting-rights-human-rights-milwaukee",
@@ -4513,8 +4515,10 @@
       "published": "2020-10-30T10:15:00+01:00",
       "modified": "2022-01-25T23:38:19+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f95f908acef616a7ef2aacf/1643150299125/MIL_MURAL-IG-crop.jpg?format=1500w",
-      "_hash": "c6ad4159180c3676eecc60b30126e5f378de596cfcf5bc28b3a6aa58ef90f650",
-      "_fetched_at": "2026-10-28T00:49:45.744096+00:00"
+      "_hash": "9b9d8edb622f7a7e4760230d58b87607097fd98c290613431e843c567ca206ff",
+      "_fetched_at": "2026-12-31T18:10:06.246689+00:00",
+      "seo_title": "L'enorme murale di Shepard Faireyi nel cuore di Milwaukee — ARTBOOMS",
+      "seo_description": "Lo street-artist, attivista e grafico Shepard Fairey, conosciuto  anche come Obey Giant o, per comodità, solo Obey, ha recentemente realizzato un gigantesco murale a Milwaukee (Wisconsin)."
     },
     "https://www.artbooms.com/blog/katharina-grosse-it-was-not-us-berlino-separatrix-gagosian-roma": {
       "url": "https://www.artbooms.com/blog/katharina-grosse-it-was-not-us-berlino-separatrix-gagosian-roma",
@@ -4524,8 +4528,10 @@
       "published": "2020-10-29T10:04:00+01:00",
       "modified": "2022-01-25T23:41:32+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f9747e946ef0d364d1c983e/1643150492302/ezgif.com-gif-maker+%284%29.jpg?format=1500w",
-      "_hash": "623e9931ff764d5ebe54f99e252911dbb99172934e108ab84851a015b7cd332f",
-      "_fetched_at": "2026-10-28T00:49:44.620070+00:00"
+      "_hash": "184a7f4c7f6d92aee9cdf393492177c74cb55ed2f46d591fb165e5134f50fd19",
+      "_fetched_at": "2026-12-31T18:10:04.970203+00:00",
+      "seo_title": "La pittura di Katharina Grosse in mostra a Berlino e a Roma — ARTBOOMS",
+      "seo_description": "‘Katharina Grosse. It wasn’t us”  all’Hamburger Bahnhof. di Berlino  è un enorme dipinto tridimensionale in una ex-stazione. Ma Katharina Grosse è in mostra anche da Gagosian a Roma, con  degli acquerelli nati in uno sperduto angolo  della Nuova Zelanda..."
     },
     "https://www.artbooms.com/blog/tomas-saraceno-movin-atmospheres-garage-museum-mosca": {
       "url": "https://www.artbooms.com/blog/tomas-saraceno-movin-atmospheres-garage-museum-mosca",
@@ -13049,7 +13055,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 738,
-  "last_scan": "2026-12-31T17:55:03.307563+00:00",
+  "cursor": 741,
+  "last_scan": "2026-12-31T18:10:04.196884+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
