@@ -4436,8 +4436,10 @@
       "published": "2021-02-16T10:10:00+01:00",
       "modified": "2022-01-25T23:17:55+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/601dec7038c3983f4b8042c8/1643149075324/fontes-1-960x947%402x.jpg?format=1500w",
-      "_hash": "5828da9a4bd9baa35127671dc025675da61bfbc55a51195290106656115c9f03",
-      "_fetched_at": "2026-10-28T00:53:59.309069+00:00"
+      "_hash": "55e8a3a4fb4365ccfb1c32727cfcb120aef05f51ca08a821c560fef6035bae45",
+      "_fetched_at": "2026-12-31T18:40:06.984035+00:00",
+      "seo_title": "Come coralli le sculture semi-astratte di Claudia Fontes — ARTBOOMS",
+      "seo_description": "Nel procedere della sua serie di sculture in porcellana \"Foreigners\", Claudia Fontes, fa virare verso l’astrazione le sue figurine. Che, sempre più avvolte da una massa porosa simile a coralli o schiuma, sembrano sul punto di svanire."
     },
     "https://www.artbooms.com/blog/gjenge-makers-di-nzambi-matee-piastrelle-di-plastica-riciclata": {
       "url": "https://www.artbooms.com/blog/gjenge-makers-di-nzambi-matee-piastrelle-di-plastica-riciclata",
@@ -4447,8 +4449,10 @@
       "published": "2021-02-12T10:51:00+01:00",
       "modified": "2022-01-25T23:20:10+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/60232e0be5fb9c42aa05db7f/1643149210079/matee-1.jpg?format=1500w",
-      "_hash": "2ddb6dc1a52b8adbf816156743afa6488212fec6c633e7bd7d7f5adcdb91bee5",
-      "_fetched_at": "2026-10-28T00:53:58.006774+00:00"
+      "_hash": "310d6422b452764a22356008907ae62f716b3abd1c0a7945e73886070c962a99",
+      "_fetched_at": "2026-12-31T18:40:05.969454+00:00",
+      "seo_title": "Una donna keniota crea piastrelle di plastica riciclata — ARTBOOMS",
+      "seo_description": "La ventinovenne di Nairobi Nzambi Matee, ha scoperto come fare piastrelle pressochè indistruttibili dalla plastica riciclata. La sua azienda si chimaa Gjenge Makers, ad oggi ha riciclato più di 20 tonnellate di scarti plastici."
     },
     "https://www.artbooms.com/blog/underwater-photographer-of-the-year-concorso-fotografia-subacquea-2021": {
       "url": "https://www.artbooms.com/blog/underwater-photographer-of-the-year-concorso-fotografia-subacquea-2021",
@@ -4458,8 +4462,10 @@
       "published": "2021-02-11T10:39:00+01:00",
       "modified": "2022-01-25T23:21:53+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/602452b08b467b0d226d0995/1643149313467/upy-10-960x640%402x.jpg?format=1500w",
-      "_hash": "4a515b019d85586bc577a179acaccc9e56b22b7c3d8478613c712a8509968d50",
-      "_fetched_at": "2026-10-28T00:53:56.543084+00:00"
+      "_hash": "81f4583f95377332a46f163857d6ad5226040c30ffb176d92785b00ba0a3d1a5",
+      "_fetched_at": "2026-12-31T18:40:04.877756+00:00",
+      "seo_title": "Gli squali vincono l'Underwater Photographer of the Year — ARTBOOMS",
+      "seo_description": "'Sharks' Skylight' della californiana Renee Capozzola, si è aggiuddicata il primo posto dell'Underwater Photographer of the Year edizione 2021. Ritrae due squali  e due gabbiani sotto un tramonto polinesiano mozzafiato."
     },
     "https://www.artbooms.com/blog/corto-stop-motion-animazione-tutle-studio": {
       "url": "https://www.artbooms.com/blog/corto-stop-motion-animazione-tutle-studio",
@@ -13061,7 +13067,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 744,
-  "last_scan": "2026-12-31T18:25:03.791362+00:00",
+  "cursor": 747,
+  "last_scan": "2026-12-31T18:40:04.604761+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
