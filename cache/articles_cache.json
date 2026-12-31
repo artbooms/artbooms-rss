@@ -4073,8 +4073,10 @@
       "published": "2021-04-28T10:58:00+02:00",
       "modified": "2022-01-24T00:13:09+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/60887acb7d52fb441f5c2a1e/1642979589908/1.+Chennai+India+2017+%C2%A9Christian+Tasso.jpg?format=1500w",
-      "_hash": "e6579a8c904c2276ba08c7f1a5cef71ce26e2ef7c746e89683ec79fbe6da7ec7",
-      "_fetched_at": "2026-10-28T01:17:05.457285+00:00"
+      "_hash": "58ecb2b94a43a396b97e0632d8ceb6f15f2aaeaf683dc3a70e1e3cd8ef2fc3bd",
+      "_fetched_at": "2026-12-31T21:25:08.376827+00:00",
+      "seo_title": "I ritratti poetici dei disabili nella fotografia di  Christian Tasso — ARTBOOMS",
+      "seo_description": "Nella serie QuindiciPerCento il fotografo, Christian Tasso, fa coincidere le ragioni del giornalismo con quelle dell'arte. Documentando la vita dei disabili nel mondo in una serie di coinvolgenti ritratti"
     },
     "https://www.artbooms.com/blog/pangea-photo-festival-castelnuovo-ne-monti-reggio-emilia": {
       "url": "https://www.artbooms.com/blog/pangea-photo-festival-castelnuovo-ne-monti-reggio-emilia",
@@ -4084,8 +4086,10 @@
       "published": "2021-04-27T11:16:00+02:00",
       "modified": "2022-01-24T00:14:59+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6083390affb7dd723f0b5389/1642979699312/02_LucasFoglia_HumanNature_Maddie+with+Invasive+Water+Lilies.jpg?format=1500w",
-      "_hash": "884e0cf5532b55bdc9e9ac3252228ea6dd69e17bf170e5dc598e7116bfcbf67a",
-      "_fetched_at": "2026-10-28T01:17:03.944335+00:00"
+      "_hash": "7fada638960ee9e62619201056b17809214808adec23264a17ca825410c5830a",
+      "_fetched_at": "2026-12-31T21:25:07.100843+00:00",
+      "seo_title": "Pangea Photo Festival: paesaggi mozzafiato e foto internazionali — ARTBOOMS",
+      "seo_description": "Composto da ben 6i mostre il Pangea Photo Festival di Castelnovo Monti (sull'Appennino di Reggio Emilia), è una carrellata di fotogrofia internazionle  da mozzare il fiato. Sospesa tra ecologia, cronaca e globalizzazione"
     },
     "https://www.artbooms.com/blog/olafur-eliasson-life-beyeler-foundation-basilea": {
       "url": "https://www.artbooms.com/blog/olafur-eliasson-life-beyeler-foundation-basilea",
@@ -4095,8 +4099,10 @@
       "published": "2021-04-23T10:43:00+02:00",
       "modified": "2022-01-24T00:17:11+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/60809c70e8190e18e76af783/1642979831606/olafur-eliasson-life-fondazione-beyeler.jpg?format=1500w",
-      "_hash": "345c25e3b29d66b1b613b415ef410e9c6f8905a9a748e4774c902e43f706efc6",
-      "_fetched_at": "2026-10-28T01:17:02.466877+00:00"
+      "_hash": "531ece70ff3f6d0471b850b3933ca18ef0241d54e3584b8747e020c3dd0c253f",
+      "_fetched_at": "2026-12-31T21:25:05.765108+00:00",
+      "seo_title": "Con Life Olafur Eliasson riempe la Beyeler  Foundation d'acqua e piante — ARTBOOMS",
+      "seo_description": "L’artista Olafur Eliasson con l’installazione “Life”, ha riempito la sede della Beyeler Foundation di Basilea di laghetti colmi di piante acquatiche e vita minuta. Abbattendo (letteralmente) la parete che separava interno ed esterno."
     },
     "https://www.artbooms.com/blog/alex-da-corte-met-new-york-the-roof-garden-commission": {
       "url": "https://www.artbooms.com/blog/alex-da-corte-met-new-york-the-roof-garden-commission",
@@ -13127,7 +13133,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 777,
-  "last_scan": "2026-12-31T21:10:05.385961+00:00",
+  "cursor": 780,
+  "last_scan": "2026-12-31T21:25:05.097860+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
