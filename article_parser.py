@@ -190,7 +190,7 @@ def parse_article(url, html=None, session=None):
     except Exception as e:
         logger.exception("fetch_html failed for %s: %s", url, e)
         return {
-            "url": url, "title": None, "seo_title": None, "description": None,
+            "url": url, "title": None, "seo_title": None, "description": None, "seo_description": None,
             "author": None, "published": None, "modified": None,
             "content_text": "", "image": None,
         }
@@ -212,6 +212,9 @@ def parse_article(url, html=None, session=None):
     canonical_url = (canonical["href"] if canonical is not None
                      else _first_meta(soup, [{"itemprop": "url"}]))
     description = _first_meta(soup, [{"itemprop": "description"}])
+    # Keep the explicitly authored SEO description separate from the article
+    # excerpt/description, even when Squarespace exposes identical text.
+    seo_description = _first_meta(soup.head or soup, [{"name": "description"}])
     thumbnail   = _first_meta(soup, [{"itemprop": "thumbnailUrl"}])  # preferito
     author      = _first_meta(soup, [{"itemprop": "author"}])
     published   = _first_meta(soup, [{"itemprop": "datePublished"}])
@@ -247,6 +250,7 @@ def parse_article(url, html=None, session=None):
         "title": title,
         "seo_title": seo_title,
         "description": description or "",
+        "seo_description": seo_description,
         "author": author,
         "published": pub_dt.isoformat() if pub_dt else None,
         "modified": mod_dt.isoformat() if mod_dt else None,

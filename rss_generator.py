@@ -60,7 +60,7 @@ def build_rss(items: list, meta: dict):
         guid = escape(raw_url)
         link = escape(raw_url)
 
-        raw_desc = xml_text(it.get("description"))
+        raw_desc = xml_text(it.get("seo_description")).strip() or xml_text(it.get("description"))
         if "&" in raw_desc:
             raw_desc = re.sub(r"&[^;]{0,10}$", "", raw_desc)
             raw_desc = re.sub(r"&(?![A-Za-z0-9#]+;)", "&amp;", raw_desc)
