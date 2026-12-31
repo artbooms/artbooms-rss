@@ -4799,8 +4799,10 @@
       "published": "2020-08-12T11:06:00+02:00",
       "modified": "2020-10-15T23:59:47+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f2df3a0735d02639dcec52e/1602799187028/solomon-1.jpg?format=1500w",
-      "_hash": "96623216cc52a343abf67162214c9fe9b9c3017caad5027d51e7d65487ba9495",
-      "_fetched_at": "2026-10-28T00:30:53.701286+00:00"
+      "_hash": "7c5b6e8c6abdd506ec34eed4e4eb8f7a28df897e4e489cf76fc52ed51812ed3d",
+      "_fetched_at": "2026-12-31T15:55:04.979946+00:00",
+      "seo_title": "Victor Solomon ha riparato un campo da basket con il kitnsugi — ARTBOOMS",
+      "seo_description": "L’artista Victor Solomon ha riparato un vecchio campo da baskecon l’antica tecnica giapponese del kintsugi. Trasformandolo in uno spazio atipico e modaiolo. L’opera si chiama “Kintsugi Court”."
     },
     "https://www.artbooms.com/blog/edoardo-tresoldi-reggio-calabria-opera": {
       "url": "https://www.artbooms.com/blog/edoardo-tresoldi-reggio-calabria-opera",
@@ -4810,8 +4812,10 @@
       "published": "2020-08-11T10:44:00+02:00",
       "modified": "2020-10-16T00:17:03+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f31bfb8e24b5f2e5a156eaa/1602800223164/Edoardo_Tresoldi_Opera_original_drawing+%C2%A9+Edoardo+Tresoldi_2.jpg?format=1500w",
-      "_hash": "8aec7df7144cdaf19f1000d9319ea5dc0db97c4b9d8aaf7cc500abe2a7ab42a2",
-      "_fetched_at": "2026-10-28T00:30:52.374542+00:00"
+      "_hash": "8483e59f51b05c0147ab25880cffef133e7c02d2dbc658508abd49ad5a79122a",
+      "_fetched_at": "2026-12-31T15:55:03.965939+00:00",
+      "seo_title": "Il colonnato trasparente di Edoardo Tresoldi porta a Reggio Calabria  — ARTBOOMS",
+      "seo_description": "“Opera” sarà un enorme  colonnato trasprente. Edoardo Tresoldi a Reggio Calabria, dopo la Basilica di Siponto in Puglia, sta realizzando la sua seconda, grande, opera pubblica permanente in Italia. L'enorme installazione verrà inaugurata in settembre."
     },
     "https://www.artbooms.com/blog/parigi-cinem-aperto-su-barche-elettriche": {
       "url": "https://www.artbooms.com/blog/parigi-cinem-aperto-su-barche-elettriche",
@@ -4821,8 +4825,10 @@
       "published": "2020-07-17T10:59:00+02:00",
       "modified": "2020-10-16T00:18:21+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f10ea03cb4651436896d1e8/1602800301670/cinema+sull%27acqua+parigi.jpg?format=1500w",
-      "_hash": "7eac41b5cb121f535eb7739b5e4d0fc91d39854b43a62facf180cc9bde3e99d0",
-      "_fetched_at": "2026-10-28T00:30:50.825181+00:00"
+      "_hash": "2aa5dba89e18f86e8cd00498b47d74b257127e5e78cb7192596a0c79238f04cf",
+      "_fetched_at": "2026-12-31T15:55:02.697108+00:00",
+      "seo_title": "A  Parigi  al cinema in barca per rispettare le distanze — ARTBOOMS",
+      "seo_description": "Al Bassin de la Villette di Parigi, in occasione dell’apertura della stagione estiva cittadina, si terrà il \"Cinéma sur l'eau\" . Cioè la proiezione di un film, che gli spetttori guarderanno dal lago artificiale, accomodati su delle piccole barche elettriche"
     },
     "https://www.artbooms.com/blog/jean-jullien-sculture-jardin-des-plantes-nantes": {
       "url": "https://www.artbooms.com/blog/jean-jullien-sculture-jardin-des-plantes-nantes",
@@ -12995,7 +13001,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 711,
-  "last_scan": "2026-12-31T15:40:02.676442+00:00",
+  "cursor": 714,
+  "last_scan": "2026-12-31T15:55:02.464856+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
