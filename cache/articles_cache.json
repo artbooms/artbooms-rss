@@ -6872,8 +6872,9 @@
       "published": "2019-05-14T11:10:00+02:00",
       "modified": "2022-01-27T23:01:47+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5cda159beef1a1286d25b770/1643320907100/FG_G_Sun+Yuan+and+Peng+Yu_6386.jpg?format=1500w",
-      "_hash": "ce726aa96539bc1f37a4b634a97630e61a21efd48522a36fdcf56946dbf77deb",
-      "_fetched_at": "2026-10-27T22:18:29.328047+00:00"
+      "_hash": "da65baf29bd6673c80776222537ff6eb3481e7f1e3c3fe8a640430cc85ec69e7",
+      "_fetched_at": "2026-12-31T00:14:22.025543+00:00",
+      "seo_title": "Biennale di Venezia 2019| I robot mattacchioni e feroci di Sun Yuan &amp; Peng Yu che monopolizzano l'attenzione dei visitatori di \"May you Live in Interesting Times\" — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/lorenzo-quinn-building-bridges-installazione-biennale-arte-venezia-2019": {
       "url": "https://www.artbooms.com/blog/lorenzo-quinn-building-bridges-installazione-biennale-arte-venezia-2019",
@@ -6883,8 +6884,9 @@
       "published": "2019-05-13T10:55:00+02:00",
       "modified": "2020-01-17T01:27:25+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5cd8884f13d9b70001951aea/1579220845719/quinn.jpg?format=1500w",
-      "_hash": "9bdab332c0de59f8d97301fe362cd28048feea034771e29fc04e1f9c15d65cd8",
-      "_fetched_at": "2026-10-27T22:18:27.811559+00:00"
+      "_hash": "90d946ccbd3bd62a8bffed2726e1303128beed69dec82a8aa1d753cbc64f6279",
+      "_fetched_at": "2026-12-31T00:14:20.597561+00:00",
+      "seo_title": "Con \"Building Bridges\" Lorenzo Quinn costruisce ponti di mani giganti in occasione della Biennale di Venezia 2019 — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/chiharu-shiota-gropius-bau-berlino-berlier-festspiele": {
       "url": "https://www.artbooms.com/blog/chiharu-shiota-gropius-bau-berlino-berlier-festspiele",
@@ -6894,8 +6896,9 @@
       "published": "2019-05-07T11:49:00+02:00",
       "modified": "2020-01-17T01:31:13+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5cc23975847f6d0001ebd7dc/1579221073855/chiharu-shiota-gropius-bau-03.jpg?format=1500w",
-      "_hash": "82e27f898e89487232d657fd0d20a82b0065f4954b5fd63280e209ce5d84483c",
-      "_fetched_at": "2026-10-27T22:18:26.218773+00:00"
+      "_hash": "a3beec226a13ac575ff190abafd7d0d5c288559b0e87e07dfd3c43131461f457",
+      "_fetched_at": "2026-12-31T00:14:19.206777+00:00",
+      "seo_title": "Chiharu Shiota ha tessuto un'enorme nuvola di fili bianchi e pagine scritte al Gropius Bau di Berlino — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/leonardo-catalogo-ragionato-xl-taschen-curato-da-frank-zollner": {
       "url": "https://www.artbooms.com/blog/leonardo-catalogo-ragionato-xl-taschen-curato-da-frank-zollner",
@@ -12655,7 +12658,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 522,
-  "last_scan": "2026-12-30T23:59:18.905147+00:00",
+  "cursor": 525,
+  "last_scan": "2026-12-31T00:14:18.728437+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
