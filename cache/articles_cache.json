@@ -4832,8 +4832,10 @@
       "published": "2020-07-16T11:06:00+02:00",
       "modified": "2025-12-01T03:16:39+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f0f9a08ad0b5c27fb005c7c/1764555399482/new-jullien-8.jpg?format=1500w",
-      "_hash": "764958474e66075e4aaaeb6329644855faf23e9fffc6fddcb583eff784a6a4b7",
-      "_fetched_at": "2026-10-28T00:28:47.311696+00:00"
+      "_hash": "078743029154a769241d0efebeb4ff2744f018fb4701521cdd77a7aca638770c",
+      "_fetched_at": "2026-12-31T15:40:05.328787+00:00",
+      "seo_title": "Le sculture dell'illustratore Jean Jullien al Jardin des Plantes di Nantes — ARTBOOMS",
+      "seo_description": "ntes c’è uno dei quattro giardini botanici più importanti di Francia, si chiama Jardin des Plantes E da qui al novembre 2021 a renderlo più allegro e rilassante ci penseranno le enormi sculture dell’illustratore Jean Jullien."
     },
     "https://www.artbooms.com/blog/banksy-opera-metro-londra-if-you-dont-mask-you-dont-get": {
       "url": "https://www.artbooms.com/blog/banksy-opera-metro-londra-if-you-dont-mask-you-dont-get",
@@ -4843,8 +4845,10 @@
       "published": "2020-07-15T10:53:00+02:00",
       "modified": "2024-07-24T02:52:04+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f0e37644b2131379eaa7e2b/1721782324431/banksy-metro-01.jpg?format=1500w",
-      "_hash": "f5f5ba4dfcb4dfbca14e88b8c966703ab671123624039c86f56ee6712aa67750",
-      "_fetched_at": "2026-10-28T00:28:45.941820+00:00"
+      "_hash": "1bfb61b5605da63be15dd3d155783466e78ff2c8bdc78e579ac4af9c5a62e774",
+      "_fetched_at": "2026-12-31T15:40:04.073151+00:00",
+      "seo_title": "Banksy dipinge ratti che giocano con le mascherine nella metro di Londra — ARTBOOMS",
+      "seo_description": "Sembra si intitoli \"If you don't mask, you don't get\" la nuova opera di Banksy. Si tratta di una serie di interventi realizzati nella metropolitana di Londra, che rappresentano dei ratti impegnati a giocare con mascherine e gel iginizzante"
     },
     "https://www.artbooms.com/blog/hans-op-de-beeck-mostra-online-the-horseman-and-other-storiess": {
       "url": "https://www.artbooms.com/blog/hans-op-de-beeck-mostra-online-the-horseman-and-other-storiess",
@@ -4854,8 +4858,10 @@
       "published": "2020-07-14T11:09:00+02:00",
       "modified": "2020-10-16T00:26:00+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f0ce99e15264f5ffe80174e/1602800760052/HAOP2020_06de.jpg?format=1500w",
-      "_hash": "83ade5ec7c6677b18edf10b6432b0cb33a5ebcf10e83e1238c255e2cabc3b389",
-      "_fetched_at": "2026-10-28T00:28:44.539413+00:00"
+      "_hash": "79a33f92d38ba0389fb58b6945195ee36259cd3d2b67111b7e50c9a229ffe370",
+      "_fetched_at": "2026-12-31T15:40:02.907773+00:00",
+      "seo_title": "Le sculture iperrealiste di Hans Op de Beeck in mostra online — ARTBOOMS",
+      "seo_description": "Iperrealiste e spettacolari come sempre, le nuove  sculture dell’artista belga Hans Op de Beeck, in mostra sul sito di Galleria Continua (“Hans Op de Beeck The Horseman and other stories”) affrontano il tema del tempo."
     },
     "https://www.artbooms.com/blog/pinguini-amore-diagrammi-acquari-sumida-kioto": {
       "url": "https://www.artbooms.com/blog/pinguini-amore-diagrammi-acquari-sumida-kioto",
@@ -12989,7 +12995,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 708,
-  "last_scan": "2026-12-31T15:25:02.201557+00:00",
+  "cursor": 711,
+  "last_scan": "2026-12-31T15:40:02.676442+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
