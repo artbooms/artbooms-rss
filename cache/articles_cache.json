@@ -3776,8 +3776,10 @@
       "published": "2021-11-18T10:57:00+01:00",
       "modified": "2022-01-17T02:57:48+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6195844085682f48c35fe8ec/1642384668460/Trailer+del++film+_Frida+Kahlo_-high.gif?format=1500w",
-      "_hash": "9c343bbe04fbd884f6663861c44be6f292d7f843d0a2fea8d633e82f36b4406c",
-      "_fetched_at": "2026-10-28T01:35:58.642649+00:00"
+      "_hash": "0c8bdce88f4d8fb6a404eeb5c255bfbc681b5fd11607c31b7ce2a9f33101f892",
+      "_fetched_at": "2026-12-31T23:40:09.685676+00:00",
+      "seo_title": "Frida Kahlo di Ali Ray. Al cinema la vita e l'arte della vera Frida — ARTBOOMS",
+      "seo_description": "Probabilmente Frida Kahlo si contende con Warhol e Picasso il podio dell’artista  più famoso. Ma fuori dal mito, chi era davvero? A questa domanda cerca di rispondere il film-documentario Frida Kahlo, della regista Ali Ray."
     },
     "https://www.artbooms.com/blog/henrique-oliveira-scultura-bruges": {
       "url": "https://www.artbooms.com/blog/henrique-oliveira-scultura-bruges",
@@ -3787,8 +3789,10 @@
       "published": "2021-11-17T10:46:00+01:00",
       "modified": "2022-01-17T23:27:46+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61905c8388946a4f727d55db/1642458466852/Henrique+Oliveira+-+Banisteria+Caapi+%28Desnatureza+4%29%2C+2021%2C+VALLOIS%2C+Paris_+Van+de+Weghe%2C+New+York+-+Tri%C3%ABnnale+Brugge+2021+%C2%A9+Stad+Brugge+-+Matthias+Desmet%283%29.jpg?format=1500w",
-      "_hash": "2bfe168c0a011908d89890e1cf35f17117ba51d85dcc7c085ecaa30614a5cac8",
-      "_fetched_at": "2026-10-28T01:35:57.410423+00:00"
+      "_hash": "9a01eb65e6423b169cdf2ed40a13ea239013a550eb43cba792d308feff345956",
+      "_fetched_at": "2026-12-31T23:40:08.415324+00:00",
+      "seo_title": "La scultura di Henrique Oliveira che avvolge le mura di Bruges — ARTBOOMS",
+      "seo_description": "Henrique Oliveira, Conosciuto per la capacità di fondere pittura, scultura e architettura, per la Triennale di Bruges, ha realizzato una scultura simile in tutto e per tutto a delle radici o a dei rami. Ma giganteschi."
     },
     "https://www.artbooms.com/blog/cant-help-myself-sun-yuan-peng-yu-tiktok": {
       "url": "https://www.artbooms.com/blog/cant-help-myself-sun-yuan-peng-yu-tiktok",
@@ -3798,8 +3802,10 @@
       "published": "2021-11-16T10:49:00+01:00",
       "modified": "2022-01-17T23:33:04+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/618eeacfd72ee62a29f9f668/1642458784532/FG_G_Sun%2BYuan%2Band%2BPeng%2BYu_7182.jpg?format=1500w",
-      "_hash": "c30e9dbcda36eecc4e98318cf2fdb8c52fa92a3aa842cf6b368d6afb4ebbcfc5",
-      "_fetched_at": "2026-10-28T01:35:56.240598+00:00"
+      "_hash": "ee5372a01fda36c5bbf79aed2095b6ef70c59d28db2f6426e14743d96f375a86",
+      "_fetched_at": "2026-12-31T23:40:07.166800+00:00",
+      "seo_title": "Can't Help Myself di Sun Yuan e Peng Yu diventa virale in ritardo — ARTBOOMS",
+      "seo_description": "E’ boom su TikTok per l’inquietante scultura robotica di Sun Yuan & Peng Yu,  “Can’t Help Myself”. In ritardo di 5 anni sta totalizzando milioni di visualizzazioni. Numeri degni della clip di un cantante famoso o di una star."
     },
     "https://www.artbooms.com/blog/installazione-immersiva-motoi-yamamoto": {
       "url": "https://www.artbooms.com/blog/installazione-immersiva-motoi-yamamoto",
@@ -13181,7 +13187,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 804,
-  "last_scan": "2026-12-31T23:25:06.079442+00:00",
+  "cursor": 807,
+  "last_scan": "2026-12-31T23:40:06.615301+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
