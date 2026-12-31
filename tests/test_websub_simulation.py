@@ -248,7 +248,7 @@ class WebSubArchiveSimulationTests(unittest.TestCase):
         for guid, source in dict(self.archive["items"], **{self.guid: self.fixture}).items():
             item = items[guid]
             self.assertEqual(item.findtext("link"), guid)
-            self.assertEqual(item.findtext("title"), unescape(source["title"]).strip())
+            self.assertEqual(item.findtext("title"), unescape(source.get("seo_title") or source["title"]).strip())
             self.assertEqual(item.findtext(CREATOR), source["author"])
             self.assertEqual(item.find("enclosure").get("url"), source["image"])
             self.assertEqual(parsedate_to_datetime(item.findtext("pubDate")),

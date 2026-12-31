@@ -244,6 +244,11 @@ class IndependentIngestionTests(unittest.TestCase):
         self.assertEqual(item["modified"], self.old["modified"])
 
     def test_recent_valid_article_is_rechecked_only_every_ten_minutes(self):
+        # Isolate the recent-entry throttle from the independent legacy SEO backfill.
+        self.old.update(seo_title=self.old['title'], seo_description=self.old['description'])
+        self.old['_hash'] = article_hash(self.old)
+        atomic_json(self.path, {'items': {OLD: self.old}, 'cursor': 0,
+                               'links_hash': 'initial', 'last_scan': self.old['published']})
         item = self.item(NEW)
         with patch.object(processor, "_recent_refresh_attempts", {}), \
              patch.object(processor, "fetch_html", side_effect=self.fetch), \

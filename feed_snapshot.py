@@ -15,7 +15,7 @@ from editorial_taxonomy import categories_for
 from feed_config import FEED_META
 from rss_generator import build_rss
 
-VERSION = 1  # Bump when rendering rules change incompatibly.
+VERSION = 2  # RSS now prefers the explicit SEO description when present.
 XML_NAME = "rss_snapshot.xml"
 MANIFEST_NAME = "rss_snapshot.json"
 

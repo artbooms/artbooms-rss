@@ -114,6 +114,7 @@ def extract_signals(html, requested_url):
         "h1": normalized(h1.get_text(" ", strip=True)) if h1 else "",
         "title": normalized(soup.title.get_text()) if soup.title else "",
         "seo_name": meta("itemprop", "name"),
+        "seo_description": meta("name", "description"),
         "native_headline": meta("itemprop", "headline"),
         "published": meta("itemprop", "datePublished"),
         "modified": meta("itemprop", "dateModified"),
@@ -141,6 +142,7 @@ def load_rss(path):
         return {}
     return {url_key(n.findtext("link")): {
         "title": n.findtext("title"), "link": n.findtext("link"),
+        "description": n.findtext("description"),
         "guid": n.findtext("guid"), "published": n.findtext("pubDate"),
         "modified": n.findtext("dcterms:modified", namespaces=NS),
         "author": n.findtext("dc:creator", namespaces=NS),
@@ -231,11 +233,18 @@ def compare(page, cache=None, rss=None, news=None, sitemap=None):
         if record.get("guid") and url_key(record["guid"]) != canonical:
             issue("guid_mismatch", label, record["guid"], page["canonical"])
         seo = normalized(page.get("seo_name") or page.get("title") or "")
-        allowed_titles = {headline, seo} if label == "RSS" else {headline}
+        allowed_titles = {seo or headline} if label == "RSS" else {headline}
         if record.get("title") and normalized(record["title"]) not in allowed_titles:
             issue("derived_title_unrecognized", label, record["title"], seo if label == "RSS" else headline, "review")
         if label == "cache" and record.get("seo_title") and normalized(record["seo_title"]) != seo:
             issue("seo_title_mismatch", label, record["seo_title"], seo, "review")
+        if label == "cache" and page.get("seo_name") and not record.get("seo_title"):
+            issue("seo_title_missing", label, None, seo, "review")
+        explicit_description = normalized(page.get("seo_description") or "")
+        if explicit_description and label in ("cache", "RSS"):
+            key = "seo_description" if label == "cache" else "description"
+            if normalized(record.get(key) or "") != explicit_description:
+                issue("seo_description_mismatch", label, record.get(key), explicit_description, "review")
         for key in ("published", "modified"):
             if record.get(key) and instant(record[key]) is None:
                 issue("invalid_or_naive_date", label + "." + key, record[key], "date with timezone")

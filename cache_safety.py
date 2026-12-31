@@ -14,12 +14,12 @@ from urllib.parse import urlsplit
 from editorial_authors import author_for
 
 REQUIRED_FIELDS = ("url", "title", "author", "published")
-OPTIONAL_FIELDS = ("description", "author", "image", "modified", "seo_title")
+OPTIONAL_FIELDS = ("description", "author", "image", "modified", "seo_title", "seo_description")
 HASH_FIELDS = (
     "title", "description", "author",
     "published", "modified", "image",
 )
-EDITORIAL_FIELDS = HASH_FIELDS + ("seo_title",)
+EDITORIAL_FIELDS = HASH_FIELDS + ("seo_title", "seo_description")
 
 _XML_INVALID = re.compile(
     r"[^\x09\x0A\x0D\x20-\uD7FF\uE000-\uFFFD"
@@ -93,8 +93,8 @@ def preserve_optional(incoming, previous=None):
             else isinstance(old, str) and bool(old.strip())
         )
 
-        if not valid and key == "seo_title" and not old_valid:
-            # Missing SEO title must not modify the shape of legacy records.
+        if not valid and key in ("seo_title", "seo_description") and not old_valid:
+            # Missing SEO fields must not modify the shape of legacy records.
             result.pop(key, None)
             continue
         if not valid:
@@ -118,6 +118,9 @@ def article_hash(item):
     seo = item.get("seo_title")
     if isinstance(seo, str) and seo.strip():
         basis += "\0seo_title\0" + seo
+    seo_desc = item.get("seo_description")
+    if isinstance(seo_desc, str) and seo_desc.strip():
+        basis += "\0seo_description\0" + seo_desc
     return hashlib.sha256(
         basis.encode("utf-8", errors="surrogatepass")
     ).hexdigest()

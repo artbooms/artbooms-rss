@@ -28,6 +28,11 @@ REQUEST_DELAY = max(0.0, float(os.environ.get("REQUEST_DELAY", "0.8")))
 RECENT_MAX_LINKS = max(1, int(os.environ.get("RECENT_MAX_LINKS", "10")))
 RECENT_TIMEOUT = 10
 RECENT_REFRESH_INTERVAL = 600
+# Existing articles outside the News window also need their new SEO fields.
+# Bound the extra reads; never delay a new story or keep retrying a page with
+# no explicit SEO description every two minutes.
+LEGACY_SEO_BATCH = 2
+LEGACY_SEO_REFRESH_INTERVAL = 6 * 3600
 # In-memory only; never modify editorial timestamps or the persisted cache schema.
 _recent_refresh_attempts = {}
 FRESH_SOURCE_MAX_AGE = 120
@@ -202,7 +207,7 @@ def generate_recent_items(*, on_new_publication=None):
         with cache_transaction(CACHE_PATH):
             items = _load_cache(allow_missing=True)["items"]
         now = datetime.now(timezone.utc)
-        missing, refresh = [], []
+        missing, refresh, seo_backfill = [], [], []
         for url in links:
             item = items.get(url)
             if not valid_article(item) or parsed_time(item["published"]) > now:
@@ -211,13 +216,20 @@ def generate_recent_items(*, on_new_publication=None):
                 last_attempt = _recent_refresh_attempts.get(url)
                 if last_attempt is None or time.monotonic() - last_attempt >= RECENT_REFRESH_INTERVAL:
                     refresh.append(url)
+            elif any(not isinstance(item.get(key), str) or not item[key].strip()
+                     for key in ("seo_title", "seo_description")):
+                last_attempt = _recent_refresh_attempts.get(url)
+                if last_attempt is None or time.monotonic() - last_attempt >= LEGACY_SEO_REFRESH_INTERVAL:
+                    seo_backfill.append(url)
 
         changed_items, unresolved = [], []
         # Drop obsolete keys; new/unresolved articles are never throttled.
         for url in list(_recent_refresh_attempts):
             if url not in links:
                 del _recent_refresh_attempts[url]
-        for url in missing + refresh:
+        # If any publication is new or still being refreshed, the backfill
+        # waits for the next cycle instead of increasing the work on that cycle.
+        for url in missing + refresh + (seo_backfill[:LEGACY_SEO_BATCH] if not missing and not refresh else []):
             _recent_refresh_attempts[url] = time.monotonic()
             item, changed = _process_one(url, items.get(url), session, known_items=items)
             if changed:

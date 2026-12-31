@@ -1,4 +1,5 @@
 """Compatibility checks using the actual repository cache and old generator."""
+from html import unescape
 import importlib.util
 import json
 from pathlib import Path
@@ -54,9 +55,17 @@ class ProjectCompatibilityTests(unittest.TestCase):
             self.assertEqual([(child.text, dict(child.attrib)) for child in categories], [('arte', {})], guid)
             self.assertNotIn('category', [child.tag for child in item], guid)
             expected_author = author_for(guid, item.findtext(creator))
-            before = [(child.tag, expected_author if child.tag == creator else child.text, dict(child.attrib))
-                      for child in item]
-            after = [(child.tag, child.text, dict(child.attrib)) for child in new[guid]
+            source = self.data['items'][guid]
+            seo_title = (source.get('seo_title') or '').strip()
+            seo_desc = (source.get('seo_description') or '').strip()
+            expected_title = unescape(seo_title) if seo_title else item.findtext('title')
+            # Keep all baseline fields except the explicitly sourced SEO metadata.
+            before = [(child.tag, expected_author if child.tag == creator else
+                       expected_title if child.tag == 'title' else
+                       unescape(seo_desc) if child.tag == 'description' and seo_desc else child.text,
+                       dict(child.attrib)) for child in item]
+            after = [(child.tag, unescape(child.text or '') if child.tag == 'description' and seo_desc else child.text,
+                      dict(child.attrib)) for child in new[guid]
                      if child.tag not in ('category', modified_tag)]
             self.assertEqual(after, before, guid)
             modified = parsed_time(self.data['items'][guid].get('modified'))
