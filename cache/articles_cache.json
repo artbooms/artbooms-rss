@@ -4040,8 +4040,10 @@
       "published": "2021-09-29T10:55:00+02:00",
       "modified": "2022-01-18T01:09:33+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/612c104da3183404804088e1/1642464573716/mele-92.jpg?format=1500w",
-      "_hash": "47edb8b77cdf011e89e98e7013cd77f1d85ab5be305eedd92a29fdd710e656ea",
-      "_fetched_at": "2026-10-28T01:19:11.317536+00:00"
+      "_hash": "d83ffeeeaf7d15193f58c54bc57b21467e617f693e12a5bcd252a44831f2cbc4",
+      "_fetched_at": "2026-12-31T21:40:11.110104+00:00",
+      "seo_title": "Le strane mele fotografate da William Mullan — ARTBOOMS",
+      "seo_description": "Ci sono voluti quattro anni  di ricerche al fotografo William Mullan per realizzare il libro “Old Apples” in cui compaiono solo mele. Frutti con forme e sapori inaspettati, immortalati in una colorata  serie di nature morte."
     },
     "https://www.artbooms.com/blog/jeff-koons-bmw-art-car-the-8x-jeff-koons": {
       "url": "https://www.artbooms.com/blog/jeff-koons-bmw-art-car-the-8x-jeff-koons",
@@ -4051,8 +4053,10 @@
       "published": "2021-09-28T10:29:00+02:00",
       "modified": "2025-12-07T05:32:50+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61369640d5cc917e0267e9b4/1765081970353/jeff-koons-bmw-03.jpg?format=1500w",
-      "_hash": "f74ad57e5ac8d43ccab68f1091f85a6514af5df6c1c875cc76a66bcf3a635fd4",
-      "_fetched_at": "2026-10-28T01:19:10.163142+00:00"
+      "_hash": "333ee30fb5f6c42bdfff18dbf26f93cc6dffe91dabfd8219decf7a89c35739be",
+      "_fetched_at": "2026-12-31T21:40:09.681157+00:00",
+      "seo_title": "Jeff Koons sarà il primo artista a creare due BMW Art Cars — ARTBOOMS",
+      "seo_description": "Jeff Koons sarà il primo artista nella storia delle BMW Art Cars a collaborare per la seconda volta con la  casa automobilistica. A 10 anni dalla presentazione della sua BMW M3 GT2,  Koons, firmerà una Gran Coupè. Il progetto si chiama: The 8x Jeff Koons."
     },
     "https://www.artbooms.com/blog/american-art-1961-da-andy-warhol-a-kara-walker-palazzo-strozzi-firenze": {
       "url": "https://www.artbooms.com/blog/american-art-1961-da-andy-warhol-a-kara-walker-palazzo-strozzi-firenze",
@@ -4062,8 +4066,10 @@
       "published": "2021-05-27T11:57:00+02:00",
       "modified": "2022-01-24T00:11:31+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/60aed25917e39076a7c2b8c9/1642979491043/Warhol_Sixteen+Jackies1.jpg?format=1500w",
-      "_hash": "16c78606edb3eb1bc2b1b12a220269adfc9e1039447ac9a9f65829db68d3999e",
-      "_fetched_at": "2026-10-28T01:19:08.747933+00:00"
+      "_hash": "324b9033fc92241167e54427e572aa358bc937e1e4ced01f6ae0bc46cde2e287",
+      "_fetched_at": "2026-12-31T21:40:08.182690+00:00",
+      "seo_title": "A Firenze \"American Art\" 40 anni d'arte a stelle e strisce — ARTBOOMS",
+      "seo_description": "\"American Art 1961-2001. Da Andy Warhol a Kara Walker\", dalla collaborazione tra Palazzo Strozzi di Firenze e lo Walker Art Center di Minneapolis, mette in mostra 40 anni d ’arte americana. Con opere mai presentate in Italia."
     },
     "https://www.artbooms.com/blog/christian-tasso-fotografia-quindicipercento": {
       "url": "https://www.artbooms.com/blog/christian-tasso-fotografia-quindicipercento",
@@ -13133,7 +13139,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 780,
-  "last_scan": "2026-12-31T21:25:05.097860+00:00",
+  "cursor": 783,
+  "last_scan": "2026-12-31T21:40:06.008977+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
