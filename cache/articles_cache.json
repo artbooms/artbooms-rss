@@ -4139,8 +4139,10 @@
       "published": "2021-04-16T11:32:00+02:00",
       "modified": "2022-01-24T00:27:22+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/60777b6562397e3ecb7c8992/1642980442598/teamlab-architects-asilo.jpg?format=1500w",
-      "_hash": "c4bd17a592efe8c340abda2c0c5540af64a125b1f27731f030e0d0f51d83a489",
-      "_fetched_at": "2026-10-28T01:12:53.770449+00:00"
+      "_hash": "f9b1ae7bd7808ea75afc14ce952bd0ddba1b5a6ab3af447e7d1b9a1b6f03e3f8",
+      "_fetched_at": "2026-12-31T20:55:08.243018+00:00",
+      "seo_title": "Teamlab crea una scuola materna dai colori incredibili — ARTBOOMS",
+      "seo_description": "Teamlab Architects, lo studio architettonico del collettivo giapponese Temalab, ha creato una scuola materna. L’edificio, questa volta, non si distingue per le innovazioni digitali ma  per un uso dello spazio fuori dagli schemi. e colori vivacissimi"
     },
     "https://www.artbooms.com/blog/alexandra-kehayoglou-arte-tessile-paesaggio-argentina": {
       "url": "https://www.artbooms.com/blog/alexandra-kehayoglou-arte-tessile-paesaggio-argentina",
@@ -4150,8 +4152,10 @@
       "published": "2021-04-15T10:51:00+02:00",
       "modified": "2022-01-24T00:30:07+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/606cc9d3b177130f990c87a4/1642980607164/AlexandraKehayoglou18_06-960x483%402x.jpg?format=1500w",
-      "_hash": "930749a2e3e5f59ed335e77b049f3e03af4f2d8d66674a80d4c5e6954efd76d1",
-      "_fetched_at": "2026-10-28T01:12:52.388698+00:00"
+      "_hash": "ad756374063861d2a5f9daa0043de7a85c48ed70fa825e82da6c290bb36efe33",
+      "_fetched_at": "2026-12-31T20:55:06.967245+00:00",
+      "seo_title": "Le praterie argentine intessute da Alexandra Kehayoglou — ARTBOOMS",
+      "seo_description": "L’artista argentina Alexandra Kehayoglou fa tappeti e arazzi bellissimi che riproducono il paesaggio della sua terra visto dall’alto. Resa famosa da collaborazioni con star dell’arte contemporanea, del design e  della moda. Opera nel solco dell'arte tessile."
     },
     "https://www.artbooms.com/blog/yayoi-kusama-cosmic-nature-new-york-botanical-garden": {
       "url": "https://www.artbooms.com/blog/yayoi-kusama-cosmic-nature-new-york-botanical-garden",
@@ -4161,8 +4165,10 @@
       "published": "2021-04-14T10:39:00+02:00",
       "modified": "2022-01-24T00:32:06+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6070c973cfce972a45dfc069/1642980726938/yayoi-07.jpg?format=1500w",
-      "_hash": "e19a69c561992c734bdc59e43a4c615ef76d08b49bb5fa546d2c5930aacea84f",
-      "_fetched_at": "2026-10-28T01:12:50.974517+00:00"
+      "_hash": "3cffe0160319d9d51d72f1db81947d7339553cdf7944cd449573bc87aaabfa6e",
+      "_fetched_at": "2026-12-31T20:55:05.431686+00:00",
+      "seo_title": "La Cosmic Nature di Yayoi Kusama al New York Botanical Garden — ARTBOOMS",
+      "seo_description": "Yayoi Kusama, inaugura una splendida mostra al New York Botanical Garden. Si  intitola “Kusama: Cosmic Nature” ed è una celebrazione del rapporto tra arte e natura tra fiori colorati e ipnotici pois."
     },
     "https://www.artbooms.com/blog/cuori-the-national-covid-memorial-wall-londra": {
       "url": "https://www.artbooms.com/blog/cuori-the-national-covid-memorial-wall-londra",
@@ -13115,7 +13121,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 771,
-  "last_scan": "2026-12-31T20:40:05.463431+00:00",
+  "cursor": 774,
+  "last_scan": "2026-12-31T20:55:04.989290+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
