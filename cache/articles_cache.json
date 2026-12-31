@@ -4700,8 +4700,10 @@
       "published": "2020-10-01T10:32:00+02:00",
       "modified": "2025-12-01T03:19:39+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f6fc17f1d058032c897d6b2/1764555579576/1+Migliaro+Vincenzo%2C+Seduzioni.jpg?format=1500w",
-      "_hash": "0223530081a59c549f41e725802e8f8a8378dbfadf99831a28fe911ec59969fc",
-      "_fetched_at": "2026-10-28T00:37:12.365188+00:00"
+      "_hash": "2d86f23fcc8c4e85c9aadd03f1865ef95d447f40b2dedd7962e6440570f1cb40",
+      "_fetched_at": "2026-12-31T16:40:06.915882+00:00",
+      "seo_title": "La Napoli Liberty in mostra a palazzo Zevallos Stigliano — ARTBOOMS",
+      "seo_description": "La mostra “Napoli Liberty - N'aria 'e primmavera” in corso  a Palazzo Zevallos Stigliano, tratteggia attraverso una varietà di raffinati oggetti e opere d’arte, lo  spirito frizzante della Belle Epoqué partenopea."
     },
     "https://www.artbooms.com/blog/gonzalo-borondo-non-plus-ultra-palacio-de-la-salina-salamanca": {
       "url": "https://www.artbooms.com/blog/gonzalo-borondo-non-plus-ultra-palacio-de-la-salina-salamanca",
@@ -4711,8 +4713,10 @@
       "published": "2020-09-30T10:56:00+02:00",
       "modified": "2020-10-15T23:34:43+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f739184ffd8b917b7d1c01f/1602797683212/1_Borondo+in+collab.+with+56Fili_Non+Plus+Ultra_Palacio+de+la+Salina_Facyl+Festival_Salamanca+%28ES%29_2020%C2%A9Roberto+Conte.jpg?format=1500w",
-      "_hash": "fd9a087871945c7afe72fa468e0fddd6a72b82ec2cb88a78d97bd3668f78a299",
-      "_fetched_at": "2026-10-28T00:37:11.014080+00:00"
+      "_hash": "e52ee6b72f1255a81de9b471be06d0d9d7fd7ab99b26b43c54f36c3a9d9196b4",
+      "_fetched_at": "2026-12-31T16:40:05.563839+00:00",
+      "seo_title": "'Non Plus Ultra' di Gonzalo Borondo al Palacio de la Salina  — ARTBOOMS",
+      "seo_description": "Non Plus Ultra, l’ultima installazione dell’artista Gonzalo Borondo, è uno spettacolare labirinto di vetro serigrafato, costruito nel Palacio de la Salina a Salamanca, in occasione del Facyl Festival ."
     },
     "https://www.artbooms.com/blog/edoardo-tresoldi-immagini-opera-reggio-calabria": {
       "url": "https://www.artbooms.com/blog/edoardo-tresoldi-immagini-opera-reggio-calabria",
@@ -4722,8 +4726,10 @@
       "published": "2020-09-29T10:41:00+02:00",
       "modified": "2020-10-15T23:37:39+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f62787c2d72250ff49d4b68/1602797859732/Edoardo+Tresoldi_Opera+%C2%A9+Roberto+Conte_1.jpg?format=1500w",
-      "_hash": "874adac95754c1928e787db66439234d53c64de1bfd0a2dbf3276f0baf2dafca",
-      "_fetched_at": "2026-10-28T00:37:09.450565+00:00"
+      "_hash": "75c211e1c08de2c98378b13b4183acb9a9be7a574ff3317cac36cf7b91a65e03",
+      "_fetched_at": "2026-12-31T16:40:04.174107+00:00",
+      "seo_title": "Tutte le foto di Opera di Edoardo Tresoldi a Reggio Calabria — ARTBOOMS",
+      "seo_description": "Inaugurata da poco , “Opera”, di Edoardo Tresoldi è un colonnato  in rete metallica che gioca con forma, altezza e prospettiva, per accompagnare i passanti in un viaggio fisico e interiore atraverso il parco del lungomare di Reggio Calabria."
     },
     "https://www.artbooms.com/blog/part-rimini-collezione-fondazione-san-patrignano": {
       "url": "https://www.artbooms.com/blog/part-rimini-collezione-fondazione-san-patrignano",
@@ -13013,7 +13019,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 720,
-  "last_scan": "2026-12-31T16:25:02.965325+00:00",
+  "cursor": 723,
+  "last_scan": "2026-12-31T16:40:03.563153+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
