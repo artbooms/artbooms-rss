@@ -5624,8 +5624,10 @@
       "published": "2020-02-27T11:04:00+01:00",
       "modified": "2020-04-24T03:56:44+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e488fe204e5d06f342c73ad/1587693404018/allure-8.jpg?format=1500w",
-      "_hash": "d8f37be5d140ec0576dcff8ba75e75d53a1956c73d56eca76c2e96790e484bfe",
-      "_fetched_at": "2026-10-27T23:38:24.908107+00:00"
+      "_hash": "254549ae1a1f48bea70815ffaeb8c3dac218bfdbafca89c080582c29c75797f5",
+      "_fetched_at": "2026-12-31T09:40:02.767884+00:00",
+      "seo_title": "Gli Artisti Cinesi Contemporanei e il Fascino dei Materiali — ARTBOOMS",
+      "seo_description": "Alcuni di loro hanno usato polvere da sparo, altri sigarette o capelli. Non c’è un materiale che non abbia trovato un artista cinese contemporaneo capace di padroneggiarlo. La mostra The Allure of Matter: Material Art from China esplora questa caratteristica."
     },
     "https://www.artbooms.com/blog/alex-chinneck-scultura-idrante-annodato": {
       "url": "https://www.artbooms.com/blog/alex-chinneck-scultura-idrante-annodato",
@@ -5635,8 +5637,10 @@
       "published": "2020-02-26T10:51:00+01:00",
       "modified": "2020-04-24T03:31:45+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e3e14282c1d2d7368dcfdd6/1587691905210/9.%2BAlex%2BChinneck%2B-%2BFire%2Bin%2Bthe%2Bjelly%2B-%2BImage%2Bby%2BCharles%2BEmerson.jpg?format=1500w",
-      "_hash": "7dfb902a9584088b6859e77646350cad02efe74a622c13c12a42ccbedd4b0398",
-      "_fetched_at": "2026-10-27T23:38:23.454567+00:00"
+      "_hash": "e3caca7286f00dcc23eac4a7171e2ec601760d4090d88b7677519a1892d913fa",
+      "_fetched_at": "2026-12-31T09:40:01.467851+00:00",
+      "seo_title": "Alex Chinneck fa il nodo alla scultura di un idrante — ARTBOOMS",
+      "seo_description": "A guardarla  \"Fire in the Jelly\" sembra  fatta di vari materiali anche se  si tratta di solo  bronzo.  La nuova scultura, iperrealista e surreale, dell’artista Alex Chinneck  rappresenta un idrante annodato e rispetta la fama da alchimista del suo autore"
     },
     "https://www.artbooms.com/blog/jwdk-poster-anti-coronavirus-design-retro": {
       "url": "https://www.artbooms.com/blog/jwdk-poster-anti-coronavirus-design-retro",
@@ -5646,8 +5650,10 @@
       "published": "2020-02-25T10:57:00+01:00",
       "modified": "2020-04-24T03:37:34+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e507c7d6dd0756fb8bbc92a/1587692254194/covid.jpg?format=1500w",
-      "_hash": "5e49d4a509ca886922c08e0b77b6f5e6295af1276593f5daee193bbbe5dac71a",
-      "_fetched_at": "2026-10-27T23:38:21.860689+00:00"
+      "_hash": "252bffa0d50bccbee79bc4f42188f1d510252d20871587c2c4978bef9c45a935",
+      "_fetched_at": "2026-12-31T09:40:00.059852+00:00",
+      "seo_title": "Il design retrò dei poster cinesi anti-contagio da Coronavirus — ARTBOOMS",
+      "seo_description": "Lo studio di design cinese JWDK ha creato una  serie di poster creati per aiutare a difendersi dal contagio da  coronavirus. Semplici e didattici, le immagini, pensate per essere rassicuranti, hanno un design retrò ispirato agli avvisi cinesi per la salute pubblica degli annii '50."
     },
     "https://www.artbooms.com/blog/tomas-saraceno-aria-palazzo-strozzi-firenze": {
       "url": "https://www.artbooms.com/blog/tomas-saraceno-aria-palazzo-strozzi-firenze",
@@ -12846,7 +12852,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 636,
-  "last_scan": "2026-12-31T09:24:59.575115+00:00",
+  "cursor": 639,
+  "last_scan": "2026-12-31T09:39:59.783245+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
