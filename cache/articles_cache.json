@@ -4370,8 +4370,10 @@
       "published": "2021-02-25T11:06:00+01:00",
       "modified": "2021-02-25T11:06:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/6036eb273e12511ec0aa8f3d/1614211883955/pinguino-giallo-adams-1.jpg?format=1500w",
-      "_hash": "8a615d18f69cfd7feb7e690a0d8e562c59c7923b1e3e191d101dd250e7543326",
-      "_fetched_at": "2026-10-28T00:58:12.327267+00:00"
+      "_hash": "9bc3b2b0f6f362394c42c1c22ae7ba5365690291bf35df90938f57340d3677ec",
+      "_fetched_at": "2026-12-31T19:10:07.833329+00:00",
+      "seo_title": "Per la prima volta è stato fotografato il rarissimo pinguino giallo — ARTBOOMS",
+      "seo_description": "Il fotografo belga Yves Adams ha catturato una serie  di scatti di un rarissimo pinguino giallo durante una spedizione nella Georgia del Sud.  Le fotografie, potrebbero essere le prime mai scattate a un pinguino come quello."
     },
     "https://www.artbooms.com/blog/galleria-continua-sede-parigi-mostra-jr": {
       "url": "https://www.artbooms.com/blog/galleria-continua-sede-parigi-mostra-jr",
@@ -4381,8 +4383,10 @@
       "published": "2021-02-24T10:39:00+01:00",
       "modified": "2022-01-25T23:09:13+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/601b503a09695b59472baab2/1643148553304/TRUC2021_01do.jpg?format=1500w",
-      "_hash": "1ca5c7dbf7c233c76253b39817e0a977ddc1634e6c01bb4974c82a9bc5ead8b9",
-      "_fetched_at": "2026-10-28T00:58:11.004370+00:00"
+      "_hash": "61322e0ed330581177b81b54c46b01a1c5bbbc2787bfa157f217e3a7d170f579",
+      "_fetched_at": "2026-12-31T19:10:06.561866+00:00",
+      "seo_title": "Galleria Continua a Parigi cambia il modo di esporre — ARTBOOMS",
+      "seo_description": "La nuova sede parigina di Galleria  Continua, inauguarta con la mostra“Truc à Faire” (curata da JR), è quasi una sfida al mondo dell’arte. Perchè con il suo modo innovativo  di esporre ricorda a tutti che ricominciare  dopo il covid sarà un nuovo inizio"
     },
     "https://www.artbooms.com/blog/trovato-un-messaggio-scritto-da-edvard-munch-su-l-urlo": {
       "url": "https://www.artbooms.com/blog/trovato-un-messaggio-scritto-da-edvard-munch-su-l-urlo",
@@ -4392,8 +4396,10 @@
       "published": "2021-02-23T11:02:00+01:00",
       "modified": "2022-01-25T23:11:36+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/60342a0b48ec6a2ce1c42f16/1643148696704/l-urlo-edvard-munch-inscription-writing-04.jpg?format=1500w",
-      "_hash": "6fdb1c8f989907f174523d91ce0211b8bfc34559671bca5136d880d842a920d3",
-      "_fetched_at": "2026-10-28T00:58:09.394196+00:00"
+      "_hash": "378fe1ad70881421b87e2d8968db48dbb6a4a7d3c5a64127dbc8a4dd2f14e5d6",
+      "_fetched_at": "2026-12-31T19:10:05.236117+00:00",
+      "seo_title": "Edvard Munch ha scritto un messaggio in un angolo de  \"L'Urlo\" — ARTBOOMS",
+      "seo_description": "Sono anni che un messaggio scritto su “L’Urlo “ di Edvard Munch non fa dormire gli storici dell’arte. Si pensava potesse essere stata scritta da un vandalo. Ma ora uno studio del Museo Nazionale della Norvegia ha chiarito che a scrivere è stato Munch stesso."
     },
     "https://www.artbooms.com/blog/stan-douglas-new-york-penn-station": {
       "url": "https://www.artbooms.com/blog/stan-douglas-new-york-penn-station",
@@ -13073,7 +13079,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 750,
-  "last_scan": "2026-12-31T18:55:04.103717+00:00",
+  "cursor": 753,
+  "last_scan": "2026-12-31T19:10:04.598823+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
