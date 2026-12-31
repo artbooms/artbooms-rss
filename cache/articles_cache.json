@@ -5591,8 +5591,10 @@
       "published": "2020-03-04T10:58:00+01:00",
       "modified": "2020-04-24T03:21:46+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e5ec4df961f0532348a4a61/1587691306766/8.+Manet+Davanti+allo+specchio.jpg?format=1500w",
-      "_hash": "ec7b25a356e11222808a5f218de7e8a66deae8ec205bbdf8368116ef5b4f3605",
-      "_fetched_at": "2026-10-27T23:40:30.698464+00:00"
+      "_hash": "ffa23629b160ddf826e0565174191790c80be6f4eb71ad874e686a02eeb24f45",
+      "_fetched_at": "2026-12-31T09:55:02.856821+00:00",
+      "seo_title": "Milano ci prova. Altri 3 giorni di Collezione Thannhauser a Palazzo  Reale — ARTBOOMS",
+      "seo_description": "Chiusa la  settimana scorsa per  l’emergenza Coronavirus “Guggenheim La Collezione Thannhauser da Van Gogh a Picasso”  a Palazzo Reale di Milano è ripartita.  E si protrarrà fino a domenica prossima (8 marzo 2020). Aprendo anche la sera."
     },
     "https://www.artbooms.com/blog/yoshihiro-suda-sculture-legno-fiori": {
       "url": "https://www.artbooms.com/blog/yoshihiro-suda-sculture-legno-fiori",
@@ -5602,8 +5604,10 @@
       "published": "2020-03-03T10:28:00+01:00",
       "modified": "2025-12-01T03:19:40+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e5c3723d344ff762e5aad42/1764555580244/suda-1.jpg?format=1500w",
-      "_hash": "7dd8d9426ccac7dd1598106e5db94c1417570d2f6d6088e97dd7fe0b8f43e4ba",
-      "_fetched_at": "2026-10-27T23:40:29.512548+00:00"
+      "_hash": "d09e30bc5f4cb663c0eb58f03afb02a36f4d910aabcc95a94a5331a13b9597af",
+      "_fetched_at": "2026-12-31T09:55:01.658312+00:00",
+      "seo_title": "Yoshihiro Suda scolpisce in legno erbacce e delicati fiori  — ARTBOOMS",
+      "seo_description": "L’artista giapponese Yoshihiro Suda riproduce a grandezza naturale fiori delicati e minuscole erbacce. Per farlo scolpisce con pazienza e maestria il legno di magnolia."
     },
     "https://www.artbooms.com/blog/smithsonian-immagini-hd-creative-commons-zero": {
       "url": "https://www.artbooms.com/blog/smithsonian-immagini-hd-creative-commons-zero",
@@ -5613,8 +5617,10 @@
       "published": "2020-02-28T11:01:00+01:00",
       "modified": "2020-04-24T03:27:32+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e58586f2390255c453d2a36/1587691652116/SAAM-1929.6.112_2.jpg?format=1500w",
-      "_hash": "bdc8d4b5378f36909d35ca9fd129adf563d372570f461edafff0c84353f58069",
-      "_fetched_at": "2026-10-27T23:40:28.099852+00:00"
+      "_hash": "8f31120a74bfeae0591b85eb271e473a058782e6e288e1632bc93f25712669cf",
+      "_fetched_at": "2026-12-31T09:55:00.307114+00:00",
+      "seo_title": "Smithsonian: 3milioni di immagini hd e e modelli 3d da scaricare — ARTBOOMS",
+      "seo_description": "Lo Smithsonian ha reso disponibili per il download quasi 3milioni di immagini in hd di opere d’arte, fotografie e reperti, oltre a tanti modelli  3d. Tutto in licenza Creative Commons Zero. Cioè da scaricare, condividere, modificare (anche a scopo commerciale) gratis"
     },
     "https://www.artbooms.com/blog/artisti-cinesi-contemporanei-allure-of-matter": {
       "url": "https://www.artbooms.com/blog/artisti-cinesi-contemporanei-allure-of-matter",
@@ -12852,7 +12858,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 639,
-  "last_scan": "2026-12-31T09:39:59.783245+00:00",
+  "cursor": 642,
+  "last_scan": "2026-12-31T09:54:59.767924+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
