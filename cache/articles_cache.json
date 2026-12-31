@@ -3809,8 +3809,10 @@
       "published": "2021-11-12T10:52:00+01:00",
       "modified": "2022-01-17T23:35:44+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/618874bb6e36534e38178eb7/1642458944509/DSC_1705-2-s-1.jpg?format=1500w",
-      "_hash": "3a6e67446f442f39b59153488d214a92ace70efef38885bcefb19e6d198189bd",
-      "_fetched_at": "2026-10-28T01:33:52.645867+00:00"
+      "_hash": "5d73b9a9a9e46b942a0adf2d52f95520802bd2de8cf802492a05066d91008b15",
+      "_fetched_at": "2026-12-31T23:25:09.303675+00:00",
+      "seo_title": "L'installazione immersiva di Motoi Yamamoto fatta solo  di sale — ARTBOOMS",
+      "seo_description": "Motoi Yamamoto crea installazioni  artistiche effimere, rigorosamente site-specific, con il sale marino.  L'ultima era anche immersiva. Per farla la tecnologia non è stata necessaria. In compenso ci sono voluti 5 mesi di lavoro e 7 tonnellate di sale."
     },
     "https://www.artbooms.com/blog/hans-op-de-beeck-danse-macabre-scultura": {
       "url": "https://www.artbooms.com/blog/hans-op-de-beeck-danse-macabre-scultura",
@@ -3820,8 +3822,10 @@
       "published": "2021-11-10T10:50:00+01:00",
       "modified": "2022-01-17T23:39:07+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6189d3d6af071470d787824c/1642459147342/Hans+Op+de+Beeck+-+Danse+Macabre+-+2021+%28c%29Studio+Hans+Op+de+Beeck1.jpg?format=1500w",
-      "_hash": "f8a49dc26b430767e3f745f1c7e06392ccc1ea4ea3b8a99c8a5c015ee3d04b19",
-      "_fetched_at": "2026-10-28T01:33:51.529841+00:00"
+      "_hash": "4a4550b059e7f38f5f55bd99989fefef610e9fe375e37020a701b51894a3bf91",
+      "_fetched_at": "2026-12-31T23:25:07.918942+00:00",
+      "seo_title": "La gotica Danse Macabre di Hans Op de Beeck — ARTBOOMS",
+      "seo_description": "La scultura “Danse Macabre” (“Danza Macabra”) dell’artista belga Hans Op de Beck Riproduce una giostra  d’epoca, a grandezza naturale, popolata  di scheletri vestiti  secondo la moda dell’800."
     },
     "https://www.artbooms.com/blog/sculture-ceramica-kazuhito-kawai": {
       "url": "https://www.artbooms.com/blog/sculture-ceramica-kazuhito-kawai",
@@ -3831,8 +3835,10 @@
       "published": "2021-11-09T10:57:00+01:00",
       "modified": "2022-01-17T23:41:44+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61872de8c6bf85787695a01a/1642459304908/Sokyo-lisbon-Kawai-Kazuhito-i-mall-02.jpg?format=1500w",
-      "_hash": "4cb47ce50e079c34326b8056f3a316027ce1383c695f12aa7e285c526d374ce8",
-      "_fetched_at": "2026-10-28T01:33:50.114632+00:00"
+      "_hash": "db2fa12430085d94706a4986e4b4dd8bf0170c6d658489acfb2e3bbfde9ec04b",
+      "_fetched_at": "2026-12-31T23:25:06.899784+00:00",
+      "seo_title": "Le straripanti sculture di ceramica  di Kazuhito Kawai — ARTBOOMS",
+      "seo_description": "Ironiche, talvolta grottesche ma soprattutto ricche e coloratissime, le sculture di ceramica del giovane artista giapponese Kazuhito Kawai, sono un concentrato di vita contemporanea."
     },
     "https://www.artbooms.com/blog/sculture-kintsugi-yeesookyung": {
       "url": "https://www.artbooms.com/blog/sculture-kintsugi-yeesookyung",
@@ -13175,7 +13181,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 801,
-  "last_scan": "2026-12-31T23:10:06.663694+00:00",
+  "cursor": 804,
+  "last_scan": "2026-12-31T23:25:06.079442+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
