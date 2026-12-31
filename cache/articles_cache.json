@@ -5954,8 +5954,9 @@
       "published": "2019-12-13T10:21:00+01:00",
       "modified": "2020-01-19T22:13:08+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5df2d9838f674e4837a34a4f/1579468388673/kesseler-6.jpg?format=1500w",
-      "_hash": "ed85fd3ef1af35cef1f1155cd65e9aea083157dcc3f4e7ff45df2e76ff392f50",
-      "_fetched_at": "2026-10-27T23:17:23.512630+00:00"
+      "_hash": "adf99defc6f06224de086371d6263467977e9104b9bfb12c02a30ba51c50acfd",
+      "_fetched_at": "2026-12-31T07:10:01.862371+00:00",
+      "seo_title": "Le micrografie colorate di pollini, semi e cellule by Rob Kesseler  — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/divisionismo-la-rivoluzione-della-luce-mostra-castello-di-novara": {
       "url": "https://www.artbooms.com/blog/divisionismo-la-rivoluzione-della-luce-mostra-castello-di-novara",
@@ -5965,8 +5966,10 @@
       "published": "2019-12-12T10:50:00+01:00",
       "modified": "2020-01-16T02:00:43+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5dd9b7ccee3ebb607acdb81e/1579136443028/novara-07.jpg?format=1500w",
-      "_hash": "fdf03b529aa83066e58ed07db59e92cf416d062de152dba833a630bee9beb538",
-      "_fetched_at": "2026-10-27T23:17:22.102105+00:00"
+      "_hash": "a9212c34eba7af0b65b7900cfb3a11cae8884e6df6717fb2b89c34b8d06c3f1b",
+      "_fetched_at": "2026-12-31T07:10:00.853082+00:00",
+      "seo_title": "Divisionismo La Rivoluzione della Luce al  Castello  di  Novara — ARTBOOMS",
+      "seo_description": "La mostra Divisionismo La Rivoluzione della Luce al Castello Visconteo  Sforzesco di Novara (fino  al 5 aprile 2020) è forse l'esposizione più importante mai dedicata al movimento pittorico italiano che dall'800  condusse il bel  paese nel secolo nuovo"
     },
     "https://www.artbooms.com/blog/maurizio-cattelan-comedian-art-basel-miami": {
       "url": "https://www.artbooms.com/blog/maurizio-cattelan-comedian-art-basel-miami",
@@ -5976,8 +5979,10 @@
       "published": "2019-12-10T11:10:00+01:00",
       "modified": "2023-02-21T01:47:57+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ded77219778c378d7d09481/1676940477995/maurizio-cattelan-banana-comedian.jpg?format=1500w",
-      "_hash": "c7ef9b501b604d95aef88b65c5106a04aae77ae0c7b1e517c0afe2c94a326520",
-      "_fetched_at": "2026-10-27T23:17:20.715441+00:00"
+      "_hash": "e55b593ca1707b8b3401ac2d0c9606ab65d3f8693513267451ed251dc7d33879",
+      "_fetched_at": "2026-12-31T07:09:59.375390+00:00",
+      "seo_title": "Comedian di Maurizio Cattelan — ARTBOOMS",
+      "seo_description": "Resoconto dei retroscena di Art Basel Miemi che hanno consacrato Comedian di Maurizio Cattelan, (cioè una banana  attaccata col nastro adesivo alla parete). E che adesso è conservata al Guggenheim di New York"
     },
     "https://www.artbooms.com/blog/banksy-murale-birmingham-renne-e-senzatetto": {
       "url": "https://www.artbooms.com/blog/banksy-murale-birmingham-renne-e-senzatetto",
@@ -12787,7 +12792,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 606,
-  "last_scan": "2026-12-31T06:54:58.490059+00:00",
+  "cursor": 609,
+  "last_scan": "2026-12-31T07:09:58.800206+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
