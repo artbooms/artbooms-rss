@@ -6905,8 +6905,9 @@
       "published": "2019-05-03T10:50:00+02:00",
       "modified": "2020-01-17T01:37:08+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ccb82607817f7dc6b4e18e0/1579221428285/leonardo_kl_gb_3d_44645_1904261222_id_1243522.png?format=1500w",
-      "_hash": "32951bd6437f469d2478ab674dd6ff3c786ca2409a9bd3bd85d38f1ab1020fb6",
-      "_fetched_at": "2026-10-27T22:16:22.757846+00:00"
+      "_hash": "74220ce2637a2051d33b87b22876783ae9708a4c5f5b1974c381623f2ac7ab3b",
+      "_fetched_at": "2026-12-30T23:59:22.013307+00:00",
+      "seo_title": "Taschen celebra Leonardo con un catalogo in versione XL della sua opera curato da  Frank Zöllner (che continua a non credere che il Salvator Mundi sia del genio di Vinci) — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/james-friedman-interior-design-fotografia-palline-golf": {
       "url": "https://www.artbooms.com/blog/james-friedman-interior-design-fotografia-palline-golf",
@@ -6916,8 +6917,9 @@
       "published": "2019-05-02T11:07:00+02:00",
       "modified": "2020-01-17T01:39:04+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5cc615fae2c4832c5cbb4de9/1579221544806/%E2%94%AC%E2%8C%90JamesFriedman-Interior-Design-1005-960x960%402x.jpg?format=1500w",
-      "_hash": "25b6841176e3023e6e0194dc988d85c9fa2e5b4b21a40733c2aef29e25b34653",
-      "_fetched_at": "2026-10-27T22:16:21.321153+00:00"
+      "_hash": "ed3780d6c7625fa8c870823bf8c3414af3945b19c79c6e21ee77fd6630cdd3b7",
+      "_fetched_at": "2026-12-30T23:59:20.799264+00:00",
+      "seo_title": "Le sezioni di palline da golf fotografate da James Friedman rivelano colori vivaci e tessiture sempre diverse — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/notre-dame-progetti-ricostruzione": {
       "url": "https://www.artbooms.com/blog/notre-dame-progetti-ricostruzione",
@@ -6927,8 +6929,9 @@
       "published": "2019-04-30T10:58:00+02:00",
       "modified": "2020-07-02T02:10:01+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5cc257b24785d3fe7621ef0e/1593648601431/notre-dame-alternative-spire-sq1-300x300.jpg?format=1500w",
-      "_hash": "b78755163702381831d4989cefd6bdf79ee643710eea4d858ea1f18570f4dcad",
-      "_fetched_at": "2026-10-27T22:16:19.832416+00:00"
+      "_hash": "5bf5e9296b32b57aa34f9b3b81565a68bd4dcd89563c82c1a04feb24160e52c0",
+      "_fetched_at": "2026-12-30T23:59:19.433393+00:00",
+      "seo_title": "Ecco come gli architetti vogliono rifare la guglia e il tetto di Notre Dame — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/carlos-amorales-fondazione-adolfo-pini-mostra-l-ora-dannata": {
       "url": "https://www.artbooms.com/blog/carlos-amorales-fondazione-adolfo-pini-mostra-l-ora-dannata",
@@ -12652,7 +12655,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 519,
-  "last_scan": "2026-12-30T23:44:18.605765+00:00",
+  "cursor": 522,
+  "last_scan": "2026-12-30T23:59:18.905147+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
