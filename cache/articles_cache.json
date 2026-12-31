@@ -5294,8 +5294,10 @@
       "published": "2020-05-05T11:00:00+02:00",
       "modified": "2020-05-21T02:28:05+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5eaa315943422c4f724e75f5/1590020885606/viale-6.jpg?format=1500w",
-      "_hash": "3f1e267d045809d9361b4da944f341f7b4d6b96aa5e0dfdc64a961df5fe59024",
-      "_fetched_at": "2026-10-27T23:59:22.900280+00:00"
+      "_hash": "57b3597306ebb031e468f7a5f1e6413207c328309a6d8ba8ba28b0e052b3b8b0",
+      "_fetched_at": "2026-12-31T12:10:03.460804+00:00",
+      "seo_title": "I tatoo di Fabio Viale su iconiche sculture in marmo  — ARTBOOMS",
+      "seo_description": "Fabio Viale realizza copie  delle sculture che hanno fatto la  Storia dell’Arte e poi le  riempie di tatoo stile gangster. Ma non si limita a dipingerli: fa penetrare il colore nel marmo proprio come si trattasse di un vero tatuaggio."
     },
     "https://www.artbooms.com/blog/yoan-capote-pittura-ami-da-pesca": {
       "url": "https://www.artbooms.com/blog/yoan-capote-pittura-ami-da-pesca",
@@ -5305,8 +5307,10 @@
       "published": "2020-04-30T10:21:00+02:00",
       "modified": "2020-05-21T02:29:22+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e8e6a796828da1393e5448d/1590020962092/BIG_YOCA2019_12da.jpg?format=1500w",
-      "_hash": "69f70895b0b43b0d2fe99aa6288aee3d6a4d0c3652e6f169a6e018de95b9971c",
-      "_fetched_at": "2026-10-27T23:59:21.509522+00:00"
+      "_hash": "afdbbc6e2a0e636541cec8ae372703ec94fbe2c8c0a62ca33df9dac64e1d30dc",
+      "_fetched_at": "2026-12-31T12:10:02.401673+00:00",
+      "seo_title": "Yoan Capote l'artista che dipinge il mare inchiodando ami da pesca — ARTBOOMS",
+      "seo_description": "L’artista Yoan Capote crea dei paesaggi marini verosimili  ed evocativi. Dipinge ad olio. E per tracciare il profilo irrequieto delle onde fissa migliaia di ami da pesca con dei minuscoli chiodi metallici."
     },
     "https://www.artbooms.com/blog/saype-beyond-crisis-murale-leysin": {
       "url": "https://www.artbooms.com/blog/saype-beyond-crisis-murale-leysin",
@@ -5316,8 +5320,10 @@
       "published": "2020-04-29T11:12:00+02:00",
       "modified": "2020-05-21T02:31:30+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ea8c65ab968bd3f3dcc532c/1590021090907/saype.jpg?format=1500w",
-      "_hash": "ecb9b616e5c874a55f860acfcd16848613d7e34e0d5c9513a33a358f4253bbdd",
-      "_fetched_at": "2026-10-27T23:59:20.337689+00:00"
+      "_hash": "26b311f654a130b679c5664b00d52a2693d67acf6cbd6efd7b55f0481fa702fd",
+      "_fetched_at": "2026-12-31T12:10:01.086822+00:00",
+      "seo_title": "Beyond Crisis: Saype ha dipinto un mega-murale su un alpeggio — ARTBOOMS",
+      "seo_description": "Per mandare un messaggio di speranza al mondo durante la pandemia il writer Saype ha dipinto su un prato alpino, non lontano da  casa sua,  “BEYOND CRISIS”. Un murale tanto grande da essere visibile solo dal cielo."
     },
     "https://www.artbooms.com/blog/oggetti-inquietanti-musei": {
       "url": "https://www.artbooms.com/blog/oggetti-inquietanti-musei",
@@ -12905,7 +12911,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 666,
-  "last_scan": "2026-12-31T11:55:00.492758+00:00",
+  "cursor": 669,
+  "last_scan": "2026-12-31T12:10:00.568248+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
