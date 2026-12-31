@@ -5228,8 +5228,10 @@
       "published": "2020-05-14T10:42:00+02:00",
       "modified": "2022-01-06T01:46:04+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5ebc85cf39413f3b97d81108/1641429964473/rijksmuseum-the-night-watch-rembrandt-02.jpg?format=1500w",
-      "_hash": "85f08c590b42376c0b9c02dc815d0d1d507b57064fa0181e36ef4d41c1ebb206",
-      "_fetched_at": "2026-10-28T00:03:35.716888+00:00"
+      "_hash": "8893b19e1a3bd507e1b770831d38fd88a867a5f69f67c6917f25dbaefcf38965",
+      "_fetched_at": "2026-12-31T12:40:04.374253+00:00",
+      "seo_title": "Rijksmuseum mette online un opera Rembrandt in iperisoluzione — ARTBOOMS",
+      "seo_description": "Il Rijksmuseum ha pubblicato l’immagine piu’ grande mai realizzata di un Rembrandt. .“La Ronda di Notte” (The night watch) è online a 44,8 gigapixel .Una definizione talmente alta da mostrare persino le particelle  di pigmento."
     },
     "https://www.artbooms.com/blog/jun-aizaki-zucche-bicchiere": {
       "url": "https://www.artbooms.com/blog/jun-aizaki-zucche-bicchiere",
@@ -5239,8 +5241,10 @@
       "published": "2020-05-13T10:31:00+02:00",
       "modified": "2020-05-21T01:08:24+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5eb5ebbd35e8674168bf09b0/1590016104456/aizaki-4.jpg?format=1500w",
-      "_hash": "925f3294c13002a0dcf8e998ffc8f91eaf014bf7425fb83c6e863252dd2fdfc1",
-      "_fetched_at": "2026-10-28T00:03:34.262042+00:00"
+      "_hash": "982ae3c1c892040b738cafa993d56f34aa5ea7bde4ed7cafd57388e9ecf74483",
+      "_fetched_at": "2026-12-31T12:40:03.094587+00:00",
+      "seo_title": "Come coltivare zucche a forma di bicchieri e vivere eco-felici  — ARTBOOMS",
+      "seo_description": "L’ idea è venuta al designer Jun Aizaki e ha avuro un discreto successo. Perchè invece della plastica non usare le zucche? Magari coltivandole in stampi che gli facciano  assumere la  forma di  bicchieri, tazze o persino vasi."
     },
     "https://www.artbooms.com/blog/aerocene-live-talk-tomas-saraceno-stefano-mancuso-streaming-palazzo-strozzi": {
       "url": "https://www.artbooms.com/blog/aerocene-live-talk-tomas-saraceno-stefano-mancuso-streaming-palazzo-strozzi",
@@ -5250,8 +5254,10 @@
       "published": "2020-05-12T10:29:00+02:00",
       "modified": "2020-05-21T01:13:27+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5eb9fbff099f093676986196/1590016407382/15.jpg?format=1500w",
-      "_hash": "21fe99c02fa1fe2f43ed174ad09d9d1b78dae8ac85321855d772939c156ae200",
-      "_fetched_at": "2026-10-28T00:03:32.803816+00:00"
+      "_hash": "cecd8932bd3d1070f5d3cc44d96c563eabc3af1cd9c5ca4ca42249c5330720e1",
+      "_fetched_at": "2026-12-31T12:40:01.784192+00:00",
+      "seo_title": "Tomás Saraceno in un imperdibile diretta streaming — ARTBOOMS",
+      "seo_description": "In attesa che la grande mostra Aria di Tomás Saraceno a Palazzo Strozzi riapra, domani c’è un appuntamento da non perdere. “AEROCENE: UN VIAGGIO NELLA NUOVA ERA”. Una conversazione trasmessa in diretta streaming"
     },
     "https://www.artbooms.com/blog/jim-bachor-mosaici-buche-stradali-covid": {
       "url": "https://www.artbooms.com/blog/jim-bachor-mosaici-buche-stradali-covid",
@@ -12917,7 +12923,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 672,
-  "last_scan": "2026-12-31T12:25:00.988861+00:00",
+  "cursor": 675,
+  "last_scan": "2026-12-31T12:40:01.177155+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
