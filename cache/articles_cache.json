@@ -4172,8 +4172,10 @@
       "published": "2021-04-13T10:37:00+02:00",
       "modified": "2022-01-24T00:34:16+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6074cbac0342c1270fab0a5b/1642980856908/LO_HENRICALDERON_COLOSSAL_COVIDMEMORIAL_LDN-17.jpg?format=1500w",
-      "_hash": "4e89574702860625fd9baf32a007eee9a830ba2b9fb778ed7e9aeeaa5ef0e73c",
-      "_fetched_at": "2026-10-28T01:10:48.238316+00:00"
+      "_hash": "5c88e05bfe08b72c32f2ce70e99e4d29649e755fb204a598fb61a7794f1bc8d2",
+      "_fetched_at": "2026-12-31T20:40:08.659382+00:00",
+      "seo_title": "Dipinti 150mila cuori sul \"The National Covid Memorial Wall \" — ARTBOOMS",
+      "seo_description": "150mila cuori, uno per ogni vittima del COVID-19 nel Regno Unito, sono stati dipinti su un muro che costeggia il Tamigi nel tratto prossimo al parlamento inglese. Il progetto si chiama “The Covid National Memorial Wall”."
     },
     "https://www.artbooms.com/blog/willy-verginer-serie-rayuela-sculture-legno": {
       "url": "https://www.artbooms.com/blog/willy-verginer-serie-rayuela-sculture-legno",
@@ -4183,8 +4185,10 @@
       "published": "2021-03-31T10:42:00+02:00",
       "modified": "2022-01-24T00:36:54+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/60610633c2b0965023395c73/1642981014815/verginer-4-scaled-1.jpg?format=1500w",
-      "_hash": "d0d43186b03df627394a364df068375fd52b7030a1b3963239762d91b6826659",
-      "_fetched_at": "2026-10-28T01:10:46.859108+00:00"
+      "_hash": "5a892ac81cbadcb718722dd7307251255a5a0b32aed255199a9b339cffd6057f",
+      "_fetched_at": "2026-12-31T20:40:07.308716+00:00",
+      "seo_title": "Le sculture in legno di Willy Verginer, sempre più oniriche — ARTBOOMS",
+      "seo_description": "La scultura iperrealista di Willy Verginer è unica nel suo genere. Intagliare il legno non è pratica molto diffuso nell’arte contemporanea e poi lui si riappropria di una tradizione locale, nel tempo diventata artiginale, e la  rivisita in modo nuovo, colorato e personale."
     },
     "https://www.artbooms.com/blog/louvre-collezione-online": {
       "url": "https://www.artbooms.com/blog/louvre-collezione-online",
@@ -4194,8 +4198,10 @@
       "published": "2021-03-30T10:36:00+02:00",
       "modified": "2022-01-24T00:41:38+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/606276a44bdc40469f718cf9/1617065636883/gioconda-particolare.jpg?format=1500w",
-      "_hash": "b811aae9089c63e8ff30fa6a66f04931b44fe69bbde6ac7bbe6b27e4c62c8860",
-      "_fetched_at": "2026-10-28T01:10:45.444983+00:00"
+      "_hash": "d5e256b4f4520486fbb5d196876a1410a8405a8af4dc894e50df0dec2cd1abec",
+      "_fetched_at": "2026-12-31T20:40:06.000974+00:00",
+      "seo_title": "Visita online la collezione del Louvre! Con i suoi 480mila capolavori — ARTBOOMS",
+      "seo_description": "Recentemente il Louvre ha reso disponibile la sua intera collezione per una visita completamente digitale gratuita. Si parla di un patrimonio costituito da 480mila opere"
     },
     "https://www.artbooms.com/blog/naoki-onogawa-sculture-carta-orizuro": {
       "url": "https://www.artbooms.com/blog/naoki-onogawa-sculture-carta-orizuro",
@@ -13109,7 +13115,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 768,
-  "last_scan": "2026-12-31T20:25:04.778015+00:00",
+  "cursor": 771,
+  "last_scan": "2026-12-31T20:40:05.463431+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
