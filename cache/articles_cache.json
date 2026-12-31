@@ -5723,8 +5723,10 @@
       "published": "2020-02-07T10:53:00+01:00",
       "modified": "2020-02-21T21:47:20+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e3a03e7c2f131315df6f181/1582318040515/Location1%E3%80%80%E3%80%8011%2C29+best+Snow+Pallet12+818.jpg?format=1500w",
-      "_hash": "b58a9365522b9ad18f0825a277efaa6711472d99b43d4d62aeb68cda0ea22b32",
-      "_fetched_at": "2026-10-27T23:32:05.228513+00:00"
+      "_hash": "55ef782a0a5c69fd366f90b94358b31e2543e1f4bbe7b794bd1282cc18cf8e1f",
+      "_fetched_at": "2026-12-31T08:55:02.301507+00:00",
+      "seo_title": "Come funghi illustrati Snow Pallet 12 di Toshihiko Shibuya — ARTBOOMS",
+      "seo_description": "A cavallo tra la la land art e il design, Snow Pallet 12, l’installazione iconica dell’artista Toshihiko Shibuya, che si ripete tutti gli inverni con le sue forme minimali e i colori vivaci, questa volta è diventata anche occasione per riflettere sui cambiamenti climatici."
     },
     "https://www.artbooms.com/blog/thermodynamic-constellation-tomas-saraceno-palazzo-strozzi-firenze": {
       "url": "https://www.artbooms.com/blog/thermodynamic-constellation-tomas-saraceno-palazzo-strozzi-firenze",
@@ -5734,8 +5736,10 @@
       "published": "2020-02-06T10:41:00+01:00",
       "modified": "2020-10-27T22:19:49+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e3b369c8835901179baa1e5/1603833589336/Thermodynamic+Contellation_dettaglio.jpg?format=1500w",
-      "_hash": "323c89aa1f9abcedd4838677ce9833afc36ec1609c43a2261aa0103dae017745",
-      "_fetched_at": "2026-10-27T23:32:04.039215+00:00"
+      "_hash": "e656425f6501529072843db6fead8729d2414033626eeb8d3cd7a803ca1587aa",
+      "_fetched_at": "2026-12-31T08:55:00.888961+00:00",
+      "seo_title": "Thermodynamic Constellation di Tomás Saraceno a Firenze — ARTBOOMS",
+      "seo_description": "L'installazione \"Thermodynamic Constellation\", che Tomás Saraceno realizzerà a Firenze in occasione della mostra di Palazzo Strozzi \"Tomás Saraceno. Aria\", è in realtà il prototipo di un nuovo mezzo di trasporto ecoologico inventato dall'artista."
     },
     "https://www.artbooms.com/blog/fondazione-prada-the-porcelain-room": {
       "url": "https://www.artbooms.com/blog/fondazione-prada-the-porcelain-room",
@@ -5745,8 +5749,10 @@
       "published": "2020-02-05T10:40:00+01:00",
       "modified": "2025-12-01T03:19:38+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5e378837e0e43424445b5dc6/1764555578793/fondazione-prada-the-porcelain-room-designboom-002.jpg?format=1500w",
-      "_hash": "392b6243a4ed952a3e56264c84a8628b3f2e019addb576e54ee1ec8432e826e9",
-      "_fetched_at": "2026-10-27T23:32:02.509126+00:00"
+      "_hash": "8618c99f35ce6911fbc32f1fbfb4af7e1715bc7d7f1282446d29b62d06f15178",
+      "_fetched_at": "2026-12-31T08:54:59.766743+00:00",
+      "seo_title": "Le antiche porcellane cinesi per l'export  a Fondazione Prada — ARTBOOMS",
+      "seo_description": "Le porcellane che i cinesi destinavano ai mercati esteri tra il XVI e il XIX secolo, sono attualmente esposte nella mostra  \"The Porcelain Room\"  alla Fondazione Prada  di Milano. Gli abitanti del Dragone, infatti, già allora modificavano forme e decorazioni a seconda dei  clienti"
     },
     "https://www.artbooms.com/blog/biodiversity-heritage-library-download-gratis-illustrazioni": {
       "url": "https://www.artbooms.com/blog/biodiversity-heritage-library-download-gratis-illustrazioni",
@@ -12828,7 +12834,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 627,
-  "last_scan": "2026-12-31T08:39:59.484968+00:00",
+  "cursor": 630,
+  "last_scan": "2026-12-31T08:54:59.293589+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
