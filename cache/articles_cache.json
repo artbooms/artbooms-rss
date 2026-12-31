@@ -4733,8 +4733,10 @@
       "published": "2020-09-25T11:10:00+02:00",
       "modified": "2020-10-15T23:39:23+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f6d133b8d9d617310bb839d/1602797963230/Uff+Stampa+Ass+Turismo+P%C3%A0rt_RIC9994.JPG?format=1500w",
-      "_hash": "218c4c953bbd43f359cc62861575a35d5b3edb8d000f76bbeeb93b81455fa0a9",
-      "_fetched_at": "2026-10-28T00:35:05.910107+00:00"
+      "_hash": "26250091a87902e3185145343b4b6d3079f47c1cdaf4884a85724f743371cb0b",
+      "_fetched_at": "2026-12-31T16:25:05.616170+00:00",
+      "seo_title": "Nei palazzi medioevali del Part di Rimini c'è l'arte contemporanea — ARTBOOMS",
+      "seo_description": "Hanno inaugurato ieri i Palazzi dell’Arte di Rimini (Part) che, nel cuore del centro cittadino, all’inteno di due magnifici edifici medioevali, ospitano la eterogenea collezione d'arte contemporanea della Fondazione San Patrignano."
     },
     "https://www.artbooms.com/blog/jeff-koons-buquet-of-tulips-danni-piccioni": {
       "url": "https://www.artbooms.com/blog/jeff-koons-buquet-of-tulips-danni-piccioni",
@@ -4744,8 +4746,10 @@
       "published": "2020-09-24T11:00:00+02:00",
       "modified": "2025-12-07T05:45:33+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f6bd3816b80b1265f5b4bd5/1765082733613/bouquet+of+tulips.jpg?format=1500w",
-      "_hash": "9afde4b1a9fe400c0c886aee55c2ba0d76c3652e658bd4d12436b8df5699b17e",
-      "_fetched_at": "2026-10-28T00:35:04.546365+00:00"
+      "_hash": "750e7db32e4fbdfd80df7b566791f220602366e474e4c12ddb35062214c078bd",
+      "_fetched_at": "2026-12-31T16:25:04.400228+00:00",
+      "seo_title": "\"Bouquet of Tulips\" di  Jeff Koons  vittima dei piccioni — ARTBOOMS",
+      "seo_description": "La scultura  “Bouquet of Tulips” donata da Jeff Koons, in ricordo  delle vittime del Bataclan, non smette di accandere polemiche. A quasi un anno dal suo posizionamento si è diffusa la voce che  sia già rotta. Ma pare che la colpa invece sia dei piccioni."
     },
     "https://www.artbooms.com/blog/petrit-halilaj-installazzione-palacio-de-cristal-madrid": {
       "url": "https://www.artbooms.com/blog/petrit-halilaj-installazzione-palacio-de-cristal-madrid",
@@ -4755,8 +4759,10 @@
       "published": "2020-09-23T11:30:00+02:00",
       "modified": "2020-10-15T23:44:23+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5f4ae4fe9cb9807745160dea/1602798263554/PETRIT-HALILAJ-8-c.jpg?format=1500w",
-      "_hash": "9db5b27af8dc8cc76ad93c3dbb6a9c0b583f0c6fd493f64d2c4a1ade4ddc4347",
-      "_fetched_at": "2026-10-28T00:35:03.066163+00:00"
+      "_hash": "5b4d5e2b9ad61dfd7f4c67e0213a7cba90393d7ca8513eccd3bfae4a978dc77e",
+      "_fetched_at": "2026-12-31T16:25:03.300422+00:00",
+      "seo_title": "Il nido fiorito di Petrit Halilaj al Palacio del Cristal — ARTBOOMS",
+      "seo_description": "L’artista Petrit Halilaj,  nella sua ultima installazione realizzata al Palacio de Cristal di Madrid, si è ispirato agli incredibili nidi che i maschi deegli uccelli giardinieri costruiscono per conquistare le femmine"
     },
     "https://www.artbooms.com/blog/banksy-perde-contro-full-color-black": {
       "url": "https://www.artbooms.com/blog/banksy-perde-contro-full-color-black",
@@ -13007,7 +13013,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 717,
-  "last_scan": "2026-12-31T16:10:03.072100+00:00",
+  "cursor": 720,
+  "last_scan": "2026-12-31T16:25:02.965325+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
