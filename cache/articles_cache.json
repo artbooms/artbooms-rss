@@ -3182,8 +3182,10 @@
       "published": "2022-03-23T10:56:00+01:00",
       "modified": "2022-03-23T10:56:25+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/623a4fd4115a5742e20b3717/1648029385271/1Nest+Tadashi+Kawamata_Fondazione+Cariplo-ph.+Daniele+Perani.jpg?format=1500w",
-      "_hash": "87ef18ff32cfb1ca647ccb7ee88b158d4ff78257fe19ac57d936553d402ae0d0",
-      "_fetched_at": "2026-10-28T02:13:44.855578+00:00"
+      "_hash": "dbedcfe5d75ee5687f9f1df04b11307e359e2bbe2f9c55e6bf85a6f85cfb2457",
+      "_fetched_at": "2027-01-01T04:10:10.956085+00:00",
+      "seo_title": "Nests: i nidi impermanenti e poetici di Tadashi Kawamata — ARTBOOMS",
+      "seo_description": "Tadashi Kawamata ha disseminato il centro di Milano con delle installazioni pensate per passare inosservate. Le opere pubbliche riproducono dei grandi nidi e sono collocate su tetti o facciate. L'evento si intitola Nests in Milan."
     },
     "https://www.artbooms.com/blog/emile-rakotondrazaka-ramily": {
       "url": "https://www.artbooms.com/blog/emile-rakotondrazaka-ramily",
@@ -3193,8 +3195,10 @@
       "published": "2022-03-22T10:51:00+01:00",
       "modified": "2022-03-22T10:51:25+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6238f7f74ed2f540b9857f8f/1647942685972/Ramily+-+Photo+N%C2%B004.JPG?format=1500w",
-      "_hash": "c6f2a97d377dfd2f1641359298a9c0b85bf4d8e55a124a289e32ae282fa12bc2",
-      "_fetched_at": "2026-10-28T02:13:43.539278+00:00"
+      "_hash": "540c438a2bdf3fb458473bca8da40a9446331264ed3f90536760711df275afa0",
+      "_fetched_at": "2027-01-01T04:10:09.953138+00:00",
+      "seo_title": "Emile Rakotondrazaka, il padre della fotografia del Madagascar — ARTBOOMS",
+      "seo_description": "Gli scatti del fotografo Emile Rakotondrazaka o Ramily, raccontano il Madagascar come una terra poetica. E lo fanno con fotografia in bianco e nero stampata su carta al bario. Scatterà sempre così tra influssi orientali e paesaggi spettacolari."
     },
     "https://www.artbooms.com/blog/james-barnor": {
       "url": "https://www.artbooms.com/blog/james-barnor",
@@ -3204,8 +3208,10 @@
       "published": "2022-03-17T10:49:00+01:00",
       "modified": "2022-03-18T01:16:20+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6232699ebd33fa231669533a/1647562580639/11.+James+Barnor_MASI.jpg?format=1500w",
-      "_hash": "b5ac4d7e92ed332bf743888170e4ce4a644f679b3daaea55c955f6360cff3227",
-      "_fetched_at": "2026-10-28T02:13:42.237878+00:00"
+      "_hash": "4a131ed20b06b625a329184d9571e4575efe00d9fe35babec2bf4c881e6d8eeb",
+      "_fetched_at": "2027-01-01T04:10:08.742626+00:00",
+      "seo_title": "I favolosi swinging sixties africani di James Barnor — ARTBOOMS",
+      "seo_description": "Il fotografo ghanese, James Barnor, ha catturato con i suoi scatti lo spirito di sei decenni in due diversi continenti. Al centro delle sue immagini, bianco e nero prima e coloratissime durante i favolosi sixties, sempre la comunità africana."
     },
     "https://www.artbooms.com/blog/bambola-kokeshi-leoni-komainu-tempio-kiyomizu-dera-kyoto": {
       "url": "https://www.artbooms.com/blog/bambola-kokeshi-leoni-komainu-tempio-kiyomizu-dera-kyoto",
@@ -13289,7 +13295,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 858,
-  "last_scan": "2027-01-01T03:55:07.902664+00:00",
+  "cursor": 861,
+  "last_scan": "2027-01-01T04:10:08.290155+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
