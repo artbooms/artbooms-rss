@@ -2555,8 +2555,10 @@
       "published": "2022-12-01T10:51:00+01:00",
       "modified": "2022-12-02T03:12:43+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6387f81f8ce64337325390d4/1669947163943/_Q1A0584.jpg?format=1500w",
-      "_hash": "c4754bef755dc3f5c471de19f91bd11d7f16ef8c9737785b440f1f8480ae356d",
-      "_fetched_at": "2026-10-28T02:53:33.708786+00:00"
+      "_hash": "d8a50f80c2edd63a9b440b8b0ed82264e8d17e08ef40bb0d4046c9b6be078727",
+      "_fetched_at": "2027-01-01T08:55:12.236883+00:00",
+      "seo_title": "I Corridoi di Bruce Nauman, Tra Corpo  e Mondo — ARTBOOMS",
+      "seo_description": "Tra gli eventi per la mostra “Neons Corridors Rooms” di Bruce Nauman,. al Pirelli Hangar Bicocca, anche la strana conferenza di Teresa Macrì, “Tra Corpo e Mondo”."
     },
     "https://www.artbooms.com/blog/yelena-yemchuck-fotografia-surreale": {
       "url": "https://www.artbooms.com/blog/yelena-yemchuck-fotografia-surreale",
@@ -2566,8 +2568,10 @@
       "published": "2022-11-30T10:50:00+01:00",
       "modified": "2022-11-30T10:50:06+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6382b8f0a112a35ade369e4b/1669801806944/105_Yelena+Yemchuck%2C+Guinevere+%2318%2C+2018%2C+courtesy+the+artist.jpg?format=1500w",
-      "_hash": "f7115e5396ddcd0b623f351a249d04b46f051527fc5545d032f4aed53dd57a7e",
-      "_fetched_at": "2026-10-28T02:53:32.561498+00:00"
+      "_hash": "2e8597fb63d30670c47942d561e268cae1f7857b08ae92903a3e18f5bcfab83e",
+      "_fetched_at": "2027-01-01T08:55:11.032692+00:00",
+      "seo_title": "La fotografia surreale e teatrale di Yelena Yemchuck   — ARTBOOMS",
+      "seo_description": "La fotografa, pittrice e regista du origini ucraine, Yelena Yemchuck, crea immagini dall'atmosfera surreale ed enigmatica. Il corpo della sua opera è costituito dalla fotografia di moda."
     },
     "https://www.artbooms.com/blog/bharti-kher-ancestor-scultura-bronzo-policromo": {
       "url": "https://www.artbooms.com/blog/bharti-kher-ancestor-scultura-bronzo-policromo",
@@ -2577,8 +2581,10 @@
       "published": "2022-11-25T11:00:00+01:00",
       "modified": "2022-11-27T00:12:21+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6379571671d8e75f6f8906b8/1669504341024/25-BhartiKher-8678.jpg?format=1500w",
-      "_hash": "fb48602251d804bdeb04647c1e2a24199e0bd5b1e6dbe117650bfd2ab9f39eea",
-      "_fetched_at": "2026-10-28T02:53:31.184770+00:00"
+      "_hash": "82bac345eb3d11b720f91f00f2aeaad66697ffa7f558a24ba7dc75453cef11da",
+      "_fetched_at": "2027-01-01T08:55:10.040333+00:00",
+      "seo_title": "Ancestor la scultura in bronzo policromo di Bharti Kher — ARTBOOMS",
+      "seo_description": "Ancestor, una grande scultura in bronzo policromo, dell’artista indiana Bharti Kher, in questo periodo accoglie i passanti di Central Park a New York."
     },
     "https://www.artbooms.com/blog/jessie-homer-french-paesaggi-dipinti": {
       "url": "https://www.artbooms.com/blog/jessie-homer-french-paesaggi-dipinti",
@@ -13403,7 +13409,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 915,
-  "last_scan": "2027-01-01T08:40:09.992346+00:00",
+  "cursor": 918,
+  "last_scan": "2027-01-01T08:55:09.601275+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
