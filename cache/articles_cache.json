@@ -1301,8 +1301,10 @@
       "published": "2024-03-12T10:58:00+01:00",
       "modified": "2024-03-12T10:58:42+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/65ef95446b34a32dc00c7827/1710200132118/maurizio-cattelan_den-tredje-handen_pressbilder_9.jpg?format=1500w",
-      "_hash": "1bfe32c75604e1eb797b067fd410b2dd7512ca7bbc0a196b7de1265218462e92",
-      "_fetched_at": "2026-10-28T04:13:15.943357+00:00"
+      "_hash": "a6986c70de1394e28806ee256fd8e6f9d9f83be1d950225f2c1b519ad4a9673d",
+      "_fetched_at": "2027-01-01T18:25:16.252360+00:00",
+      "seo_title": "Maurizio Cattelan al Moderna Museet di Stoccolma — ARTBOOMS",
+      "seo_description": "“The Third Hand” la mostra che Moderna Museet di Stoccolma ha dedicato a Maurizio Cattelan, è una riflessione sul potere e un modo per mettere a confronto i capolavori di Cattelan con la collezione svedese."
     },
     "https://www.artbooms.com/blog/nari-ward-ground-break": {
       "url": "https://www.artbooms.com/blog/nari-ward-ground-break",
@@ -1312,8 +1314,10 @@
       "published": "2024-03-06T10:54:00+01:00",
       "modified": "2024-03-06T10:54:59+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/65e7c2ccda05a20d7570edbf/1709687500883/NW-LM25376+Carpet+Angel+01.jpg?format=1500w",
-      "_hash": "b9412022adf1d13f6c913894a95ddb954a954402ad038b5110b8e70a36bb5eb6",
-      "_fetched_at": "2026-10-28T04:13:14.746515+00:00"
+      "_hash": "92d91cb2dd32d9c298e49649d5b4b9678f568d3edcef47cc0c2bb441b79f4b3d",
+      "_fetched_at": "2027-01-01T18:25:15.007976+00:00",
+      "seo_title": "“Ground Break”:  le sculture impossibili di Nari Ward a Milano — ARTBOOMS",
+      "seo_description": "Artista newyorkese, Nari Ward, crea complesse installazioni, fatte di oggetti trovati in giro per Harlem. Tra poco Ward sarà protagonista di un’importante retrospettiva al Pirelli Hangar Bicocca di Milano intitolata “Ground Break”."
     },
     "https://www.artbooms.com/blog/el-anatsui-turbine-hall": {
       "url": "https://www.artbooms.com/blog/el-anatsui-turbine-hall",
@@ -1323,8 +1327,10 @@
       "published": "2024-03-05T10:59:00+01:00",
       "modified": "2024-03-11T23:47:59+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/65e657cca311000251b30b43/1709594572772/01+Hyundai+Commission_+El+Anatsui_+Behind+the+Red+Moon%2C+Installation+View%2C+Photo+%C2%A9Tate+%28Joe+Humphrys%29+.jpg?format=1500w",
-      "_hash": "8db5dd018062a545dd535f64308a40c30b646c1d386874b598d0925781b165d0",
-      "_fetched_at": "2026-10-28T04:13:13.324330+00:00"
+      "_hash": "2374d356bba03864df50b67abdfbcd0c7d6384e7425d4576d5f2742b68d4b2fc",
+      "_fetched_at": "2027-01-01T18:25:13.760563+00:00",
+      "seo_title": "I monumentali arazzi marinari di El Anatsui alla Turbine Hall — ARTBOOMS",
+      "seo_description": "A 81 anni El Anatsui ha trasformato la Turbine Hall della Tate Modern di Londra in un vascello, attraverso arazzi monumentali fatti con tappi di bottiglie.  Ancora per poco “Behind the Red Moon” la Hyundai Commission. 2023."
     },
     "https://www.artbooms.com/blog/ryan-heshka-illustrazioni": {
       "url": "https://www.artbooms.com/blog/ryan-heshka-illustrazioni",
@@ -13629,7 +13635,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1029,
-  "last_scan": "2027-01-01T18:10:13.571505+00:00",
+  "cursor": 1032,
+  "last_scan": "2027-01-01T18:25:13.366414+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
