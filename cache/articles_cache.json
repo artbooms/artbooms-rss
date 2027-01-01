@@ -3710,8 +3710,10 @@
       "published": "2021-11-30T10:51:00+01:00",
       "modified": "2022-01-17T02:37:38+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/619985485afb3876e6cb9f31/1642383458230/003+Giancarlo+Pediconi_Roma+e+altrove_alta.jpg?format=1500w",
-      "_hash": "6090fe411f7349e60c693a3f94063f35107777b8b25884babc83f73c8cb8d881",
-      "_fetched_at": "2026-10-28T01:40:09.814329+00:00"
+      "_hash": "9b3a06c03c8d1d404ed0fa592e7b500118f9a61f375966fbfc51ce36f256ff1e",
+      "_fetched_at": "2027-01-01T00:10:09.960923+00:00",
+      "seo_title": "La Roma in bianco e nero di Giancarlo Pediconi. Al tramonto — ARTBOOMS",
+      "seo_description": "Giancarlo Pediconi ha scattato all’imbrunire un’intera serie di fotografie. Al centro di queste immagini ambivalenti, che ancorano alla forza del bianco e nero l’atmosfera onirica del racconto, c’è Roma. Deserta ma viva."
     },
     "https://www.artbooms.com/blog/biennale-riga-film": {
       "url": "https://www.artbooms.com/blog/biennale-riga-film",
@@ -3721,8 +3723,10 @@
       "published": "2021-11-26T11:09:00+01:00",
       "modified": "2022-01-17T02:40:16+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61a017c93507b452dbf371c8/1642383616333/ridHicham+Berrada_Presage+SiO2_photo+by+Hedi+Jaansoo_1rid.jpg?format=1500w",
-      "_hash": "dbc53730f872a911442a18443ae86bb3c8f6d1cad9bbba8c70b878f1eab45d34",
-      "_fetched_at": "2026-10-28T01:40:08.351453+00:00"
+      "_hash": "0468fb1704ac522270ea82c5fea872ea26e3fda8b42c3f302b151f0a1271e0cf",
+      "_fetched_at": "2027-01-01T00:10:08.666972+00:00",
+      "seo_title": "La Biennale di Riga che non c'è mai stata è diventata un film — ARTBOOMS",
+      "seo_description": "Nel 2020 doveva tenersi la seconda edizione della Biennale di Riga (Riboca)  ma è stata sospesa poco prima dell’inaugurazione. La curatrice ha chiamato il regista Dāvis Sīmanis e ne è nato \"And Suddenly it all Blossoms\". Un film sulla biennale che non cè mai stata"
     },
     "https://www.artbooms.com/blog/faig-ahmed-tappeti-glitch": {
       "url": "https://www.artbooms.com/blog/faig-ahmed-tappeti-glitch",
@@ -3732,8 +3736,10 @@
       "published": "2021-11-25T10:51:00+01:00",
       "modified": "2022-01-17T02:43:17+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/619aced2b1e1f03512c52414/1637535442903/ahmed-1-960x1146%402x.jpg?format=1500w",
-      "_hash": "33f03e659765eb09b62f809f09c69472d43bc9ba46d1bfd8a3760d052e7412ec",
-      "_fetched_at": "2026-10-28T01:40:06.897191+00:00"
+      "_hash": "a0df4752636405a1de4aab04599ccd1aea3766acb363e5346e187130b7b9156d",
+      "_fetched_at": "2027-01-01T00:10:07.284258+00:00",
+      "seo_title": "Tra glitch, pixel e colature i tappeti azeri di Faig Ahmed — ARTBOOMS",
+      "seo_description": "L’artista Faig Ahmed crea degli spledidi tappeti che reinventano l’antica arte tradizione dell'Azerbaigian, inserendo elementi come glitch, pixel o banali colature, tra i motivi che usualmente li decorano."
     },
     "https://www.artbooms.com/blog/sculture-iperrealiste-iconiche": {
       "url": "https://www.artbooms.com/blog/sculture-iperrealiste-iconiche",
@@ -13193,7 +13199,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 810,
-  "last_scan": "2026-12-31T23:55:06.296116+00:00",
+  "cursor": 813,
+  "last_scan": "2027-01-01T00:10:06.773414+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
