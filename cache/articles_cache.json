@@ -2357,8 +2357,10 @@
       "published": "2023-01-26T10:54:00+01:00",
       "modified": "2023-06-14T03:19:55+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/63d047031a4df917c99004b5/1674594051555/2023+January+16th+%28818%29.jpg?format=1500w",
-      "_hash": "4762eaff30602a49393015d657baccd4ad54b03f059bc2d164b8fd57e06ca8ce",
-      "_fetched_at": "2026-10-28T03:06:09.433201+00:00"
+      "_hash": "9673904d409cd5c8f1cb35a4dedcccb94b7703e64000752172b0b2fc80153c1b",
+      "_fetched_at": "2027-01-01T10:25:13.209795+00:00",
+      "seo_title": "In Snow Pallet16 di Toshihiko Shibuya  la neve è una festa di colori  — ARTBOOMS",
+      "seo_description": "La saga scultorea “Snow Pallet” dell’artista Toshihiko Shibuya, ha raggiunto il suo 16esimo capitolo. E l'ha fatto con colori vibranti e forme inattese sulla coltre bianca del Giappone."
     },
     "https://www.artbooms.com/blog/caterina-erica-shanta-fotogrammetria": {
       "url": "https://www.artbooms.com/blog/caterina-erica-shanta-fotogrammetria",
@@ -2368,8 +2370,10 @@
       "published": "2023-01-25T10:55:00+01:00",
       "modified": "2023-06-14T03:22:13+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63c32bc3fc5d895c854eece3/1686705733860/Copia+di+CIELO_23.jpeg?format=1500w",
-      "_hash": "8c04df6cf09c29ca3463051f48d1235b49f25c4aa283f6fd385f84de125c0c0b",
-      "_fetched_at": "2026-10-28T03:06:08.282825+00:00"
+      "_hash": "e4fbdebeeb39c46353a11ec4df272188ac79353c43e645ef78a471c979ce6c9f",
+      "_fetched_at": "2027-01-01T10:25:11.782362+00:00",
+      "seo_title": "La fotogrammetria di Caterina  Shanta fa rivivere il carro perduto — ARTBOOMS",
+      "seo_description": "L'artista Caterina Erica Shanta ha messo al centro di un progetto la Festa della Bruna di Matera. E  il suo carro che ha ricostruito con la fotogrammetria."
     },
     "https://www.artbooms.com/blog/hans-op-de-beeck-quiet-parade": {
       "url": "https://www.artbooms.com/blog/hans-op-de-beeck-quiet-parade",
@@ -2379,8 +2383,10 @@
       "published": "2023-01-24T10:54:00+01:00",
       "modified": "2023-06-14T03:24:09+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63cc7805e1552e143c76549d/1686705849739/Hans+Op+de+Beeck%2C+The+Quiet+Parade%2C+Amos+Rex+2022_Mika+Huisman_7519_TIF.jpg?format=1500w",
-      "_hash": "d7ce24c4fdee8802baa8eb5d495cfcfee4fe2a7099de12655624cf22fe1efb6b",
-      "_fetched_at": "2026-10-28T03:06:06.910897+00:00"
+      "_hash": "28727aa438bb311907a221d6934066b242a1cbb1387f5ce346276bf824e0cbeb",
+      "_fetched_at": "2027-01-01T10:25:10.555062+00:00",
+      "seo_title": "La teatrale e sospesa \"The Quiet Parade\" di Hans Op de Beeck — ARTBOOMS",
+      "seo_description": "Lo scultore Hans Op de Beeck ci ha ormai abituati alle atmosfere teatrali. Ma forse mai come in “The Quiet Parade”, al museo Amos Rex, quest’aspetto era stato così evidente."
     },
     "https://www.artbooms.com/blog/reaching-for-the-stars-palazzo-strozzi": {
       "url": "https://www.artbooms.com/blog/reaching-for-the-stars-palazzo-strozzi",
@@ -13439,7 +13445,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 933,
-  "last_scan": "2027-01-01T10:10:10.664520+00:00",
+  "cursor": 936,
+  "last_scan": "2027-01-01T10:25:10.276615+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
