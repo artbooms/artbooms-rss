@@ -773,8 +773,10 @@
       "published": "2024-12-18T10:56:00+01:00",
       "modified": "2025-01-12T23:37:32+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6762018e2934c1303215f6d7/1736721452521/2019_Podcast_FindingVanGogh_Portrait_DrGachet_01.jpg?format=1500w",
-      "_hash": "d07b68d308a0597f6562d916b7feb527622ca1bfa4aaad126b5c07df5961c791",
-      "_fetched_at": "2026-10-28T04:46:47.213195+00:00"
+      "_hash": "1a08d34bc435a8ec474428fd00396962ba7b84f822f18d7729f3519ede43c875",
+      "_fetched_at": "2027-01-01T22:25:18.270016+00:00",
+      "seo_title": "Il Van Gogh scomparso da 30 anni sarebbe di poprietà italiana — ARTBOOMS",
+      "seo_description": "Record d'asta nel 1990 de “Il ritratto del dottor Gachet” di Vincent Van Gogh  si erano perse le tracce da decenni. Un'inchiesta giornalistica ha forse fatto un po' di luce sul mistero."
     },
     "https://www.artbooms.com/blog/augusto-de-luca-intervista": {
       "url": "https://www.artbooms.com/blog/augusto-de-luca-intervista",
@@ -784,8 +786,10 @@
       "published": "2024-12-17T10:58:00+01:00",
       "modified": "2025-01-10T03:02:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/676096d600805002399aa64f/1736474547065/Augusto+De+Luca+-+ritratto++%283%29.jpg?format=1500w",
-      "_hash": "85936ca4fdbbe0bad1aa36f04c4eae4110ab2d6609d4ccb500a7a5ca161ab7ef",
-      "_fetched_at": "2026-10-28T04:46:45.972421+00:00"
+      "_hash": "c21a35951a25dbbb558652fd42bc9466ca61cabd2bedc5ed384b0a6365c436f5",
+      "_fetched_at": "2027-01-01T22:25:17.064344+00:00",
+      "seo_title": "Intervista ad Augusto fotografo di architettura e star — ARTBOOMS",
+      "seo_description": "Un'intervista ad Augusto De Luca, fotografo dalla carriera cinquantennale, che tempo fa ha ritratto e conosciuto tutti i vip italiani dell'epoca. De Luca ricorda quel periodo e spiega perchè adesso conduce una vita più ritirata.."
     },
     "https://www.artbooms.com/blog/julie-mehretu-venezia": {
       "url": "https://www.artbooms.com/blog/julie-mehretu-venezia",
@@ -795,8 +799,10 @@
       "published": "2024-12-06T10:55:00+01:00",
       "modified": "2025-01-10T00:47:13+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67524ddfdccf4c00ed84453e/1736466433680/iv_Ensemble_9.jpg?format=1500w",
-      "_hash": "0283f0f27d0cc05e3d70cba67cc091e565d4a815d3b807ff2607bcb72aeeb480",
-      "_fetched_at": "2026-10-28T04:46:44.567923+00:00"
+      "_hash": "9aa50616a00e1ff503121b91639eec58153ff1d40511697cc481f0cd6a69e706",
+      "_fetched_at": "2027-01-01T22:25:15.800257+00:00",
+      "seo_title": "L’astrattismo di Julie Mehretu. Ancora per poco a Venezia — ARTBOOMS",
+      "seo_description": "Dalla primavera scorsa Julie Mehretu è protagonista di Ensemble a Palazzo Grassi di Venezia. Si tratta della più grande mostra mai dedicata a lei in Europa. Resterà aperta ancora fino all'Epifania."
     },
     "https://www.artbooms.com/blog/koyo-kouoh-curatrice-biennale-venezia-2026": {
       "url": "https://www.artbooms.com/blog/koyo-kouoh-curatrice-biennale-venezia-2026",
@@ -13725,7 +13731,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1077,
-  "last_scan": "2027-01-01T22:10:15.593195+00:00",
+  "cursor": 1080,
+  "last_scan": "2027-01-01T22:25:15.198080+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
