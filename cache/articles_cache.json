@@ -1598,8 +1598,10 @@
       "published": "2023-11-17T10:57:00+01:00",
       "modified": "2024-03-27T03:07:28+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6554032927b2f363e0fe8f9b/1711505248505/Refik+Anadol%2C+Machine+Dreams_Space%2C+2022.+Image+courtesy+the+artist.+Photo+%C2%A9+Noor+Riyadh+2022%2C+a+Riyadh+Art+program.jpg?format=1500w",
-      "_hash": "f48bf496996e9bb5f6e1afd13bb4c8dfa621c680da84cc3104e49ab4ede0b2bb",
-      "_fetched_at": "2026-10-28T03:54:23.735779+00:00"
+      "_hash": "5ab422a112c2b2ac3223c311348abaf9b27f061150957faca1eda9c8f91006ee",
+      "_fetched_at": "2027-01-01T16:10:15.817588+00:00",
+      "seo_title": "Ritorna Noor Riyadh il festival di luci d'artista più grande del mondo — ARTBOOMS",
+      "seo_description": "Parte del programma d’arte pubblica Riyadh Art, l’edizione 2023 del festival di light art, Noor Riyadh, tornerà ad illumminare la capitale saudita con 120 luci d'artista.."
     },
     "https://www.artbooms.com/blog/julia-nesis": {
       "url": "https://www.artbooms.com/blog/julia-nesis",
@@ -1609,8 +1611,10 @@
       "published": "2023-11-08T10:58:00+01:00",
       "modified": "2024-03-27T03:04:15+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/65497e61a050aa2bd3fbe5d2/1699315297277/Foto+02-11-23%2C+12+11+08+%281%29.jpg?format=1500w",
-      "_hash": "1393082aca84e6bbca081d5a7f4f11d62126d7f1f53186d7d759a249d6259520",
-      "_fetched_at": "2026-10-28T03:54:22.183762+00:00"
+      "_hash": "be1cccb604f77703c379578040d349861473c581fbab18c327d0baa140a80606",
+      "_fetched_at": "2027-01-01T16:10:14.493749+00:00",
+      "seo_title": "Yulia Nesis che tesse i covoni  e dipinge con le capsule del caffè — ARTBOOMS",
+      "seo_description": "All'artista russa, Yulia Nesis, piacciono gli elementi naturali. Che, per lei, si legano al ricordo nostalgico dell’infanzia. E' il caso, ad esempio, della sua installazione Rotolacampo."
     },
     "https://www.artbooms.com/blog/fotografia-india-trieste": {
       "url": "https://www.artbooms.com/blog/fotografia-india-trieste",
@@ -1620,8 +1624,10 @@
       "published": "2023-11-07T10:58:00+01:00",
       "modified": "2024-03-27T03:00:45+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6535b34cf363944b4e939eb3/1711504845681/Amit+Madeshyia_03.jpg?format=1500w",
-      "_hash": "f77f471161981074431e6955a63dc37255942d12b2c50ae9c60eab6ebf5cb6da",
-      "_fetched_at": "2026-10-28T03:54:20.807493+00:00"
+      "_hash": "65e74a1654b0fbdc671336af241c79758f5e3fa28719883bdfc4caea3480981e",
+      "_fetched_at": "2027-01-01T16:10:13.474059+00:00",
+      "seo_title": "A trieste una grande mostra di fotografia indiana — ARTBOOMS",
+      "seo_description": "La mostra “India oggi. 17 fotografi dall’Indipendenza ai giorni nostri” al Magazzino delle  idee di Trieste  tratteggia la storia e il presente indiano dall'indipendenza  ai giorni nostri"
     },
     "https://www.artbooms.com/blog/paulina-olowska-fondazione-sandretto-re-rebaudengo": {
       "url": "https://www.artbooms.com/blog/paulina-olowska-fondazione-sandretto-re-rebaudengo",
@@ -13575,7 +13581,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1002,
-  "last_scan": "2027-01-01T15:55:12.391298+00:00",
+  "cursor": 1005,
+  "last_scan": "2027-01-01T16:10:12.800159+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
