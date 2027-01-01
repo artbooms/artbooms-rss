@@ -905,8 +905,10 @@
       "published": "2024-10-25T10:52:00+02:00",
       "modified": "2024-10-26T01:47:15+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/671ae98557fdc43b62dd3b06/1729900035197/20-DSC09447%C2%A9photoElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "32361d21ecf1d9d4ba9d02fc9c254b0291cb501e9a7304076ae1df2cec1364f9",
-      "_fetched_at": "2026-10-28T04:38:23.998441+00:00"
+      "_hash": "312eb1dbbb4b3bc6e4d31ef4e377cf3b5f44c2ff93c92d3969ac2882ab239ad4",
+      "_fetched_at": "2027-01-01T21:25:17.249457+00:00",
+      "seo_title": "Shy Society di Drift a Palazzo Strozzi di Firenze — ARTBOOMS",
+      "seo_description": "L’installazione “Shy Society” di Drift nel cortile di Palazzo Strozzi di Firenze, opera pubblica temporanea, è una scultura in cui i fiori sbocciano e danzano al ritmo di RZA."
     },
     "https://www.artbooms.com/blog/berthe-morisot-pittrice-impressionista": {
       "url": "https://www.artbooms.com/blog/berthe-morisot-pittrice-impressionista",
@@ -916,8 +918,10 @@
       "published": "2024-10-24T10:54:00+02:00",
       "modified": "2025-01-10T02:23:46+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6719755cca44790a96103568/1736472226084/14_Berthe+Morisot_Eug%C3%A8ne+Manet+all%E2%80%99isola+di+Wight.jpg?format=1500w",
-      "_hash": "ae83948f273c57c1b04ab1bd036b4b891de18962f406c22e5f33985159fc5f54",
-      "_fetched_at": "2026-10-28T04:38:22.735319+00:00"
+      "_hash": "0ef53ccc794f7822a3a5136ec0bceb3d0631a8b444972e51db658a340124f3d4",
+      "_fetched_at": "2027-01-01T21:25:15.799803+00:00",
+      "seo_title": "Berthe Morisot, l'impressionista sottovalutata — ARTBOOMS",
+      "seo_description": "Berthe Morisot è la meno conosciuta tra gli impressionisti. Penalizzata da una critica misogina Morisot è ora considerata centrale. In occasione dei 150 anni dell'Impressionismo solo in Italia due mostre la celebrano."
     },
     "https://www.artbooms.com/blog/toshihiko-shibuya-mururan": {
       "url": "https://www.artbooms.com/blog/toshihiko-shibuya-mururan",
@@ -927,8 +931,10 @@
       "published": "2024-10-22T10:55:00+02:00",
       "modified": "2024-11-07T23:26:42+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67157d9f133a002dc9ed36a4/1731018402282/illusion+of+color+1.jpg?format=1500w",
-      "_hash": "2eb0860443675219910ae1c7c5b661de829a5c9e0793cf7a6e3cf7edbdb71f75",
-      "_fetched_at": "2026-10-28T04:38:21.584075+00:00"
+      "_hash": "a47798acd2903144605dc77b7bd6cd046f230e3601d73c244602a3174be1e396",
+      "_fetched_at": "2027-01-01T21:25:14.786596+00:00",
+      "seo_title": "Toshihiko Shibuya  in mostra nella costa oceanica giapponese — ARTBOOMS",
+      "seo_description": "Quest'estate ila costa oceanica giapponese, tra architettura e paesaggio, è stata il palcoscenico mozzafiato di due mostre di Toshihiko Shibuya.  Che ha usato i suoi bancali da neve con risultati sorprendenti."
     },
     "https://www.artbooms.com/blog/thomas-schtte-moma": {
       "url": "https://www.artbooms.com/blog/thomas-schtte-moma",
@@ -13701,7 +13707,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1065,
-  "last_scan": "2027-01-01T21:10:14.860352+00:00",
+  "cursor": 1068,
+  "last_scan": "2027-01-01T21:25:14.565425+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
