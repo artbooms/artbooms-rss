@@ -2786,8 +2786,10 @@
       "published": "2022-10-20T10:49:00+02:00",
       "modified": "2024-05-07T00:16:12+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/62d75cc538d676698da3f674/1715033772487/Anselm+Kiefer+portrait.+Photo+credit+Georges+Poncet+%286%29.jpg?format=1500w",
-      "_hash": "a86b254e53942a3d7bd1f9b4973be22682ace30e9953bd43ca038c265fa29454",
-      "_fetched_at": "2026-10-28T02:38:54.858360+00:00"
+      "_hash": "aaf13547f19af3cf2e891f4ce27b8ce5a895cd1f2c99b022b37715109bef3332",
+      "_fetched_at": "2027-01-01T07:10:12.156375+00:00",
+      "seo_title": "il magnifico Kiefer a Palazzo Ducale di Venezia fino a gennaio — ARTBOOMS",
+      "seo_description": "Impossibile non rimanere a bocca aperta di fronte  all’ultima installazione pittorica di Anselm Kiefer.in mostra a Palazzo Ducale. L'esposizione è stata prorogata per il successo e rimarrà a Venezia fino a gennaio."
     },
     "https://www.artbooms.com/blog/daniel-arsham-sculture-bronzee-yorskshire-sculpture-park": {
       "url": "https://www.artbooms.com/blog/daniel-arsham-sculture-bronzee-yorskshire-sculpture-park",
@@ -2797,8 +2799,10 @@
       "published": "2022-10-19T10:55:00+02:00",
       "modified": "2022-10-19T10:55:13+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/634dd42191f197029bba4c43/1666169713980/arsham-3-960x972%402x.jpg?format=1500w",
-      "_hash": "52cc603f7b12ddebe18dc241691eea5db8e3614f0ecc58481c55f1ed7c152071",
-      "_fetched_at": "2026-10-28T02:38:53.482365+00:00"
+      "_hash": "1ed13f8cbcc4f2185c11685f25d196721414104fa92b605c5f5dd16b6235c944",
+      "_fetched_at": "2027-01-01T07:10:10.926391+00:00",
+      "seo_title": "Sculture bronzee di Daniel Arsham allo Yorkshire Sculpture Park — ARTBOOMS",
+      "seo_description": "Le sculture bronzee con cristalli di Daniel Arsham luccicano tra il fogliame autunnale dello Yorkshire Sculpture Park. Dove l'artista espone sei  grandi opere."
     },
     "https://www.artbooms.com/blog/l-ombra-di-caravaggio-film-michele-placido": {
       "url": "https://www.artbooms.com/blog/l-ombra-di-caravaggio-film-michele-placido",
@@ -2808,8 +2812,10 @@
       "published": "2022-10-18T10:52:00+02:00",
       "modified": "2022-10-21T01:52:46+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63487f4351415079d7d4a7ae/1666309966716/POSTER_LOmbraDiCaravaggio_Art%5BMAIN-POSTER%5D.jpg?format=1500w",
-      "_hash": "6166b2e79e2bed409d969ffe6e9712914030176a16235494d2f50a6204097e70",
-      "_fetched_at": "2026-10-28T02:38:52.168977+00:00"
+      "_hash": "3c87d37833e8d710faaf21b60869333578c19225c304566c0b340cdb54d00947",
+      "_fetched_at": "2027-01-01T07:10:09.754469+00:00",
+      "seo_title": "L' Ombra di Caravaggio di Placido al cinema da novembre  — ARTBOOMS",
+      "seo_description": "Michelangelo Merisi detto il Caravaggio sarà al centro del film di Michele Placido L’Ombra  di Caravaggio. Al cinema dal 3 novembre."
     },
     "https://www.artbooms.com/blog/dineo-seshee-bopape-pirelli-hangarbicocca-milano": {
       "url": "https://www.artbooms.com/blog/dineo-seshee-bopape-pirelli-hangarbicocca-milano",
@@ -13361,7 +13367,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 894,
-  "last_scan": "2027-01-01T06:55:08.985766+00:00",
+  "cursor": 897,
+  "last_scan": "2027-01-01T07:10:09.293706+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
