@@ -2060,8 +2060,10 @@
       "published": "2023-03-29T10:56:00+02:00",
       "modified": "2023-06-14T01:58:32+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/642221781c4861330921e5f5/1686700712583/ridLeonardo-Drew-with-Number-360-installation-view-at-Yorkshire-Sculpture-Park-2023.-Courtesy-of-the-artist-Goodman-Gallery-and-Galerie-Lelong-Co.-Photo-%C2%A9-Jonty-Wilde-4.jpg?format=1500w",
-      "_hash": "f01c2d2dbbd1fd4d01a239d0fd26d4add63e86f2c9d86c332a6214ddd6ac9d80",
-      "_fetched_at": "2026-10-28T03:25:01.180849+00:00"
+      "_hash": "985a808efb6b131b9bbc3aac69ddd082bc830ba03161974df67c03ab41ddcb26",
+      "_fetched_at": "2027-01-01T12:40:14.110466+00:00",
+      "seo_title": "L' installazione di Leonardo Drew per lo Yorkshire Sculpture Park — ARTBOOMS",
+      "seo_description": "La nuova installazione di Leonardo Drew per la Cappella dello Yorkshire Sculpture Park, fatta di frammenti di compensato bruciato ssembra un’esplosione devastante congelata nel tempo"
     },
     "https://www.artbooms.com/blog/ai-weiwei-le-ninfee": {
       "url": "https://www.artbooms.com/blog/ai-weiwei-le-ninfee",
@@ -2071,8 +2073,10 @@
       "published": "2023-03-28T10:54:00+02:00",
       "modified": "2023-06-14T01:47:39+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6420adcb92c7a53680b5af5d/1686700059232/waterlilies-ai-weiwei-960x511%402x.jpg?format=1500w",
-      "_hash": "c673f8ca7ea1e96e78e0e4bdef4db5f2cb7ca92fe0c6417ee3d6890f48caaa17",
-      "_fetched_at": "2026-10-28T03:25:00.030252+00:00"
+      "_hash": "fec7018da30048505f2b0833829dc51f11450be2df6407459c612ac162035ca9",
+      "_fetched_at": "2027-01-01T12:40:12.911745+00:00",
+      "seo_title": "Le Ninfee: la più grande opera fatta coi lego da Ai Weiwei, — ARTBOOMS",
+      "seo_description": "Ai Weiwei ha ricreato  “Le Ninfee” (“Water Lilies”) di Clude Monet, coi Lego. L’opera si intitola, “Water lilies #1” ed  è il più grande lavoro, mai realizzato coi mattoncini dall’artista cinese."
     },
     "https://www.artbooms.com/blog/tino-sehgal-this-is-you": {
       "url": "https://www.artbooms.com/blog/tino-sehgal-this-is-you",
@@ -2082,8 +2086,10 @@
       "published": "2023-03-23T10:56:00+01:00",
       "modified": "2023-06-14T02:03:23+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/641bb73562d13f5f0d8d863c/1679537973164/16%28DSC00898%29%C2%A9ElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "5d0d1ed45cf84fbfb648b1c8dfd8057624034ca959708ee6face49dd47189226",
-      "_fetched_at": "2026-10-28T03:24:58.650275+00:00"
+      "_hash": "eebfd17a6d544578d0b604192b8ebaa751616b425ec671f4ad6bc14f3bec7a5a",
+      "_fetched_at": "2027-01-01T12:40:11.664317+00:00",
+      "seo_title": "\"This is You\" di Tino Sehgal a Palazzo Strozzi — ARTBOOMS",
+      "seo_description": "“This is you” di Tino Sehgal, è l’opera più effimera tra quelle esposte a Palazzo Strozzi di Firenze in occasione di “Reaching for the stars”.  Consiste in una canzone cantata ad ogni visitatore per descriverlo."
     },
     "https://www.artbooms.com/blog/pubblicita-coca-cola-artisti": {
       "url": "https://www.artbooms.com/blog/pubblicita-coca-cola-artisti",
@@ -13493,7 +13499,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 960,
-  "last_scan": "2027-01-01T12:25:10.973896+00:00",
+  "cursor": 963,
+  "last_scan": "2027-01-01T12:40:11.360549+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
