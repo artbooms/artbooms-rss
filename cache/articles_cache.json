@@ -1499,8 +1499,10 @@
       "published": "2024-01-24T10:56:00+01:00",
       "modified": "2025-01-11T02:42:53+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/65b03595bc55264b58a62a64/1706046869430/1pauline_boty_signed_photo_john_aston_rrauction.jpg?format=1500w",
-      "_hash": "f34ed11418ee402da70fad1af9dcd6e818a29dae3bdafb9eb065f2ebd51c1383",
-      "_fetched_at": "2026-10-28T04:00:41.161998+00:00"
+      "_hash": "8f8c4f84f15592852435e1a061b72be614cb812f45a6d4fa8c78e9f042d8344f",
+      "_fetched_at": "2027-01-01T16:55:15.775718+00:00",
+      "seo_title": "La rinascita dell’arte Pop di Pauline Boty — ARTBOOMS",
+      "seo_description": "Figura centrale negli Swinging Sixtis londinesi, nonché unica artista donna sulla scena Pop britannica, Paoline Boty, dopo essere stata a lungo dimenticata è tornata di moda."
     },
     "https://www.artbooms.com/blog/anish-kapoor-intelligenza-artificiale": {
       "url": "https://www.artbooms.com/blog/anish-kapoor-intelligenza-artificiale",
@@ -1510,8 +1512,10 @@
       "published": "2024-01-23T10:58:00+01:00",
       "modified": "2024-03-27T03:44:50+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65aef24aa3ea8431c6c3e781/1711507490925/Sala+1E.jpg?format=1500w",
-      "_hash": "1adf8f98a9811c4427f01755972eeb9ed2deaaebaf9793950cc33e1e81ce3ec3",
-      "_fetched_at": "2026-10-28T04:00:39.748469+00:00"
+      "_hash": "aa48bf092a2d9a19a8d25e7654f1688bd6cb229ee0d29f2424f8e42549e46609",
+      "_fetched_at": "2027-01-01T16:55:14.519204+00:00",
+      "seo_title": "Anche l'opera di Anish Kapoor è stata usata per insegnare all'IA  — ARTBOOMS",
+      "seo_description": "Sono 16mila gli artisti inseriti in un documento al centro di una causa legale intentata negli USA contro le aziende dell’Intelligenza Artificiale. Tra loro Anish Kapoor, che è ancora in mostra a Firenze, e diversi italiani."
     },
     "https://www.artbooms.com/blog/jeff-wall-fondazione-beyeler": {
       "url": "https://www.artbooms.com/blog/jeff-wall-fondazione-beyeler",
@@ -1521,8 +1525,10 @@
       "published": "2024-01-18T10:56:00+01:00",
       "modified": "2024-03-27T03:37:22+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65a866c169536f553332963a/1711507042557/image002.jpg?format=1500w",
-      "_hash": "9f24d7080279f9587d60f6906b2dd86f081069072dec8ce79bfafc66a938444a",
-      "_fetched_at": "2026-10-28T04:00:38.577063+00:00"
+      "_hash": "c2b0e201651ff01f9d9e72967f74d97c3f724721b308ed41eac5333037d65e1f",
+      "_fetched_at": "2027-01-01T16:55:13.280897+00:00",
+      "seo_title": "In Svizzera dopo 20 anni la grande fotografia di Jeff Wall — ARTBOOMS",
+      "seo_description": "Jeff Wall sarà protagonista di un’importante mostra alla Fondazione Beyeler. L’esposizione, è la prima in Svizzera dopo 20 anni per l'artista che mischia alla fotografia riferimenti a pittura, cinema e teatro."
     },
     "https://www.artbooms.com/blog/pubblico-dominio-topolino": {
       "url": "https://www.artbooms.com/blog/pubblico-dominio-topolino",
@@ -13593,7 +13599,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1011,
-  "last_scan": "2027-01-01T16:40:12.978127+00:00",
+  "cursor": 1014,
+  "last_scan": "2027-01-01T16:55:12.705313+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
