@@ -3578,8 +3578,10 @@
       "published": "2022-01-11T10:56:00+01:00",
       "modified": "2022-01-24T00:04:56+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61ca59c9b4728f3610f01456/1642979096035/1alex-chinneck-1.jpg?format=1500w",
-      "_hash": "021da4492d955750fc0e3e8fad0a6a34f035074de794c70438bc18504c8c267e",
-      "_fetched_at": "2026-10-28T01:48:33.780351+00:00"
+      "_hash": "aa64f8e082c3e41db3c44382b7cd6b9348295ca7774a0e8a400b5260c82c8f85",
+      "_fetched_at": "2027-01-01T01:10:09.834519+00:00",
+      "seo_title": "\"A spring  in your step\" la spettacolare scala di Alex Chinneck in UK — ARTBOOMS",
+      "seo_description": "A spring in your step di Alex Chinneck è una scala alta 25 metri, che alla sommità si divide in tre ellissi, simili a stelle filanti o a nastro da pacchi. La monumentale scultura è stata installata a Bringhton in Inghilterra."
     },
     "https://www.artbooms.com/blog/monet-musee-marmottan": {
       "url": "https://www.artbooms.com/blog/monet-musee-marmottan",
@@ -3589,8 +3591,10 @@
       "published": "2021-12-22T11:09:00+01:00",
       "modified": "2022-01-17T01:29:29+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61c26cb917d0ca1094b0e67a/1642379369870/1-05_Passeggiata+vicino+ad+Argenteuil.jpg?format=1500w",
-      "_hash": "2bb91eaea0205501683dea710011c9c31a39dbbbd063c442c03922cd9f99c395",
-      "_fetched_at": "2026-10-28T01:48:32.388892+00:00"
+      "_hash": "9934c034e7a9865dda85aa4e785d03727f9bcc2ea749df4165bfa60618494bd4",
+      "_fetched_at": "2027-01-01T01:10:08.785889+00:00",
+      "seo_title": "I dipinti preferiti di Monet dal Musee Marmottan — ARTBOOMS",
+      "seo_description": "Claude Monet non si era mai voluto separare da 57 dipinti, che teneva appesi alle pareti della sua dimora di Giverny in Normandia. Erano i suoi preferiti. Quei capolavori adesso sono  conservati al Musée Marmottan di Parigi."
     },
     "https://www.artbooms.com/blog/sun-yuan-peng-yu-i-m-here": {
       "url": "https://www.artbooms.com/blog/sun-yuan-peng-yu-i-m-here",
@@ -3600,8 +3604,10 @@
       "published": "2021-12-17T10:51:00+01:00",
       "modified": "2022-01-17T01:48:43+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61abff132a5a2d65401a5ea9/1642380523878/Sun-Peng1.jpg?format=1500w",
-      "_hash": "0283d0ec14d0d43685621e5aba0da236f0b8c0b15a713d55e4e343a4fea530ea",
-      "_fetched_at": "2026-10-28T01:48:30.832120+00:00"
+      "_hash": "2bfd87603d909c9ff7fa40c81ff2c08bd9a1f95c2f170006c45d31c143b8222a",
+      "_fetched_at": "2027-01-01T01:10:07.774474+00:00",
+      "seo_title": "\"I'm here\": Il terrorista voyeur e insicuro di Sun Yuan & Peng Yu — ARTBOOMS",
+      "seo_description": "“I’m here” fa parte del vasto filone delle sculture iperrealiste firmate da Sun Yuan e Peng Yu.  Rappresenta un mediorientale, vestito con abiti tradizionali e armato di tutto punto. L’uomo, spia da un buco nel muro chi entra e chi esce."
     },
     "https://www.artbooms.com/blog/max-magaldi-scultura-sonora": {
       "url": "https://www.artbooms.com/blog/max-magaldi-scultura-sonora",
@@ -13217,7 +13223,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 822,
-  "last_scan": "2027-01-01T00:55:06.603398+00:00",
+  "cursor": 825,
+  "last_scan": "2027-01-01T01:10:07.100514+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
