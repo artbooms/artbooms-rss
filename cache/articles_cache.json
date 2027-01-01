@@ -1730,8 +1730,10 @@
       "published": "2023-07-13T10:54:00+02:00",
       "modified": "2024-03-27T02:20:10+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/64af4f60600df92300d8c2e4/1689210720499/T12200_10.jpg?format=1500w",
-      "_hash": "03802e80cf44857b81bcec89831d0d2bfb94d741cdcc4813907659fe3e8a3806",
-      "_fetched_at": "2026-10-28T03:45:59.250946+00:00"
+      "_hash": "c734ac70567caa39abd610f3929875b4e8f5a9904d19b0651e40b799632e56bd",
+      "_fetched_at": "2027-01-01T15:10:16.213394+00:00",
+      "seo_title": "La \"Venere degli stracci\" di Napoli di Pistoletto è stata bruciata — ARTBOOMS",
+      "seo_description": "La nuova versione della “Venere degli Stracci” di Michelangelo Pistoletto per Napoli è andata in cenere. Le indagini si sono  concentrate su un senza fissa dimora della città. Ma cosa significa l'opera"
     },
     "https://www.artbooms.com/blog/eva-jospin-scultura-paesaggio": {
       "url": "https://www.artbooms.com/blog/eva-jospin-scultura-paesaggio",
@@ -1741,8 +1743,10 @@
       "published": "2023-07-11T10:54:00+02:00",
       "modified": "2024-03-27T02:17:54+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/64ac878cd99039240d07bf3d/1711502274937/BIG_EVJO2023_VEdd.jpg?format=1500w",
-      "_hash": "fcfc7aeaca6973c5aaf04a14f634edabf52e7abde5c0605ab82507fcc67ec8b6",
-      "_fetched_at": "2026-10-28T03:45:57.915435+00:00"
+      "_hash": "f34de5864889471c645b8b75bdebed65c7d96584f7b0ee524c7ea3032af2dab0",
+      "_fetched_at": "2027-01-01T15:10:15.197200+00:00",
+      "seo_title": "Tra genuinità e artificio i paesaggi scolpiti da Eva Jospin — ARTBOOMS",
+      "seo_description": "Con una passione per le curiosità della storia e per il tema del paesaggio, l’artista, Eva Jospin, dopo essersi aggiudicata la prestigiosa Carte Blanche è in mostra a San Gimignano  ed Avignone"
     },
     "https://www.artbooms.com/blog/james-lee-byars-pirelli-hangar-bicocca": {
       "url": "https://www.artbooms.com/blog/james-lee-byars-pirelli-hangar-bicocca",
@@ -1752,8 +1756,10 @@
       "published": "2023-07-04T10:57:00+02:00",
       "modified": "2024-03-27T04:07:31+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/64a356f34d579176f29e9fbe/1711508851040/JB+155.jpg?format=1500w",
-      "_hash": "5c146babdfbd6dd8b5df174f8d16aa94d10152adce833d5328a86230b85eac19",
-      "_fetched_at": "2026-10-28T03:45:56.047761+00:00"
+      "_hash": "3ecc7cfa4d2e880a66879155ae09c3f13232bb8f8d9d1b7e941f3f082f64eee2",
+      "_fetched_at": "2027-01-01T15:10:13.112251+00:00",
+      "seo_title": "Da ottobre al Pirelli Hangar Bicocca di Milano, James Lee Byars — ARTBOOMS",
+      "seo_description": "James Lee Byars è stato una figura enigmatica ed amata nel panormama dell'arte contemporanea. Al Pirelli Hangar Bicocca di Milano si terrà\nuna sua mostra di opere monumentali. La prima dalla scomparsa."
     },
     "https://www.artbooms.com/blog/donazione-gemma-de-angelis-testa-ca-pesaro": {
       "url": "https://www.artbooms.com/blog/donazione-gemma-de-angelis-testa-ca-pesaro",
@@ -13553,7 +13559,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 990,
-  "last_scan": "2027-01-01T14:55:11.973303+00:00",
+  "cursor": 993,
+  "last_scan": "2027-01-01T15:10:12.562340+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
