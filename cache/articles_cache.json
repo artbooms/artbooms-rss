@@ -938,8 +938,10 @@
       "published": "2024-10-15T10:55:00+02:00",
       "modified": "2025-03-05T23:21:56+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/670daaaa6812354c6aefc042/1728948906722/22320_0233_PRESS-2000x1125.jpg?format=1500w",
-      "_hash": "a926b231fee6632101d3c69a3062e0813de005354e54c2a7db1db7ae0dac57b1",
-      "_fetched_at": "2026-10-28T04:36:18.771634+00:00"
+      "_hash": "d12796eb779fa7d9d208f8f7d24c5861b3c2980a88684b03d1245201f7b49af5",
+      "_fetched_at": "2027-01-01T21:10:17.186098+00:00",
+      "seo_title": "Settant’anni di Thomas Schütte in tre mostre — ARTBOOMS",
+      "seo_description": "In occasione dei 70 anni di Thomas Schütte il Moma di New York ripercorre la sua carriera cinquantennale con una mostra. Ma anche la Beyeler Foundation ricorda l'evento e Punta della Dogana lo celebrerà  la prossima primavera. Ma chi è Schütte?"
     },
     "https://www.artbooms.com/blog/la-chola-poblete": {
       "url": "https://www.artbooms.com/blog/la-chola-poblete",
@@ -949,8 +951,10 @@
       "published": "2024-10-10T10:55:00+02:00",
       "modified": "2025-01-10T02:30:55+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6707193642e664783d16b5d5/1736472655835/La+Chola+Poblete%2C+2022.jpg?format=1500w",
-      "_hash": "295608b6bbb2191d85a60a4269378c55579e648fc6aa96a2e007aef1c96ad94e",
-      "_fetched_at": "2026-10-28T04:36:17.365509+00:00"
+      "_hash": "aad42f9df99985a9c49d4ddff0fe012e1ccaaaf29a948ba5d62700e6043232a6",
+      "_fetched_at": "2027-01-01T21:10:16.164728+00:00",
+      "seo_title": "La Chola Poblete l'artista indigena e queer sulla cresta dell’onda — ARTBOOMS",
+      "seo_description": "La Chola Poblete, è oggi un artista in ascesa. La partecipazione alla Biennale di Venezia 2024 non è venuta da sola. E, dopo essere diventata “Artist of the Year” di Deutsche Bank, il Mudec di Milano le dedica la  mostra  “Guaymallénal”."
     },
     "https://www.artbooms.com/blog/bharti-kher-yorkshire-sculpture-park": {
       "url": "https://www.artbooms.com/blog/bharti-kher-yorkshire-sculpture-park",
@@ -960,8 +964,10 @@
       "published": "2024-10-06T02:25:19+02:00",
       "modified": "2024-10-13T00:52:06+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6701de207244a163e48b742e/1728773526348/Bharti-Kher-Ancestor-2022-detail.-Courtesy-the-artist-Hauser-Wirth-Nature-Morte-and-Perrotin.-Photo-c-Jonty-Wilde-courtesy-Yorkshire-Sculpture-Park_4.jpg?format=1500w",
-      "_hash": "8dfb9afcf0a9c776474f98cc0af089a1d4853f8a32227b148605521ac981c22d",
-      "_fetched_at": "2026-10-28T04:36:16.013103+00:00"
+      "_hash": "c3f968ac96d62f2a37cbacbb7983febc08730d8a2e2e39707db2fe2bdcd463ee",
+      "_fetched_at": "2027-01-01T21:10:15.142901+00:00",
+      "seo_title": "L’equilibrio instabile dell’opera di Bharti Kher  — ARTBOOMS",
+      "seo_description": "Nell'opera di Bharti Kher si può scorgere l'equilibrio instabile tra volontà e imprevedibilità del fato. L'artista anglo-indiana è ora in mostra allo Yorkshire Sculpture Park."
     },
     "https://www.artbooms.com/blog/helen-frankenthaler-palazzo-strozzi-firenze": {
       "url": "https://www.artbooms.com/blog/helen-frankenthaler-palazzo-strozzi-firenze",
@@ -13695,7 +13701,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1062,
-  "last_scan": "2027-01-01T20:55:14.400100+00:00",
+  "cursor": 1065,
+  "last_scan": "2027-01-01T21:10:14.860352+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
