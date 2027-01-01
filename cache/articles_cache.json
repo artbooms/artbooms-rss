@@ -1433,8 +1433,10 @@
       "published": "2024-02-07T10:57:00+01:00",
       "modified": "2024-02-07T10:57:26+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65c2c9b75cde300de61574ab/1707299846341/THE-RIVUS-ALTUS-CRONORAMA-by-MAX-FARINA.gif?format=1500w",
-      "_hash": "603ba20682bacf3361714cd30b03a0b81ab08b81fd9c71915af09bc1d6d82971",
-      "_fetched_at": "2026-10-28T04:04:52.653274+00:00"
+      "_hash": "e9b28d3f64664cde504eb87b386d88f6e4149833682a4696363420ffb446d520",
+      "_fetched_at": "2027-01-01T17:25:16.163721+00:00",
+      "seo_title": "La Venezia iconica di Max Farina fatta con oltre  60mila fotografie — ARTBOOMS",
+      "seo_description": "Il fotografo Max Farina ha impiegato 10 anni e collezionato 60.557 immagini per realizzare  “The Rivus Altus Cronorama\", in cui il panorama più iconico di Venezia  si compone di migliaia di scatti, come un puzzle."
     },
     "https://www.artbooms.com/blog/stranieri-ovunque-biennale-arte-venezia": {
       "url": "https://www.artbooms.com/blog/stranieri-ovunque-biennale-arte-venezia",
@@ -1444,8 +1446,10 @@
       "published": "2024-02-06T10:50:00+01:00",
       "modified": "2024-04-25T03:02:11+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65bee8b88e40ce23d03006be/1714006931556/3ridM_Claire+Fontaine_1.jpg?format=1500w",
-      "_hash": "4baca8eaa755ed5370d1e6fc604b081c9433386b5b80c8a40c0528d5e9780762",
-      "_fetched_at": "2026-10-28T04:04:51.351464+00:00"
+      "_hash": "bedc9043d9bbdab2404b569b531c46135641c63521316677db25f994903b44b5",
+      "_fetched_at": "2027-01-01T17:25:14.727827+00:00",
+      "seo_title": "Stranieri Ovunque| la Biennale dei parenti di Adriano Pedrosa — ARTBOOMS",
+      "seo_description": "“Stranieri Ovunque – Foreigners Everywhere”, la 60 Esposizione Internazionale d’Arte della Biennale di Venezia, curata da Adriano Pedrosa, esporrà tra gli altri un gruppoo di artisti legati da vincoli di sangue e tanti indigeni."
     },
     "https://www.artbooms.com/blog/vera-molnar": {
       "url": "https://www.artbooms.com/blog/vera-molnar",
@@ -1455,8 +1459,10 @@
       "published": "2024-02-01T10:58:00+01:00",
       "modified": "2025-01-11T02:54:07+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65bac9b1da3aac155d4c48c1/1736560447388/65afcc80c578c4abee441a55_3_Hypertransformation+Diptyque+I-II_1974-1979_courtesy+of+the+Hungarian.jpg?format=1500w",
-      "_hash": "93cb09fb29de356340f9809092c7b41481c24aca38fd8b91fb5a9f19607f3164",
-      "_fetched_at": "2026-10-28T04:04:50.075013+00:00"
+      "_hash": "d63d843823b23c8304f8826534d5a2b0fd57ab27725e4c2e67767c152b02cf15",
+      "_fetched_at": "2027-01-01T17:25:13.525628+00:00",
+      "seo_title": "Vera Molnar, che usava l'IA per fare arte negli anni '60 — ARTBOOMS",
+      "seo_description": "Pioniere dell’arte generativa e della computer-art, Vera Molnar, anticipa l’uso dell’IA nelle arti visive. Lei infatti, si è servita di un computer per fare arte dal 1968, ma già prima utilizzava gli algoritmi"
     },
     "https://www.artbooms.com/blog/chiara-camoni-pirelli-hangar-bicocca": {
       "url": "https://www.artbooms.com/blog/chiara-camoni-pirelli-hangar-bicocca",
@@ -13605,7 +13611,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1017,
-  "last_scan": "2027-01-01T17:10:13.211617+00:00",
+  "cursor": 1020,
+  "last_scan": "2027-01-01T17:25:12.892092+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
