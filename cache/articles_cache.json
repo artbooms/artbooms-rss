@@ -1763,8 +1763,10 @@
       "published": "2023-06-27T10:55:00+02:00",
       "modified": "2024-03-27T02:12:23+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/649a1c01a703c320fecf73dd/1711501943254/Pivi+-+One+cup+of+Cappuccino+then+I+go_Crediti+l_artista.jpg?format=1500w",
-      "_hash": "927bc7fc579fe6b739d3d7d7141a579025b5f4e3e47d10ae337dff7b3f2cf720",
-      "_fetched_at": "2026-10-28T03:43:52.821243+00:00"
+      "_hash": "55ef60eb3038ee60a43a52ed04bd14cba5b941258dde0c9c7d833b0702d36ea4",
+      "_fetched_at": "2027-01-01T14:55:14.794351+00:00",
+      "seo_title": "La Donazione Gemma De Angelis Testa che cambia Ca’ Pesaro — ARTBOOMS",
+      "seo_description": "La Donazione Gemma De Angelis Testa, adesso in mostra alla Galleria Internazionale d’Arte Moderna di Ca’ Pesaro a Venezia, si compone di di 105 opere d’arte contemporanea. Il prezioso e cospicuo lascito viene della moglie del pubblicitario Armando  Testa"
     },
     "https://www.artbooms.com/blog/jean-michel-basquiat-modena-paintings": {
       "url": "https://www.artbooms.com/blog/jean-michel-basquiat-modena-paintings",
@@ -1774,8 +1776,10 @@
       "published": "2023-06-21T10:53:00+02:00",
       "modified": "2024-03-27T02:08:58+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6492248a93da2b3484e6a8a2/1711501738487/Basquiat_Devil_1982_LAC_300x144mm.jpg?format=1500w",
-      "_hash": "81cb476494fc8b968673897626dd9e624da9bdc4f08262b018546436f62e7c67",
-      "_fetched_at": "2026-10-28T03:43:51.909573+00:00"
+      "_hash": "b0fade4f62eee27c850357e0b81fc5ea1aab05aa8789d1de761dee4ba86f8799",
+      "_fetched_at": "2027-01-01T14:55:13.458609+00:00",
+      "seo_title": "“Modena Paintings” di Basquiat alla Fondazione Beyeler — ARTBOOMS",
+      "seo_description": "Jean-Michel Basquiat li dipinse in soli otto giorni a Modena, in Italia. Sono passati alla storia come i “Modena Paintings”. La Fondation Beyeler di Basilea li ha riuniti per la prima volta."
     },
     "https://www.artbooms.com/blog/katsumi-sakakur-the-life-of-hokusai": {
       "url": "https://www.artbooms.com/blog/katsumi-sakakur-the-life-of-hokusai",
@@ -1785,8 +1789,10 @@
       "published": "2023-06-20T10:53:00+02:00",
       "modified": "2024-03-27T02:06:15+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/648a406ce4d8e875d399d165/1711501575893/05_Hokusai_kanesaka+bassa.jpeg?format=1500w",
-      "_hash": "e8fe603497350fd2608c55e2b0877e50c001cca9fbb663e28961ccb19a574839",
-      "_fetched_at": "2026-10-28T03:43:50.510415+00:00"
+      "_hash": "2a9afc33fea6b62f27024ba6eee7e3e708d608ee3c36c9d73b4cd06a1dee38f9",
+      "_fetched_at": "2027-01-01T14:55:12.420470+00:00",
+      "seo_title": "Il sorprendente \"The Life of Hokusai\" di Katsumi Sakakura — ARTBOOMS",
+      "seo_description": "“The Life of Hokusai” sarà un'anteprima e una sorpresa. Uno spettacolo dal ritmo sincopato, che racconta la vita di  Katsushika Hokusai, con lo stile adrenalinico del famoso performer Katsumi Sakakura."
     },
     "https://www.artbooms.com/blog/florentijn-hofman-double-ducks": {
       "url": "https://www.artbooms.com/blog/florentijn-hofman-double-ducks",
@@ -13547,7 +13553,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 987,
-  "last_scan": "2027-01-01T14:40:11.970820+00:00",
+  "cursor": 990,
+  "last_scan": "2027-01-01T14:55:11.973303+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
