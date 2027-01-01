@@ -1367,8 +1367,10 @@
       "published": "2024-02-22T10:49:00+01:00",
       "modified": "2025-12-01T03:19:39+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65d67e10b6cc2607ec5af031/1764555579877/MC34-1333x2000.jpg?format=1500w",
-      "_hash": "17d5c3360a68ee2348bb8cfb3ba710ea4d8566cd90d028c5a8d19506101a8c27",
-      "_fetched_at": "2026-10-28T04:09:04.369917+00:00"
+      "_hash": "562e69afec9f8b91e9296459dc3c6fd66d52039aa77f8a3a34ec27efa15b1a36",
+      "_fetched_at": "2027-01-01T17:55:16.342586+00:00",
+      "seo_title": "Gli arazzi di Melissa Cody navajo e contemporanei al PS1 — ARTBOOMS",
+      "seo_description": "Melissa Cody crea  arazzi dai colori vivaci, che mixano  simboli Navajo, elementi di storia personale e di cultura pop. Cody sarà in mostra al MoMA PS1 di NYC."
     },
     "https://www.artbooms.com/blog/arcangelo-sassolino-no-memory-without-loss": {
       "url": "https://www.artbooms.com/blog/arcangelo-sassolino-no-memory-without-loss",
@@ -1378,8 +1380,10 @@
       "published": "2024-02-21T10:59:00+01:00",
       "modified": "2024-02-21T10:59:10+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65d533802fb63e612502ea4f/1708509550918/unnamed+%288%29.jpg?format=1500w",
-      "_hash": "23c8fb6d454cd7ec2d038d2dbcbfe96f17f367c8193f97a4933e676b4460ba5e",
-      "_fetched_at": "2026-10-28T04:09:03.284344+00:00"
+      "_hash": "6799377fe7ad8a19d8a2f1ba5d25d79754fa3d431ba568d9bfbe09e9c3767995",
+      "_fetched_at": "2027-01-01T17:55:15.105776+00:00",
+      "seo_title": "”No Memory without Loss” di Arcangelo Sassolino — ARTBOOMS",
+      "seo_description": "L' opera ”No Memory without Loss” di Arcangelo Sassolino parla dell’inevitabilità della perdita, attraverso un disco rotante ricoperto di pittura ad olio ad alta viscosità, in perenne movimento e caduta."
     },
     "https://www.artbooms.com/blog/papa-biennale-di-venezia-2024": {
       "url": "https://www.artbooms.com/blog/papa-biennale-di-venezia-2024",
@@ -1389,8 +1393,10 @@
       "published": "2024-02-15T10:54:00+01:00",
       "modified": "2024-02-15T23:28:59+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65cd59acc021826a2dbdf3fd/1708036139365/Padiglione+Centrale_Giardini_Photo+by+Francesco+Galli.jpg?format=1500w",
-      "_hash": "51460b828e9a7c3c7bf29e906e896a9e5855c32342f635546f3223350a920808",
-      "_fetched_at": "2026-10-28T04:09:01.909111+00:00"
+      "_hash": "4b82507a35daa281d3a89a0d077b691f2b849c9a3d491ee402607d037084b079",
+      "_fetched_at": "2027-01-01T17:55:13.833994+00:00",
+      "seo_title": "Il Papa visiterà la Biennale di Venezia. Sarà la prima in assoluto — ARTBOOMS",
+      "seo_description": "Quando Papa Francesco farà tappa al Padiglione della Santa Sede della 60 Esposizione Internazionale d’Arte sarà una data storica. E’ infatti la prima volta in assoluto che un papa visita la Biennale di Venezia."
     },
     "https://www.artbooms.com/blog/ernst-scheidegger-ritratti-artisti": {
       "url": "https://www.artbooms.com/blog/ernst-scheidegger-ritratti-artisti",
@@ -13617,7 +13623,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1023,
-  "last_scan": "2027-01-01T17:40:13.479988+00:00",
+  "cursor": 1026,
+  "last_scan": "2027-01-01T17:55:13.386621+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
