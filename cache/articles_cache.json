@@ -2687,8 +2687,10 @@
       "published": "2022-11-08T10:52:00+01:00",
       "modified": "2022-11-08T10:52:48+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/635c147919df2627cab37a83/1667901168628/eliasson-1-960x640%402x.jpg?format=1500w",
-      "_hash": "9f1854b515d139b8349c61460f6cd51194620d560dc4e7c2ca4decb4f54a6242",
-      "_fetched_at": "2026-10-28T02:45:12.060233+00:00"
+      "_hash": "f7d98b03781a960621ce4b75f97966b9183d2af18ce389f7dba52eb0050dcc7f",
+      "_fetched_at": "2027-01-01T07:55:12.111671+00:00",
+      "seo_title": "L'enorme installazione di Olafur Eliasson in Qatar — ARTBOOMS",
+      "seo_description": "Olafur Eliasson ha  recentemente presentato un’installazione drammatica e minimale nel paesagggio desertico  del Qatar. La scultura si intitola Shadows Travelling on the Sea of the Day - Le ombre viaggiano sul mare del giorno-"
     },
     "https://www.artbooms.com/blog/nakagin-capsule-tower-fotografie-interni-noritaka-minami": {
       "url": "https://www.artbooms.com/blog/nakagin-capsule-tower-fotografie-interni-noritaka-minami",
@@ -2698,8 +2700,10 @@
       "published": "2022-11-05T10:57:00+01:00",
       "modified": "2022-11-05T00:53:49+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/6365a6082ff5e829c31a0779/1667606024815/minami-7-960x770%402x.jpg?format=1500w",
-      "_hash": "59a70eaa39092a59f0a4695b911fae04dca11d9d449fb1f307fe4ffec6fab7e9",
-      "_fetched_at": "2026-10-28T02:45:11.171766+00:00"
+      "_hash": "7509ff14b9abadd4d07882078e439acc0f59d35b8622537c47b21cf2ca1d53eb",
+      "_fetched_at": "2027-01-01T07:55:10.930610+00:00",
+      "seo_title": "Le foto degli interni di Nakagin Capsule Tower di Noritaka Minami  — ARTBOOMS",
+      "seo_description": "La demolizione della Nakagin Capsule Tower di Tokyo sarà ultimata con la fine dell’anno.  Per questo le foto degli interni scattare da Noritaka Minami sono una testimonianza preziosa di quest'edificio iconico."
     },
     "https://www.artbooms.com/blog/noor-riyadh-installazioni-luminose-arabia-saudita": {
       "url": "https://www.artbooms.com/blog/noor-riyadh-installazioni-luminose-arabia-saudita",
@@ -2709,8 +2713,10 @@
       "published": "2022-11-03T10:51:00+01:00",
       "modified": "2022-11-03T10:51:41+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6362f21c4a13ab77666dae26/1667469101790/SpY%2C+Earth%2C+2021.+Image+courtesy+the+artist.+Copyright+Noor+Riyadh+2022%2C+a+Riyadh+Art+program..JPG?format=1500w",
-      "_hash": "49ee25931035aeabd19a38a5b2b3f207725ae42ac1c92abd4a2e76bc3c8b2b5c",
-      "_fetched_at": "2026-10-28T02:45:09.820518+00:00"
+      "_hash": "3e1cc6ee30f59874b63d169ee68a43d8e0ba6e3ab6ba14dd52ae27f1d4235402",
+      "_fetched_at": "2027-01-01T07:55:09.678729+00:00",
+      "seo_title": "Noor Riyadh il festival della light art dell'Arabia Saudita — ARTBOOMS",
+      "seo_description": "Noor Riyadh il festival di installazioni luminose dell'Arabia Saudita è una mostra estesa, costituita soprattutto da opere d’arte pubblica). Che  \ncolpisce sia per il numero di artisti chiamati a partecipare che per la quantità e qualità dei progetti."
     },
     "https://www.artbooms.com/blog/the-mastaba-christo-jeanne-claude-nft": {
       "url": "https://www.artbooms.com/blog/the-mastaba-christo-jeanne-claude-nft",
@@ -13379,7 +13385,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 903,
-  "last_scan": "2027-01-01T07:40:09.503562+00:00",
+  "cursor": 906,
+  "last_scan": "2027-01-01T07:55:09.271598+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
