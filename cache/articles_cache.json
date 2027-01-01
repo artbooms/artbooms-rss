@@ -2225,8 +2225,10 @@
       "published": "2023-02-22T10:55:00+01:00",
       "modified": "2023-06-14T02:43:57+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63ed70f53f072e4f40726004/1686703437460/lynette_yiadom-boakye_cream_taste_2013.width-1200.jpg?format=1500w",
-      "_hash": "992f0d5a13c109b89a9eab9e1001ec98e9e598caeae231ee69f86135f0ca6eda",
-      "_fetched_at": "2026-10-28T03:14:33.460342+00:00"
+      "_hash": "38bfc844094d939757085b4de78a79593eeaadefc13f839ed99a46c473f1bcb8",
+      "_fetched_at": "2027-01-01T11:25:13.506034+00:00",
+      "seo_title": "Lynette Yiadom-Boakye la ritrattista che non fa ritratti — ARTBOOMS",
+      "seo_description": "Lynette Yiadom-Boakye, pittrice inglese,  è una ritrattista anomala. Perchè non fa ritratti. Lei dipinge solo personaggi immaginari."
     },
     "https://www.artbooms.com/blog/jeff-koons-balloon-dog-rotto": {
       "url": "https://www.artbooms.com/blog/jeff-koons-balloon-dog-rotto",
@@ -2236,8 +2238,10 @@
       "published": "2023-02-21T10:54:00+01:00",
       "modified": "2025-12-07T05:00:11+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63f3ee81145ef9587e8918af/1765080011403/jeff-koons-balloon-dog-broken.jpg?format=1500w",
-      "_hash": "4a7a2bc85ffd6fd8b36a7ee35d7c28b00e4fc5cfcd592fd1f9ea3031f191908f",
-      "_fetched_at": "2026-10-28T03:14:32.080306+00:00"
+      "_hash": "94427b141aab0453d4d18404d90a017e303b17fbe66b5d61a52e2f9383cb4945",
+      "_fetched_at": "2027-01-01T11:25:12.236274+00:00",
+      "seo_title": "La gente vuole comprare il Balloon Dog di Jeff Koons rotto — ARTBOOMS",
+      "seo_description": "Un Balloon Dog in porcellana di Jeff Koons è andata in frantumi a Miami (Florida). Per aggiudicarsi i pezzi si sono già candidati in molti."
     },
     "https://www.artbooms.com/blog/teamlab-floating-flower-garden": {
       "url": "https://www.artbooms.com/blog/teamlab-floating-flower-garden",
@@ -2247,8 +2251,10 @@
       "published": "2023-02-16T10:56:00+01:00",
       "modified": "2023-06-14T02:48:13+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63dae4aec2651f343ea4bf90/1686703693419/Floating+Flower+Garden_planets_00.jpg?format=1500w",
-      "_hash": "0b35e02196aba87c93110d6d154c7028463cecf959529fbdc2ac704ea16a5a23",
-      "_fetched_at": "2026-10-28T03:14:30.631086+00:00"
+      "_hash": "668e51fcb7df68f17a16cbbdc7d48a196c81a83d4c1a04490370034e8c2af3b4",
+      "_fetched_at": "2027-01-01T11:25:10.992071+00:00",
+      "seo_title": "Floating Flower Garden: il giardino di orchidee di Teamlab — ARTBOOMS",
+      "seo_description": "Ecco il \"Floating Flower Garden\" del collettivo di artisti Teamlab. Un opera che è anche un giardino. Sospeso."
     },
     "https://www.artbooms.com/blog/banksy-valentine-day-mascara": {
       "url": "https://www.artbooms.com/blog/banksy-valentine-day-mascara",
@@ -13463,7 +13469,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 945,
-  "last_scan": "2027-01-01T11:10:10.801317+00:00",
+  "cursor": 948,
+  "last_scan": "2027-01-01T11:25:10.578225+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
