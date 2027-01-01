@@ -674,8 +674,10 @@
       "published": "2025-03-05T10:55:00+01:00",
       "modified": "2025-03-05T10:55:36+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67c79c70608a97160dae7a30/1741168536768/1.+Fergus+Greer%2C+Leigh+Bowery+Session+I+Look+2+1988+%C2%A9+Fergus+Greer.+Courtesy+The+Michael+Hoppen+Gallery.jpg?format=1500w",
-      "_hash": "2c239ad9e682944e79ec368e9733cd73179a06a47d5d3c4594300371217ab983",
-      "_fetched_at": "2026-10-28T04:53:03.601096+00:00"
+      "_hash": "b1709743d8952a9fffe77bef34bd82bc6bfa62d5cb2038c809826516d334f440",
+      "_fetched_at": "2027-01-01T23:10:18.654196+00:00",
+      "seo_title": "L’opera elusiva di Leigh Bowery alla Tate Modern di Londra — ARTBOOMS",
+      "seo_description": "Lo stilista e performer Leigh Bowery è difficile da inquadrare. Ma questa elusività l'ha penalizzato, per questo la Tate Modern adesso lo celebra.. Trent'anni dopo la sua morte."
     },
     "https://www.artbooms.com/blog/yukinori-yanagi-pirelli-hangar-bicocca-milano": {
       "url": "https://www.artbooms.com/blog/yukinori-yanagi-pirelli-hangar-bicocca-milano",
@@ -685,8 +687,10 @@
       "published": "2025-02-28T10:56:00+01:00",
       "modified": "2025-02-28T10:56:45+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67c0ef21e47fac5258588d28/1740736605089/Hinomaru+Illumination+at+Momoshima.jpg?format=1500w",
-      "_hash": "6d1fbe22d5c8209ed588681d22a55a7f30b54bfd50e0b5708391f4c2abd63d04",
-      "_fetched_at": "2026-10-28T04:53:02.466635+00:00"
+      "_hash": "9d339901dd722f143349abba33080cc4513e95b07a4e2182793e6671c0b18968",
+      "_fetched_at": "2027-01-01T23:10:17.426772+00:00",
+      "seo_title": "La prima europea di Yukinori Yanagi al Pirelli Hangar Bicocca — ARTBOOMS",
+      "seo_description": "La mostra “Icarus” di Yukinori Yanagi, in marzo al Pirelli Hangar Bicocca di Milano, sarà la prima antologica mai dedicata in Europa all'artista giapponese."
     },
     "https://www.artbooms.com/blog/luisa-gagliardi-artist": {
       "url": "https://www.artbooms.com/blog/luisa-gagliardi-artist",
@@ -696,8 +700,10 @@
       "published": "2025-02-21T10:52:00+01:00",
       "modified": "2025-02-21T10:52:06+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67b7a8b6c2ea183756a2827f/1740131526756/01.+Louisa+Gagliardi.jpg?format=1500w",
-      "_hash": "62f12638e22c0d9b2521bd9bcbeabf29d5f44269df4c4997c4fa8317f310a76b",
-      "_fetched_at": "2026-10-28T04:53:01.357087+00:00"
+      "_hash": "871fee54f797451bae6fc6ecac9941b5fd5325f56937292d0ae101a3e388b312",
+      "_fetched_at": "2027-01-01T23:10:16.171696+00:00",
+      "seo_title": "Tra colori acidi e incubi sci-fi l'artista  Luisa Gagliardi al MASI — ARTBOOMS",
+      "seo_description": "L'artista Luisa Gagliardi è protagonista di una mostra al Museo della Svizzera Italiana di Lugano (il MASI). La personale si intitolata “Many Moons”."
     },
     "https://www.artbooms.com/blog/when-we-see-us": {
       "url": "https://www.artbooms.com/blog/when-we-see-us",
@@ -13743,7 +13749,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1086,
-  "last_scan": "2027-01-01T22:55:15.287976+00:00",
+  "cursor": 1089,
+  "last_scan": "2027-01-01T23:10:15.706998+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
