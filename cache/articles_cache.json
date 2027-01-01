@@ -3545,8 +3545,10 @@
       "published": "2022-01-18T10:56:00+01:00",
       "modified": "2022-01-23T23:56:15+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61d61fc1196c31450cc6f2f8/1642978575375/Senza+titolo.jpg?format=1500w",
-      "_hash": "92470880f2d506592b2d02e20818d533644560f0b7c97005b892d5852b94d453",
-      "_fetched_at": "2026-10-28T01:50:39.336029+00:00"
+      "_hash": "1b46c87f6eb3d46860602e4a25b7f12a8d39ca1bf21663b6f750450a6f4a8678",
+      "_fetched_at": "2027-01-01T01:25:09.442339+00:00",
+      "seo_title": "La foto de La Ronda di Notte di Rembrandt da 71 miliardi di pixel — ARTBOOMS",
+      "seo_description": "Quella scattata a La Ronda di notte di Rembrand, dal team del Rijksmuseum , è la foto più grande mai fatta ad un’opera d’arte. Ben 717 d'immagine disponibile sul sito del museo di Amsterdam. Per vedere un capolavoro come mai prima."
     },
     "https://www.artbooms.com/blog/van-gogh-i-girasoli-film-david-bickerstaff": {
       "url": "https://www.artbooms.com/blog/van-gogh-i-girasoli-film-david-bickerstaff",
@@ -3556,8 +3558,10 @@
       "published": "2022-01-14T10:59:00+01:00",
       "modified": "2022-01-23T23:58:25+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61d8d17b4b618e61f7f42335/1642978705726/OKVincet+with+brush+%C2%A9+Exhibition+on+Screen.jpeg?format=1500w",
-      "_hash": "e5fb43088cfedff2a17b34722384e8ee65e0425a4cc867b10e3b426ef066588e",
-      "_fetched_at": "2026-10-28T01:50:38.208021+00:00"
+      "_hash": "57c21ca8d8b862b54eb571859834151bbd1c0028fb0719a214864a1e848fcc03",
+      "_fetched_at": "2027-01-01T01:25:08.195177+00:00",
+      "seo_title": "Van Gogh - I Girasoli: il film di Bickerstaff  per 3 giorni al cinema — ARTBOOMS",
+      "seo_description": "Il film del regista David Bickerstaff, Van Gogh - I Girasoli, con l'interpretazione di Jamie de Courcey, mixa la drammatizzazione al classico format del documentario e mostra come mai prima la serie di opere più iconiche dell'artista olandese"
     },
     "https://www.artbooms.com/blog/jeff-koons-gazing-balls": {
       "url": "https://www.artbooms.com/blog/jeff-koons-gazing-balls",
@@ -3567,8 +3571,10 @@
       "published": "2022-01-12T10:57:00+01:00",
       "modified": "2025-12-07T04:44:56+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61ccdc207b7d843ebd292b48/1765079096219/32.jpg?format=1500w",
-      "_hash": "59d3f638a9d96d40348c8f35db53d620430a3996821cf8974caa48c6cdfa371e",
-      "_fetched_at": "2026-10-28T01:50:37.030092+00:00"
+      "_hash": "ffb6deec2774a0b0c33407de7a6abc0b4d78f0fcabf745e56076481c38fc9961",
+      "_fetched_at": "2027-01-01T01:25:07.144989+00:00",
+      "seo_title": "Le Gazing Balls di Jeff Koons: una su 350 ce la fa — ARTBOOMS",
+      "seo_description": "Le opere della serie Gazing Ball di Jeff Koons, meravigliano per la loro perfezione. Ispirate a degli ornamenti da giardino, sono composte dalla riproduzione di un capolavoro, su cui è stata collocata una sfera di vetro blu artigianale"
     },
     "https://www.artbooms.com/blog/alex-chinneck-a-spring-in-your-step": {
       "url": "https://www.artbooms.com/blog/alex-chinneck-a-spring-in-your-step",
@@ -13223,7 +13229,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 825,
-  "last_scan": "2027-01-01T01:10:07.100514+00:00",
+  "cursor": 828,
+  "last_scan": "2027-01-01T01:25:06.879551+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
