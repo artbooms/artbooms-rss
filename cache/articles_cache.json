@@ -2621,8 +2621,10 @@
       "published": "2022-11-18T10:59:00+01:00",
       "modified": "2022-12-22T02:41:06+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6375856b725422641fb94304/1671673266781/12%28DS_09748%29%C2%A9photoElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "71d1a0455d81ecb12e88e69ae9eafa223222accd3ee2ca8ee2ae7fdf3e0e6f42",
-      "_fetched_at": "2026-10-28T02:49:23.037356+00:00"
+      "_hash": "f76af6c95860cbb63f21ab655df4415dafeef3d3e44e7e1118e2d66bd6aa9cbc",
+      "_fetched_at": "2027-01-01T08:25:12.308961+00:00",
+      "seo_title": "L'effetto moire  di Under the Weather di Olafur Eliassonan — ARTBOOMS",
+      "seo_description": "L' installazione site specif  Under the  Weather di Olafur  Eliasson è decisamente grande ma lieve. Eppure capace di portare in un mondo di ambiguità visiva, tra anamorfosi ed effetto moiré."
     },
     "https://www.artbooms.com/blog/tau-lewis-sculture-tessuto-biennale-venezia": {
       "url": "https://www.artbooms.com/blog/tau-lewis-sculture-tessuto-biennale-venezia",
@@ -2632,8 +2634,10 @@
       "published": "2022-11-17T10:54:00+01:00",
       "modified": "2022-11-17T22:51:00+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/636ee0a14c2fed6be4716f50/1668721860115/RM_Arsenale_35+Tau+Lewis+X_5422.jpg?format=1500w",
-      "_hash": "e319cf2131cb12d4f6aeb056879a7d752a5e0290648fc304d6c334c8b5b12ed8",
-      "_fetched_at": "2026-10-28T02:49:21.955793+00:00"
+      "_hash": "cfd0b233a58d18adc7357520060ec1ec1be4682da0ed1e48af7a195ee9d3d969",
+      "_fetched_at": "2027-01-01T08:25:11.312309+00:00",
+      "seo_title": "Le monumentali maschere in tessuto  di Tau Lewis — ARTBOOMS",
+      "seo_description": "Tau Lewis,  dà vita a delle monumentali maschere in tessuti riciclati, che suscitano sentimenti contrastanti. Le sculture di Lewis sono esposte anche alla 59esima Biennale di Venezia Il latte dei Sogni."
     },
     "https://www.artbooms.com/blog/sculture-iperrealiste-duane-hanson-fondazione-beyeler": {
       "url": "https://www.artbooms.com/blog/sculture-iperrealiste-duane-hanson-fondazione-beyeler",
@@ -2643,8 +2647,10 @@
       "published": "2022-11-16T10:58:00+01:00",
       "modified": "2022-12-22T03:01:00+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63702e8166023a7d39c8559e/1671674460189/22.10.21.JubilaeumsAusstellung_2908_Def.jpg?format=1500w",
-      "_hash": "04dc96c516fc49db4069385da2355e1dcd23d181b4b573805fd23e73ef945707",
-      "_fetched_at": "2026-10-28T02:49:20.620276+00:00"
+      "_hash": "2b7fc188ecca4e845e962a863a76586e7499b8276e1979c45c9a3e5eab4762df",
+      "_fetched_at": "2027-01-01T08:25:10.101366+00:00",
+      "seo_title": "La scultura iperrealista di Duane Hanson alla Fondazione Bayeler — ARTBOOMS",
+      "seo_description": "In questo periodo la Fondazione Beyeler, oltre a capolavori d’arte moderna e contemporanea, ospita le sculture iperrealiste dello statunitense Duane Hanson. Opere talmente simili a persone vere da confondersi perfettamente con i visitatori in carne e ossa."
     },
     "https://www.artbooms.com/blog/banksy-ucraina": {
       "url": "https://www.artbooms.com/blog/banksy-ucraina",
@@ -13391,7 +13397,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 909,
-  "last_scan": "2027-01-01T08:10:09.662926+00:00",
+  "cursor": 912,
+  "last_scan": "2027-01-01T08:25:09.577883+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
