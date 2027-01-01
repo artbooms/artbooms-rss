@@ -3644,8 +3644,10 @@
       "published": "2021-12-10T10:51:00+01:00",
       "modified": "2022-01-17T02:06:56+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61a95c117cf5ff258a03f939/1642381616641/CorpusDomini_FotoAllestimento_SunYuan%26PengYu_Shiota_EdoardoValle-cop1.jpg?format=1500w",
-      "_hash": "a19a0f5d56b43a3ed82c9379ce126ea42ac2b7572ebc808a4632a1bbfcccea01",
-      "_fetched_at": "2026-10-28T01:44:21.145725+00:00"
+      "_hash": "91b9629a0a389eb109460231451b4c5994adf978335f0137a0966230c82cd7c0",
+      "_fetched_at": "2027-01-01T00:40:09.969361+00:00",
+      "seo_title": "Over the Continents di Chiharu Shiota   — ARTBOOMS",
+      "seo_description": "L’installazione “Over the Continents” dell’artista giapponese Chiharu Shiota, è composta da sole scarpe (centinaia di pezzi singoli, per lo più usati) e chilomentri di filo rosso. Con cui l'atista rappresenta la singolarità di ognuno e il parallelismo dei destini."
     },
     "https://www.artbooms.com/blog/paper-and-glue-film-jr": {
       "url": "https://www.artbooms.com/blog/paper-and-glue-film-jr",
@@ -3655,8 +3657,10 @@
       "published": "2021-12-09T10:51:00+01:00",
       "modified": "2022-01-17T02:12:34+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61b15a07eb321768a51c2d11/1642381954347/jr-2-960x640%402x.jpg?format=1500w",
-      "_hash": "ba18c707387c5639d0e05a89686aa637537d5abdd700661d9520364bb4ca5d87",
-      "_fetched_at": "2026-10-28T01:44:19.744090+00:00"
+      "_hash": "b4b44c67d645e8205854b7e0d16b4121f8b6a0eaa320c4c62b164c348914df1c",
+      "_fetched_at": "2027-01-01T00:40:08.704591+00:00",
+      "seo_title": "Nel film \"Paper & Glue\" JR realizza la sua street art anamorifica — ARTBOOMS",
+      "seo_description": "Il film Paper & Glue, dedicato a JR, è un documentario, firmato dal regista Mathieu Kassovitz, che segue l'artista parigino nella realizzazione dei suoi progetti più iconici di streeet art."
     },
     "https://www.artbooms.com/blog/create-escape-banksy-video-in-lezione-bob-ross": {
       "url": "https://www.artbooms.com/blog/create-escape-banksy-video-in-lezione-bob-ross",
@@ -3666,8 +3670,10 @@
       "published": "2021-12-07T10:30:00+01:00",
       "modified": "2022-01-17T02:15:20+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/60416d837f8d8741ab8902d2/1642382120293/banksy-3.jpg?format=1500w",
-      "_hash": "52adc3f476a5a27f869f5b5d7d6e72d7858f653b8fc6ca2fc6a8262f76a08250",
-      "_fetched_at": "2026-10-28T01:44:18.220428+00:00"
+      "_hash": "e11dc5a3f6b1a2c34f05e8bc9d53b70c2c7fcdf0cca3e8691590e9a55520d46b",
+      "_fetched_at": "2027-01-01T00:40:07.182206+00:00",
+      "seo_title": "Con Create Escape Banksy comprerà la prigione di Wilde — ARTBOOMS",
+      "seo_description": "Banksy si è offerto di comperare  la priogione di Reading, in cui fu detenuto Oscar Wilde e di trasformarla in un centro d’arte. Per farlo metterà all’asta lo stencil utilizzato per dipingere il murale Create Escape."
     },
     "https://www.artbooms.com/blog/kunsthalle-praha-studio-njbrt": {
       "url": "https://www.artbooms.com/blog/kunsthalle-praha-studio-njbrt",
@@ -13205,7 +13211,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 816,
-  "last_scan": "2027-01-01T00:25:06.686370+00:00",
+  "cursor": 819,
+  "last_scan": "2027-01-01T00:40:06.861683+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
