@@ -1829,8 +1829,10 @@
       "published": "2023-06-06T10:56:00+02:00",
       "modified": "2023-06-14T00:40:18+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/64791fd819a5c438db69196b/1686696018975/LeandroErlich_Foto+di+Fabrizio+Spucches+per+Arthemisia+%284%29.jpg?format=1500w",
-      "_hash": "01636a5d983fa915327aafb6b264a356f95a603b4836ecefca021efa95384ee3",
-      "_fetched_at": "2026-10-28T03:39:42.345548+00:00"
+      "_hash": "4c404c1282c888432edcbd1e5852faa2dab9b0d4cdb134ea2551c62566089826",
+      "_fetched_at": "2027-01-01T14:25:14.416848+00:00",
+      "seo_title": "Come un labirinto, l’arte di Leandro Erlich a Palazzo Reale — ARTBOOMS",
+      "seo_description": "Gli inganni percettivi che riempiono di meraviglia caratterizzano l’opera  di Leandro Erlich, protagonista della mostra \"Oltre la Soglia”. A Palazzo Reale di Milano."
     },
     "https://www.artbooms.com/blog/david-hockney-giappone": {
       "url": "https://www.artbooms.com/blog/david-hockney-giappone",
@@ -1840,8 +1842,10 @@
       "published": "2023-05-25T11:18:00+02:00",
       "modified": "2025-04-29T23:10:29+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/646d3bd1dbf2ec3c5100ad33/1745961029899/%E2%98%85SNS_9.jpg?format=1500w",
-      "_hash": "7290115ac2abb6b6ac7e1ca2b7850dfbc91a8569974f772ffd06442ec760f17a",
-      "_fetched_at": "2026-10-28T03:39:41.228781+00:00"
+      "_hash": "247313d55ca8de45b9ed35085d934fde62f15813656b8909fd0da542e5adfb90",
+      "_fetched_at": "2027-01-01T14:25:13.363379+00:00",
+      "seo_title": "La grande pittura di David Hockney in Giappone dopo 27 anni — ARTBOOMS",
+      "seo_description": "David Hockney è tornato ad esporre in Giappone dopo una lunga pausa. La mostra  intitolata \"David Hockney\", in corso al Museo d'Arte Contemporanea di Tokyo, arriva infatti 27 anni dopo il suo precendente show ."
     },
     "https://www.artbooms.com/blog/ann-veronica-janssens-milano": {
       "url": "https://www.artbooms.com/blog/ann-veronica-janssens-milano",
@@ -1851,8 +1855,10 @@
       "published": "2023-05-24T11:02:00+02:00",
       "modified": "2023-06-14T00:46:49+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/646bf4788187ce2dacb3f9ac/1686696409586/HANGAR_AVJ_14.jpg?format=1500w",
-      "_hash": "c46ddae25c617c21f27ca0aa01a5d467f3ac03159a9f6a09e2dbd6bbdeb315c6",
-      "_fetched_at": "2026-10-28T03:39:39.520508+00:00"
+      "_hash": "c27793b918a471db835f945ad4c0dc70be5d02ca0422983d6f8ead8f2f3aa51e",
+      "_fetched_at": "2027-01-01T14:25:12.284534+00:00",
+      "seo_title": "Ann Veronica Janssens al Pirelli Hangar Bicocca di Milano — ARTBOOMS",
+      "seo_description": "Per “Grand Bal”, la mostra in corso a Milano, l'artista Ann Veronica Janssens, ha lavorato sul rapporto con l'architettura del Pirelli Hangar Bicocca ma anche con le inclinazioni del pubblico"
     },
     "https://www.artbooms.com/blog/serge-attukwei-clottey-biennale-architettura": {
       "url": "https://www.artbooms.com/blog/serge-attukwei-clottey-biennale-architettura",
@@ -13535,7 +13541,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 981,
-  "last_scan": "2027-01-01T14:10:12.377875+00:00",
+  "cursor": 984,
+  "last_scan": "2027-01-01T14:25:11.794943+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
