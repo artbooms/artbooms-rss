@@ -1565,8 +1565,10 @@
       "published": "2023-12-07T11:58:00+01:00",
       "modified": "2024-03-27T03:24:37+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/657125ed5fca193c7d08ca35/1701914093538/DRIFT%2C+Desert+Swarm%2C+2023.+Image+courtesy+the+artist+and+HAVAS.+Photo+%C2%A9+Noor+Riyadh+2023%2C+a+Riyadh+Art+Program.jpg?format=1500w",
-      "_hash": "8434fc0a10f67288f525a8a6d2661b657934b6ec500da2c5ec21131ffe2212ab",
-      "_fetched_at": "2026-10-28T03:56:29.614644+00:00"
+      "_hash": "18d5585135f58e4c47d82ebb7a857d4e380a6eac6620907b8214fb4d91c7e182",
+      "_fetched_at": "2027-01-01T16:25:15.694985+00:00",
+      "seo_title": "Il volo di uno stormo di droni ha aperto “Noor Riyadh 2023” — ARTBOOMS",
+      "seo_description": "Uno stormo di centinaia di droni luminosi ha aperto “Noor Riyadh 2023” il festival di Light Art o luci d'artista  più grande al mondo. Resterà a Riad in Arabia Saudita fino a metà dicembre."
     },
     "https://www.artbooms.com/blog/codice-fiorentino-getty": {
       "url": "https://www.artbooms.com/blog/codice-fiorentino-getty",
@@ -1576,8 +1578,10 @@
       "published": "2023-12-06T11:58:00+01:00",
       "modified": "2024-03-27T03:20:49+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/656faed828406d0850b38408/1701818072416/codex-3.jpg?format=1500w",
-      "_hash": "be08f7361c20ffd1b94c5a8299987d3695778e1260cd073834b27c6079a5a015",
-      "_fetched_at": "2026-10-28T03:56:28.224458+00:00"
+      "_hash": "666732a753bc083413b0deb754cfa2960bfe2389933bbfcc8f54a3bc96fbb871",
+      "_fetched_at": "2027-01-01T16:25:14.349500+00:00",
+      "seo_title": "Il Getty ha digitalizzato il Codice Fiorentino — ARTBOOMS",
+      "seo_description": "Il “Codice Fiorentino”, è una vera e propria enciclopedia del sapere indigeno atzeco.  Adesso il Getty lo ha reso digitale e consultabile senza sforzo da tutti"
     },
     "https://www.artbooms.com/blog/jr-opera-di-parigi": {
       "url": "https://www.artbooms.com/blog/jr-opera-di-parigi",
@@ -1587,8 +1591,10 @@
       "published": "2023-11-28T10:51:00+01:00",
       "modified": "2024-03-27T03:17:00+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/656529413d3649721c40efc9/1711505820139/JR-960x672%402x.jpg?format=1500w",
-      "_hash": "5590b15e7fcb15cef11b2b990897e7d9d7f43a2ef76a9054005ca1755c22f53a",
-      "_fetched_at": "2026-10-28T03:56:26.861484+00:00"
+      "_hash": "f8436daa3288cb1f9d6bd933e6cf7f0a4182f81d704f59d70d7441f7dff30448",
+      "_fetched_at": "2027-01-01T16:25:13.154213+00:00",
+      "seo_title": "Il trompe l'oeil di JR al Palais  de l'Opera di Parigi — ARTBOOMS",
+      "seo_description": "“Retour à la Caverne” di JR sulla facciata del Palais Garnier, sede dell'Opéra di Parigi, era composta da un grande trompe l'oeil e da uno spettacolo di danza. Entrambe opere d'arte pubblica."
     },
     "https://www.artbooms.com/blog/noor-riyadh-2023": {
       "url": "https://www.artbooms.com/blog/noor-riyadh-2023",
@@ -13581,7 +13587,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1005,
-  "last_scan": "2027-01-01T16:10:12.800159+00:00",
+  "cursor": 1008,
+  "last_scan": "2027-01-01T16:25:12.507286+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
