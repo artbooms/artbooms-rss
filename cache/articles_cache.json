@@ -3149,8 +3149,10 @@
       "published": "2022-03-30T10:52:00+02:00",
       "modified": "2022-03-30T10:52:41+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/624397112605c103bf4485bb/1648630361433/_V6A2099_yh0lWI.jpg?format=1500w",
-      "_hash": "4bf6ea6de882bb0a8bed9ac5a340a871a2ec34fa1880ee9948991be0e5f8d1eb",
-      "_fetched_at": "2026-10-28T02:15:50.326235+00:00"
+      "_hash": "36f2bd4e1b836560ae9f6c300710525521b1bfba352ba9cf7ec20e4fcbc56f9f",
+      "_fetched_at": "2027-01-01T04:25:11.259059+00:00",
+      "seo_title": "\"You\" l'autoritratto iperrealista di Maurizio Cattelan suicida — ARTBOOMS",
+      "seo_description": "La nuova opera di Maurizio Cattelan è una  scultura iperrealista intitolata “You”. Un’autoritratto in cui Cattelan si rappresenta impiccato nel lussuoso bagno di Casa Corbellini-Wassermann con un mazzo di fiori in mano."
     },
     "https://www.artbooms.com/blog/marina-abramovic-the-artist-is-present-per-ucraina": {
       "url": "https://www.artbooms.com/blog/marina-abramovic-the-artist-is-present-per-ucraina",
@@ -3160,8 +3162,10 @@
       "published": "2022-03-25T10:52:00+01:00",
       "modified": "2022-12-07T22:53:42+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/623d0b49de29fb5e3298102a/1670450022257/abramovic.jpg?format=1500w",
-      "_hash": "972cfc469654b0a493c206cc5dfb5545589afb7e6521ae3efc0a5124da74326b",
-      "_fetched_at": "2026-10-28T02:15:48.972460+00:00"
+      "_hash": "8b49dcc34d57ade4835f979d300bff5a8606e2159f6044adceb0079db172a036",
+      "_fetched_at": "2027-01-01T04:25:10.066302+00:00",
+      "seo_title": "The Artist is Present  di Marina Abramović per l'Ucraina — ARTBOOMS",
+      "seo_description": "\"The Artist is Present”, l’iconica performance di Marina Abramović, ritornerà per racogliere fondi a favore della popolazione ucraina.  A scattare le immagini sarà di nuovo il fotografo italiano Marco Anelli. L'evento si chiamerà invece \"The Artist is Present: A Benefit Auction for Ukraine\"."
     },
     "https://www.artbooms.com/blog/video-artisti-ucraini": {
       "url": "https://www.artbooms.com/blog/video-artisti-ucraini",
@@ -3171,8 +3175,10 @@
       "published": "2022-03-24T10:56:00+01:00",
       "modified": "2022-03-25T00:30:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/623b9e9ba0a6a72aa38722c1/1648164627254/15.jpg?format=1500w",
-      "_hash": "99372c2a51c481d3b8c776b35c6f59b034f609210ee5377b6a7d4a194628e15b",
-      "_fetched_at": "2026-10-28T02:15:47.675999+00:00"
+      "_hash": "acc23153c229c16358be3c2d283492588ee4ab27fafbe2da5291ae04f0cf1287",
+      "_fetched_at": "2027-01-01T04:25:08.852924+00:00",
+      "seo_title": "Artisti ucraini raccontano la guerra e Artists at Risk li salva — ARTBOOMS",
+      "seo_description": "A Letter from the Front è una mostra di artisti ucraini organizzata dal Castello di Rivoli, in collaborazione con il Haus der Kunst di Monaco. Tra loro Oleksiy Sai che da tempo parla delle bombe sul Donbas.  Ma a salvare gli artisti in pericolo ci pensa l'associazione Artists at Risk."
     },
     "https://www.artbooms.com/blog/tadashi-kawamata-nest-mlano": {
       "url": "https://www.artbooms.com/blog/tadashi-kawamata-nest-mlano",
@@ -13295,7 +13301,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 861,
-  "last_scan": "2027-01-01T04:10:08.290155+00:00",
+  "cursor": 864,
+  "last_scan": "2027-01-01T04:25:08.391202+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
