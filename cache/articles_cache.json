@@ -1070,8 +1070,10 @@
       "published": "2024-05-31T10:56:00+02:00",
       "modified": "2024-05-31T10:56:50+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/665906739f02971125b8072e/1717145810022/unnamed+%2811%29.jpg?format=1500w",
-      "_hash": "ef70cbf8ba86da495776070832122787d6594b83c275297478b24303c64e698e",
-      "_fetched_at": "2026-10-28T04:27:55.764494+00:00"
+      "_hash": "febf2a7cef2bb3e9cee978de93c0196b487c4ac4e2ccf4fc7ed392b0baf17678",
+      "_fetched_at": "2027-01-01T20:10:17.286037+00:00",
+      "seo_title": "Il ghiaccio del Mar Baltico nella fotografia di Bernhard  Lang — ARTBOOMS",
+      "seo_description": "“Baltic Ice”, la nuova serie di immagini del fotografo tedesco Bernhard Lang , ritrae il rigido inverno baltico tra Filnlandia ed Estonia"
     },
     "https://www.artbooms.com/blog/chiara-camoni-mostra-milano": {
       "url": "https://www.artbooms.com/blog/chiara-camoni-mostra-milano",
@@ -1081,8 +1083,10 @@
       "published": "2024-05-29T10:59:00+02:00",
       "modified": "2024-05-31T00:56:37+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/66568f04c9f044366589e3ab/1716948740131/_AGO0400.jpg?format=1500w",
-      "_hash": "ac810bcd57815258a9d984576dd7c0bc60f8711c8ea635a458ce0ee5805b0768",
-      "_fetched_at": "2026-10-28T04:27:54.490355+00:00"
+      "_hash": "95b00af8c51db50a7722cf71175b6b827daa603a0a5aa1bd618018254bb0fb36",
+      "_fetched_at": "2027-01-01T20:10:16.024758+00:00",
+      "seo_title": "Chiara Camoni conquista il Pirelli Hangar Bicocca di Milano — ARTBOOMS",
+      "seo_description": "La mostra di Chiara Camoni in corso al Pirelli Hangar Bicocca di Milano, immerge i visitatori in un mondo misterioso e fiabesco, che sta conquistando il pubblico."
     },
     "https://www.artbooms.com/blog/yuko-mohri-padiglione-giappone-2024": {
       "url": "https://www.artbooms.com/blog/yuko-mohri-padiglione-giappone-2024",
@@ -1092,8 +1096,10 @@
       "published": "2024-05-28T10:58:00+02:00",
       "modified": "2024-05-30T00:50:48+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/6654e9c00d63f979cede3676/1716840971016/MDM_JP-Japan-1.jpg?format=1500w",
-      "_hash": "5f4c6218108bbc48b7dc6fc0edb5046737e394d85b76e471cc7e56fefbcf7d81",
-      "_fetched_at": "2026-10-28T04:27:53.364611+00:00"
+      "_hash": "07a1223b770e86f42165f5e2e404d34749b070a08f2aa4015b7774273bfd1b97",
+      "_fetched_at": "2027-01-01T20:10:14.823253+00:00",
+      "seo_title": "Biennale Venezia| il Padiglione Giappone 2024  di Yuko Mohri — ARTBOOMS",
+      "seo_description": "Frizzante e denso di riferimenti alla bizzarria della quotidianità, “Compose”, il padiglione Giappone di Yuko Mohri per la Biennale di Venezia 2024, è piaciuto un po’ a tutti."
     },
     "https://www.artbooms.com/blog/dance-with-daemons-mostra": {
       "url": "https://www.artbooms.com/blog/dance-with-daemons-mostra",
@@ -13671,7 +13677,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1050,
-  "last_scan": "2027-01-01T19:55:14.059991+00:00",
+  "cursor": 1053,
+  "last_scan": "2027-01-01T20:10:14.365976+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
