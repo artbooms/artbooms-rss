@@ -740,8 +740,10 @@
       "published": "2025-01-30T10:54:00+01:00",
       "modified": "2025-02-03T22:17:15+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/679ad4ee869cbe336708dbbc/1738617435037/1IMG_20230401_100344.JPG?format=1500w",
-      "_hash": "0c4fb3a023081bebf2d77e8889a46ffbf2affb489d45212186e24f35f6a882ed",
-      "_fetched_at": "2026-10-28T04:48:52.877065+00:00"
+      "_hash": "21030f3a8dccb04bd4d9a61943df6e02c9940d8329b18a00cf5caad7de4de75a",
+      "_fetched_at": "2027-01-01T22:40:18.185216+00:00",
+      "seo_title": "Il nuovo rinascimento del Louvre e la sala per la Gioconda — ARTBOOMS",
+      "seo_description": "Il Louvre verrà sottoposto a un progetto di rinnovamento. Si chiamerà “Louvre New Renaissance” e prevede sia opere di restauro che lavori di ampliamento. A fare notizia però è stato il fatto che la Gioconda avrà una sua sala privata."
     },
     "https://www.artbooms.com/blog/paesaggisti-nord-europei": {
       "url": "https://www.artbooms.com/blog/paesaggisti-nord-europei",
@@ -751,8 +753,10 @@
       "published": "2025-01-28T10:49:00+01:00",
       "modified": "2025-01-28T23:03:50+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67980d773a97c82979e43ea8/1738101830118/Sohlberg_Landstrasse+II.jpg?format=1500w",
-      "_hash": "31325e4c93647303892c13e1664884ee1773c78d420fc05acd8af1a0ef79707f",
-      "_fetched_at": "2026-10-28T04:48:51.578908+00:00"
+      "_hash": "b33a24446e8c8572ad44f2f6454961404432b48443425d6ea608308c6925a69d",
+      "_fetched_at": "2027-01-01T22:40:17.021172+00:00",
+      "seo_title": "“Northern Lights” alla Fondazione Beyeler — ARTBOOMS",
+      "seo_description": "La Fondazione Beyeler  con la mostra “Northern Lights” per la prima volta riunisce tutti i paesaggisti nordici attivi tra la fine dell'800 e i primi decenni del '900."
     },
     "https://www.artbooms.com/blog/toshihiko-shibuya-snow-pallet-18": {
       "url": "https://www.artbooms.com/blog/toshihiko-shibuya-snow-pallet-18",
@@ -762,8 +766,10 @@
       "published": "2025-01-16T10:57:00+01:00",
       "modified": "2025-01-16T10:57:21+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67883fc7aa83166bca82c8f0/1737021441378/9+Venue1+2024.12.31+_221300+.jpg?format=1500w",
-      "_hash": "ebe302f51342ce5623530eb1e1cafc9bc046f78dcc66a94bef5506cea791d643",
-      "_fetched_at": "2026-10-28T04:48:50.441611+00:00"
+      "_hash": "802a32f13387b25cc5fdab515be1b1dcf62ed8f7e63e643e56343bee0f20a4f8",
+      "_fetched_at": "2027-01-01T22:40:15.732103+00:00",
+      "seo_title": "Tra  neve e colori fluo “Snow Pallet 18” di Toshihiko Shibuya — ARTBOOMS",
+      "seo_description": "In inverno a Sapporo il sole spesso si alterna alle nevicate. E fintanto che la neve cadrà “Snow Pallet 18” l'installazione di Toshihiko Shibuya continuerà a cambiare aspetto."
     },
     "https://www.artbooms.com/blog/ritratto-dottor-gachet-van-gogh-mistero": {
       "url": "https://www.artbooms.com/blog/ritratto-dottor-gachet-van-gogh-mistero",
@@ -13731,7 +13737,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1080,
-  "last_scan": "2027-01-01T22:25:15.198080+00:00",
+  "cursor": 1083,
+  "last_scan": "2027-01-01T22:40:15.270557+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
