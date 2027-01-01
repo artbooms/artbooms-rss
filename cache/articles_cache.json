@@ -3248,8 +3248,10 @@
       "published": "2022-03-10T10:58:00+01:00",
       "modified": "2022-03-10T10:58:26+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/62215d328022d2747578fda4/1646906306465/20220228_152830-1.jpg?format=1500w",
-      "_hash": "42514fef206bdf89c05782d9907ed3432d01dc79ea0139b4fe6f84ce21a27828",
-      "_fetched_at": "2026-10-28T02:09:33.196531+00:00"
+      "_hash": "1aed758b4ff394324ffb50bf71b66dcb49aa05ccbb78edd2e122be57c2df7c9c",
+      "_fetched_at": "2027-01-01T03:40:11.058241+00:00",
+      "seo_title": "La Venere di Willendorf viene dal Trentino — ARTBOOMS",
+      "seo_description": "La storia della Venere di Willendorf è da sempre avvolta nel mistero. Recentemente i ricercatori dell’Università di Vienna hanno scoperto che la scultura paleolitica proviene dal Trentino."
     },
     "https://www.artbooms.com/blog/katharina-fritsch-cecilia-vicua-leone-oro-biennale-arte-2022": {
       "url": "https://www.artbooms.com/blog/katharina-fritsch-cecilia-vicua-leone-oro-biennale-arte-2022",
@@ -3259,8 +3261,10 @@
       "published": "2022-03-09T10:56:00+01:00",
       "modified": "2022-03-23T22:11:01+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6227e1614935ec20fa012842/1648069861452/Fritsch_Rattenkonig-Rat-King_1993_9599_01.jpg?format=1500w",
-      "_hash": "e1b58051511dee93e659c51ff565ce2725d0722faa5da9e4a77827f149213bc5",
-      "_fetched_at": "2026-10-28T02:09:31.906628+00:00"
+      "_hash": "3ad3d91ba9f97e4988c0343a5f27d6c46d8a32bc5dfcf4589ea72b9c0374a4d6",
+      "_fetched_at": "2027-01-01T03:40:09.873032+00:00",
+      "seo_title": "Leone d'oro  2022 a Katharina Fritsch e Cecilia Vicuña  — ARTBOOMS",
+      "seo_description": "La Biennale Arte con l’attribuzione  dei Leoni d’oro alla carriera si conferma sempre più al femminile. I due importanti riconoscimenti, infatti, vanno a Katharina Fritsch e Cecilia Vicuña."
     },
     "https://www.artbooms.com/blog/maria-primachenko-opere-salve": {
       "url": "https://www.artbooms.com/blog/maria-primachenko-opere-salve",
@@ -3270,8 +3274,10 @@
       "published": "2022-03-08T10:51:00+01:00",
       "modified": "2022-03-10T02:01:26+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6222b8b5ff9b6e6219a30d1f/1646874086161/Prymachenko-1.jpg?format=1500w",
-      "_hash": "27d7949588867b71c29b8ee364d6e1b7242d7f1c43c813ecc9bd89ff1d3c42bf",
-      "_fetched_at": "2026-10-28T02:09:30.383316+00:00"
+      "_hash": "19bf2ed480f196a051f7b23639143bfa64ad8281144f220cb119c11ff330e6fe",
+      "_fetched_at": "2027-01-01T03:40:08.368192+00:00",
+      "seo_title": "Un cittadino ha salvato dal rogo le opere di  Maria Prymachenko  — ARTBOOMS",
+      "seo_description": "La settimana scorsa sembrava certo che le opere di Maria Prymachenko fossero state distrutte durante gli attacchi  dei militari russi. Poi si è saputo che un abitante della zona le ha salvate mentre il museo era in fiamme."
     },
     "https://www.artbooms.com/blog/animazione-stop-motion-andrea-love": {
       "url": "https://www.artbooms.com/blog/animazione-stop-motion-andrea-love",
@@ -13277,7 +13283,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 852,
-  "last_scan": "2027-01-01T03:25:07.505555+00:00",
+  "cursor": 855,
+  "last_scan": "2027-01-01T03:40:07.960148+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
