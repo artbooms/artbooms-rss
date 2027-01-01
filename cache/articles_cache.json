@@ -2258,8 +2258,10 @@
       "published": "2023-02-15T10:54:00+01:00",
       "modified": "2023-06-14T02:50:08+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63ec0df51855a5043b1b2fe9/1686703808210/valentines2400.jpg?format=1500w",
-      "_hash": "e9f516b57fb1f31b3763c78fe5cf274410af9ca7677eb2534f0525362d57701f",
-      "_fetched_at": "2026-10-28T03:12:27.624840+00:00"
+      "_hash": "42b728d1b2268b2997b2bfba98a4976ba5bb9c29e7bee326ce804ca7c74f92f0",
+      "_fetched_at": "2027-01-01T11:10:13.486069+00:00",
+      "seo_title": "\"Valentine’s day mascara\" il nuovo murale di Banksy — ARTBOOMS",
+      "seo_description": "Comparso per San Valentino, \"Valentine’s day mascara\", il nuovo murale di Banksy, ha già suscitato la sua consueta dose di polemiche."
     },
     "https://www.artbooms.com/blog/doris-salcedo-palimpsest-fondazione-beyeler": {
       "url": "https://www.artbooms.com/blog/doris-salcedo-palimpsest-fondazione-beyeler",
@@ -2269,8 +2271,10 @@
       "published": "2023-02-14T10:54:00+01:00",
       "modified": "2023-06-14T02:52:44+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63e83595f9b6351190703dfd/1686703964458/rid22.10.06.FB_Salcedo_1860_Def.jpg?format=1500w",
-      "_hash": "e639c5ce5f284696d4705e78f0c034bb61f58d7e868d3ce4d80ca2813f95223d",
-      "_fetched_at": "2026-10-28T03:12:26.275075+00:00"
+      "_hash": "abef505281844784d50c1051810dea7ebcfd1ffe8ddb1c5c32d9a85ae6b05daa",
+      "_fetched_at": "2027-01-01T11:10:12.459785+00:00",
+      "seo_title": "L'opera Palimpsest di Doris Salcedo alla Fondazione Bayeler — ARTBOOMS",
+      "seo_description": "Frutto di dieci anni di lavoro, l’installazione Palimpsest dell’artista  Doris Salcedo, in mostra alla Fondazione Beyeler, è davvero stupefacente. E' una scultura fatta d'acqua e sabbia."
     },
     "https://www.artbooms.com/blog/have-a-good-day-opera-lirica": {
       "url": "https://www.artbooms.com/blog/have-a-good-day-opera-lirica",
@@ -2280,8 +2284,10 @@
       "published": "2023-02-09T10:54:00+01:00",
       "modified": "2023-06-14T02:55:18+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63dd873079b96b48757b84cb/1686704118400/Have_aGood_Day_phODeCarlo_07.jpg?format=1500w",
-      "_hash": "e2b39aac8b716f8641ae6df777686611c64bfe0004838838c7e09bf0ef147cae",
-      "_fetched_at": "2026-10-28T03:12:24.872021+00:00"
+      "_hash": "46ad2a146bccd44a39f816ee131e60d0780d07066302b979bd0ce3e61ba5e03c",
+      "_fetched_at": "2027-01-01T11:10:11.433091+00:00",
+      "seo_title": "\"Have a Good Day!\" opera lirica per commesse di  supermercato — ARTBOOMS",
+      "seo_description": "L’opera \"Have a Good Day!\" delle  artiste Vaiva Grainytė, Lina Lapelytė e Rugilė Barzdžiukaitė, le stesse del collettivo Neon Realism, mette in musica i pensieri  delle cassiere di un supermercato."
     },
     "https://www.artbooms.com/blog/werner-bischof-fotografia-colori-storia": {
       "url": "https://www.artbooms.com/blog/werner-bischof-fotografia-colori-storia",
@@ -13457,7 +13463,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 942,
-  "last_scan": "2027-01-01T10:55:10.672656+00:00",
+  "cursor": 945,
+  "last_scan": "2027-01-01T11:10:10.801317+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
