@@ -2423,8 +2423,10 @@
       "published": "2023-01-17T10:56:00+01:00",
       "modified": "2023-06-14T03:32:38+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63b604272f31d93993d001e2/1686706358272/9%28DSC05358%29%C2%A9photoElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "06013ddea64a0f75fd3c92ca65b85e2dee4c6305540b86a58bb0cf27e39c2438",
-      "_fetched_at": "2026-10-28T03:01:57.272475+00:00"
+      "_hash": "4b12fc243fe005bf71683382a59abb8f42ec678029a16a14b32a8e64227f6b6f",
+      "_fetched_at": "2027-01-01T09:55:12.642359+00:00",
+      "seo_title": "I pionieristici esperimenti su forma e colore di Olafur Eliasson — ARTBOOMS",
+      "seo_description": "\"Firefly double-polyhedron sphere experiment\"  da sola giustificherebbe una visita alla  mostra di Olafur Eliasson a Palazzo Strozzi. L'opera, infatti, è frutto di decenni di ricerche su forma e colore dell'atista."
     },
     "https://www.artbooms.com/blog/storie-arte-top-2022-terza-parte": {
       "url": "https://www.artbooms.com/blog/storie-arte-top-2022-terza-parte",
@@ -2434,8 +2436,10 @@
       "published": "2022-12-29T10:55:00+01:00",
       "modified": "2023-06-14T03:34:55+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/63acb2dbc99e872beccc5c40/1672262364020/3ok%2B%282%29.gif?format=1500w",
-      "_hash": "110590361333efa36fbaac103afa9af52397d87cb120ca526b89bdfdcf5cdf3b",
-      "_fetched_at": "2026-10-28T03:01:55.911414+00:00"
+      "_hash": "cef7de2412b60c2b45ce1e42eb89b05c5598faf50a1843c8a64fc2c94e9dc761",
+      "_fetched_at": "2027-01-01T09:55:11.443536+00:00",
+      "seo_title": "Le storie d'arte più amate nel 2022 - Terza Parte — ARTBOOMS",
+      "seo_description": "Una nuova raccolta delle storie più lette durante il 2022. In primo piano quelle d’Arte ma anche Fotografia e Design non se la cavano male."
     },
     "https://www.artbooms.com/blog/armin-linke-image-capital": {
       "url": "https://www.artbooms.com/blog/armin-linke-image-capital",
@@ -2445,8 +2449,10 @@
       "published": "2022-12-28T10:52:00+01:00",
       "modified": "2023-06-14T03:37:58+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63952e99bd136470e4c776d6/1686706678645/11.+Armin+Linke%2C+Ter+Laak+Orchids%2C+linea+di+produzione+delle+orchidee%2C+Wateringen%2C+Paesi+Bassi%2C+2021.jpg?format=1500w",
-      "_hash": "7c1cd49b452f20e7bff05a1eb497a2308bd7b411a01b59f8d48154f14b1225e0",
-      "_fetched_at": "2026-10-28T03:01:54.543192+00:00"
+      "_hash": "0be114a4da1290d02819e8f97edb515ccbf64e78eeab566aa3d53ab0ed4eafff",
+      "_fetched_at": "2027-01-01T09:55:10.196778+00:00",
+      "seo_title": "Le fotografie spettacolari e sospese di Armin Linke  al Mast — ARTBOOMS",
+      "seo_description": "\"Image Capital\" nata dalla collaborazione tra il fotografo Armin Linke la storica della fotografia Estelle Blaschke. Presenta le spettacolri immagini  di Linke al  Mast di Bologna."
     },
     "https://www.artbooms.com/blog/storie-arte-top-2022-seconda-parte": {
       "url": "https://www.artbooms.com/blog/storie-arte-top-2022-seconda-parte",
@@ -13427,7 +13433,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 927,
-  "last_scan": "2027-01-01T09:40:10.289782+00:00",
+  "cursor": 930,
+  "last_scan": "2027-01-01T09:55:09.988863+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
