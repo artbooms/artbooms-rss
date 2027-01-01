@@ -2522,8 +2522,10 @@
       "published": "2022-12-07T10:57:00+01:00",
       "modified": "2025-12-01T03:16:39+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/638a90e69be6e4474dd2c5e6/1764555399727/2022_GDT-on-set-Pinocchio.jpg?format=1500w",
-      "_hash": "5105bfbbec9982a3e699fdc48c8502e99642a90e6a3da3e9c1d5121d01caaadb",
-      "_fetched_at": "2026-10-28T02:55:39.833274+00:00"
+      "_hash": "e6020cbc8c94d0f2d57a72d3ef405d7bc1f9bf2702222a2cd9c4cd14fc8d721e",
+      "_fetched_at": "2027-01-01T09:10:12.579418+00:00",
+      "seo_title": "Pinocchio: al Moma il nuovo film d'animazione in stop motion — ARTBOOMS",
+      "seo_description": "Pinocchio, il film d'animazione in stop motion del regista Guillermo del Toro, è già in mostra al Moma. L'esposizione ne svela i dietro le quinte con materiali originali."
     },
     "https://www.artbooms.com/blog/banksy-ucraina-polizia": {
       "url": "https://www.artbooms.com/blog/banksy-ucraina-polizia",
@@ -2533,8 +2535,10 @@
       "published": "2022-12-06T10:58:00+01:00",
       "modified": "2022-12-06T10:58:14+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/638d1cb78439a269eb42006d/1670320694385/banksy.ucraina-3.jpg?format=1500w",
-      "_hash": "38a376c6103aadf59928066b3e864a839a8069e1263c4eef326f0df84aa322f2",
-      "_fetched_at": "2026-10-28T02:55:38.477282+00:00"
+      "_hash": "cd7ace84ab01f836166a8299a01d56956d925b0c42290a81f8411f0066a8225b",
+      "_fetched_at": "2027-01-01T09:10:11.558632+00:00",
+      "seo_title": "In Ucraina le opere di Banksy sono piantonate dalla polizia — ARTBOOMS",
+      "seo_description": "In Ucraina, le opere di street arte di Banksy, sono controllate dalla polizia. Lo ha detto il governatore di Kiev, dopo aver sventato il furto del graffito che rappresenta una donna con maschera antigas e babucce."
     },
     "https://www.artbooms.com/blog/wyatt-kahn-city-hall-park-ny": {
       "url": "https://www.artbooms.com/blog/wyatt-kahn-city-hall-park-ny",
@@ -2544,8 +2548,10 @@
       "published": "2022-12-02T10:53:00+01:00",
       "modified": "2022-12-02T10:53:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63854ecba112a35ade7e414c/1669974807869/21-WyattKahn-2310.jpg?format=1500w",
-      "_hash": "7d4d7608bc8613abcb56d2f90c0e75d9c15a466b79033176f771d4f07fb3bb75",
-      "_fetched_at": "2026-10-28T02:55:37.132130+00:00"
+      "_hash": "2e2d1d699b6bd9965a07173947612b02ff066a862c8545c10414a51f7b843931",
+      "_fetched_at": "2027-01-01T09:10:10.280263+00:00",
+      "seo_title": "Le sculture astratte di Wyatt Kahn al City Hall Park di NY — ARTBOOMS",
+      "seo_description": "Commissionate dal Public Art Fund, le sculture astratte di Wyatt Kahn .compongono la mostra d’arte pubblica “Life in the Abstract” al City Hall Park di New York"
     },
     "https://www.artbooms.com/blog/bruce-nauman-corridoi-conferenza": {
       "url": "https://www.artbooms.com/blog/bruce-nauman-corridoi-conferenza",
@@ -13409,7 +13415,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 918,
-  "last_scan": "2027-01-01T08:55:09.601275+00:00",
+  "cursor": 921,
+  "last_scan": "2027-01-01T09:10:10.072398+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
