@@ -2885,8 +2885,10 @@
       "published": "2022-06-03T10:58:00+02:00",
       "modified": "2022-06-03T10:58:15+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/629160f231a34003b9ecbdbd/1654246695410/03+%28_DSC3254%29+%C2%A9photoElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "569d82f0de6e5256a91b92c0aa9366898580ded112b66c1c95784175ed6db51f",
-      "_fetched_at": "2026-10-28T02:32:37.507229+00:00"
+      "_hash": "0493de2fe2a9cd8ef3c21c4d2745a0b30b181b70f3b3a7f73880dad6d90f7eef",
+      "_fetched_at": "2027-01-01T06:25:11.438114+00:00",
+      "seo_title": "Machine Hallucinations  Renaissance Dreams di Refik Anadol — ARTBOOMS",
+      "seo_description": "Basta entrare nel cortile di Palazzo Strozzi a Firenze per rimanere  ammaliati da un’opera d’arte pubblica ipnotica. Si tratta di Machine Hallucinations Renaissance Dreams di Refik Anadol. E’  arte digitale ed è bellissima"
     },
     "https://www.artbooms.com/blog/maya-lin-marble-chesapeake-and-delaware-bay": {
       "url": "https://www.artbooms.com/blog/maya-lin-marble-chesapeake-and-delaware-bay",
@@ -2896,8 +2898,10 @@
       "published": "2022-05-31T10:57:00+02:00",
       "modified": "2022-05-31T10:57:28+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/62941b2e164f972fea0acbec/1653987448567/lin-4.jpg?format=1500w",
-      "_hash": "9e30d9ef4fa6c90d1d0233ee44ebefea93223c3f835202380d967a586789bb8f",
-      "_fetched_at": "2026-10-28T02:32:36.175589+00:00"
+      "_hash": "5acaa952609cce87b792a2d1eacbb3de41f6defd4b351968f41fda48b156c79b",
+      "_fetched_at": "2027-01-01T06:25:10.172867+00:00",
+      "seo_title": "Marble Chesapeake and Delaware Bay di Maya Lin — ARTBOOMS",
+      "seo_description": "Con Marble Chesapeake and Delaware Bay la famosa artista Maya Lin ha ricostruito il più grande estuario USA con biglie trasparenti"
     },
     "https://www.artbooms.com/blog/disney-mostra-palazzo-barberini-roma": {
       "url": "https://www.artbooms.com/blog/disney-mostra-palazzo-barberini-roma",
@@ -2907,8 +2911,10 @@
       "published": "2022-05-26T10:53:00+02:00",
       "modified": "2022-05-26T10:53:12+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/628eb5be296e925743c93675/1653555192460/AOS.05.346_Biancaneve.jpg?format=1500w",
-      "_hash": "02abc09d9a013c82bc837540e6f19dd8f0842741779d651d6fd30b589eaed86a",
-      "_fetched_at": "2026-10-28T02:32:35.127993+00:00"
+      "_hash": "ab383cde9dc54465d24ccd58534a3f9c5c924a9cd2b82cb780d1d60f3c9c08d0",
+      "_fetched_at": "2027-01-01T06:25:08.984308+00:00",
+      "seo_title": "I capolavori di Disney in mostra a Palazzo Barberini di Roma — ARTBOOMS",
+      "seo_description": "Sull’onda del successo di Milano, la mostra Disney. L’arte di raccontare storie senza tempo, si prepara ad affrontare l’estate a Roma nella splendida cornice di Palazzo Barberini."
     },
     "https://www.artbooms.com/blog/arcangelo-sassolino-padiglionne-malta-diplomazija-astuta": {
       "url": "https://www.artbooms.com/blog/arcangelo-sassolino-padiglionne-malta-diplomazija-astuta",
@@ -13343,7 +13349,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 885,
-  "last_scan": "2027-01-01T06:10:08.961576+00:00",
+  "cursor": 888,
+  "last_scan": "2027-01-01T06:25:08.697327+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
