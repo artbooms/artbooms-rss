@@ -1466,8 +1466,10 @@
       "published": "2024-01-31T10:51:00+01:00",
       "modified": "2025-01-11T02:47:25+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65b986d446d54455f235dc28/1736560045995/2023_01_09_Chiara+Camoni_Sister+Capanna_03+-+leading+pic.jpg?format=1500w",
-      "_hash": "7d5340570ac66e940092ad37949ac98cb525c9a2e758416475bbc5e62f438128",
-      "_fetched_at": "2026-10-28T04:02:46.892397+00:00"
+      "_hash": "69b9eee46678db65241ad82e03c72d8005804920c7d79caf5a94630407c0178c",
+      "_fetched_at": "2027-01-01T17:10:17.973964+00:00",
+      "seo_title": "Chiara Camoni  al Pirelli Hangar Bicocca di Milano — ARTBOOMS",
+      "seo_description": "Chiara Camoni con la mostra “Chiamare a raduno. Sorelle. Falene e fiammelle. Ossa di leonesse, pietre e serpentesse\" rievocherà un giardino fiabesco e misterioso al Pirelli Hangar Bicocca di Milano."
     },
     "https://www.artbooms.com/blog/niko-pirosmani-fondazione-beyeler": {
       "url": "https://www.artbooms.com/blog/niko-pirosmani-fondazione-beyeler",
@@ -1477,8 +1479,10 @@
       "published": "2024-01-30T10:51:00+01:00",
       "modified": "2024-03-27T03:54:49+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65b853df2f01b85456c2f2bf/1711508089078/Niko_Pirosmani_Goat_300x243.jpg?format=1500w",
-      "_hash": "658c368465893a12d63eefe05e098117723426600cbf66c572724e9cc4885250",
-      "_fetched_at": "2026-10-28T04:02:45.480592+00:00"
+      "_hash": "1ffe40951abc9aa00d263650784f4703323d85e145e13124e41b47c2d4434701",
+      "_fetched_at": "2027-01-01T17:10:15.046533+00:00",
+      "seo_title": "La strana storia del pittore Niko Pirosmani  — ARTBOOMS",
+      "seo_description": "Nato in relativa povertà e morto in miseria, il pittore georgiano Niko Pirosmani, è stato nel tempo famoso e sconosciuto. La sua storia che mischia leggenda e verità è stata al centro di una grande mostra alla Fondazione Beyeler."
     },
     "https://www.artbooms.com/blog/rory-gardiner-milano": {
       "url": "https://www.artbooms.com/blog/rory-gardiner-milano",
@@ -1488,8 +1492,10 @@
       "published": "2024-01-25T10:54:00+01:00",
       "modified": "2024-03-27T03:52:11+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65b1ad7517692e5286843a88/1711507931361/9e517273-c16e-4afa-82f7-00fc759711eb.jpg?format=1500w",
-      "_hash": "ad18f60b7ae170314bb8174609c89f0ff893160962520b35f908eda7a8db6eb1",
-      "_fetched_at": "2026-10-28T04:02:44.531779+00:00"
+      "_hash": "f11ad2d19ecc0b7a2c6fede39a883325a5b3624165dc397379622b21a5133d97",
+      "_fetched_at": "2027-01-01T17:10:13.773128+00:00",
+      "seo_title": "La Milano ordinaria si fa misteriosa nelle foto di Rory Gardiner — ARTBOOMS",
+      "seo_description": "L’affermato fotografo d’architettura, Rory Gardiner, è protagonista della mostra “Walking Milan” al BiM, per cui ha fotografato i quartieri del dopoguerra di Milano nord."
     },
     "https://www.artbooms.com/blog/pauline-boty": {
       "url": "https://www.artbooms.com/blog/pauline-boty",
@@ -13599,7 +13605,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1014,
-  "last_scan": "2027-01-01T16:55:12.705313+00:00",
+  "cursor": 1017,
+  "last_scan": "2027-01-01T17:10:13.211617+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
