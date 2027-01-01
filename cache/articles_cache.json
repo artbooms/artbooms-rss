@@ -839,8 +839,10 @@
       "published": "2024-11-20T10:58:00+01:00",
       "modified": "2025-01-10T01:34:42+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/673d344dcb7be752323a60a2/1736469282414/key+40.jpg?format=1500w",
-      "_hash": "259aa6bf8b7691a4bcee2bc391ebd295866613198db9283e4758c7a667227d14",
-      "_fetched_at": "2026-10-28T04:42:35.571439+00:00"
+      "_hash": "ae6ca6e93c956f59ff3bc5c4746b788dc430850a4f62f18fef2d17b615527718",
+      "_fetched_at": "2027-01-01T21:55:17.804807+00:00",
+      "seo_title": "Il maestro di Hirst e la banda  YBA Michael Craig-Martin — ARTBOOMS",
+      "seo_description": "Anche se Michael Craig-Martin  è Sir dal 2001  la sua fama non è mai stata pari a quella dei suoi ex-allievi, come Hirst e gli altri YBA. Adesso la Royal Academy of Arts gli dedica una mostra."
     },
     "https://www.artbooms.com/blog/frank-auerbach-scuola-londra": {
       "url": "https://www.artbooms.com/blog/frank-auerbach-scuola-londra",
@@ -850,8 +852,10 @@
       "published": "2024-11-14T10:55:00+01:00",
       "modified": "2025-01-11T02:22:59+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67356a09085e540e69d1a855/1736558579806/screenshot-2023-04-04-143630.jpg?format=1500w",
-      "_hash": "6b62f2ae323bc37eb57d5fadaeac82565325577ebd29b483a856b8c9b750968f",
-      "_fetched_at": "2026-10-28T04:42:34.445607+00:00"
+      "_hash": "1a10a01fa5a8b1c926760a7c8456e5754edcdab0f070d63c73c36a26528aa2ae",
+      "_fetched_at": "2027-01-01T21:55:16.411398+00:00",
+      "seo_title": "E' morto Frank Auerbach uno dei grandi della Scuola di Londra — ARTBOOMS",
+      "seo_description": "Conosciuto per la dedizione al lavoro e per l’essere nolto abitudinario  il pittore Frank Auerbach, è mancato lunedì scorso. Era uno dei maggiori esponenti della Scuola di Londra ed era scampato all'olocausto."
     },
     "https://www.artbooms.com/blog/mire-lee-tate-turbine-hall": {
       "url": "https://www.artbooms.com/blog/mire-lee-tate-turbine-hall",
@@ -861,8 +865,10 @@
       "published": "2024-11-12T10:55:00+01:00",
       "modified": "2025-01-13T00:10:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/673272cd3d51b43a8c151557/1736723427426/Hyundai+Commission+Mire+Lee+Open+Wound%2C+Installation+View%2C+Photo+%C2%A9+Tate+%28Larina+Fernandes%29+%2822%29.jpg?format=1500w",
-      "_hash": "d5a852a72ccfa186bc380de35a37cd686fca38a08e5a85d0792ae25f08ba01f1",
-      "_fetched_at": "2026-10-28T04:42:33.092468+00:00"
+      "_hash": "ca57ca43960718cea8d4176d8f1b718d41af97e342ecfe918500c454d753906b",
+      "_fetched_at": "2027-01-01T21:55:15.175276+00:00",
+      "seo_title": "Mire Lee alla Turbine Hall della Tate Modern fa discutere — ARTBOOMS",
+      "seo_description": "Conosciuta per le sue sculture cinetiche a tinte forti, Mire Lee, alla Turbine Hall della Tate Modern di Londra  con la sua Hyndai Commission, ha innescato un dibattito."
     },
     "https://www.artbooms.com/blog/tesfaye-urgessa-padiglione-etiopia": {
       "url": "https://www.artbooms.com/blog/tesfaye-urgessa-padiglione-etiopia",
@@ -13713,7 +13719,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1071,
-  "last_scan": "2027-01-01T21:40:15.276964+00:00",
+  "cursor": 1074,
+  "last_scan": "2027-01-01T21:55:14.896055+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
