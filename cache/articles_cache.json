@@ -2159,8 +2159,10 @@
       "published": "2023-03-08T10:59:00+01:00",
       "modified": "2023-06-14T02:28:35+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63f2a77d16cb4e5cd288c569/1686702515909/1Wayne_Thiebud_Pies_LAC_300x207mm.jpg?format=1500w",
-      "_hash": "626db4a93373f0b66289eeb5b0000610fda9426730de4723883f0a5a456aca8a",
-      "_fetched_at": "2026-10-28T03:18:43.817860+00:00"
+      "_hash": "e8910c2b04ff2dc8bdab1ff140f150cc2d1a8bc094f4481fc7e61b841c0ddf4a",
+      "_fetched_at": "2027-01-01T11:55:13.806812+00:00",
+      "seo_title": "La piittura golosa di Wayne Thiebaud alla Fondazione Beyeler — ARTBOOMS",
+      "seo_description": "Wayne Thiebaud, ha documentato 100 anni di storia americana.  Dipingendo soprattutto nature morte in cui rappresentava torte, dolcett e altri oggetti. Adesso la Fondazione Beyeler di Basilea  ha in corso una mostra dedicata al suo lavoro."
     },
     "https://www.artbooms.com/blog/reaching-for-the-stars-firenze": {
       "url": "https://www.artbooms.com/blog/reaching-for-the-stars-firenze",
@@ -2170,8 +2172,10 @@
       "published": "2023-03-07T10:54:00+01:00",
       "modified": "2024-03-27T01:39:42+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/64051d9498e5bf333e619dec/1711499982333/28%28DSC00463%29%C2%A9ElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "11bf19dbb2951786eea0c776ab983aa1edcd0e208338f0475aa1abebae78e52c",
-      "_fetched_at": "2026-10-28T03:18:42.915555+00:00"
+      "_hash": "ebffd97ff9da327f3beefe83f7b1dc0b47170c782dba50bcd219322041d4a319",
+      "_fetched_at": "2027-01-01T11:55:12.542603+00:00",
+      "seo_title": "\"Reaching for the stars\", a Palazzo Strozzi tra le stelle dell'arte — ARTBOOMS",
+      "seo_description": "La mostra “Reaching for the Stars”  porterà  i visitatori di Palazzo Strozzi nel firmamento dell’arte  di oggi.  In un viaggio nato dalla collaborazione con Fondazione Sandretto Re Rebaudengo. Tra stelle come Damien Hrst, Maurizio Cattelan e Lynette Yiadom-Boakye ."
     },
     "https://www.artbooms.com/blog/yayoi-kusama-infinito-presente": {
       "url": "https://www.artbooms.com/blog/yayoi-kusama-infinito-presente",
@@ -2181,8 +2185,10 @@
       "published": "2023-03-01T10:58:00+01:00",
       "modified": "2023-06-14T02:32:41+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63fa894b8a38114f1c6aad5a/1686702761338/01.jpg?format=1500w",
-      "_hash": "f045b01132b4c302b09d8ebdfcd5f7bf3149040ce4e4e1a57fbb76ad57462768",
-      "_fetched_at": "2026-10-28T03:18:42.011079+00:00"
+      "_hash": "98ae2d330904d9d99d9eedd3e9811c66561e21c35874aa0772c6ee4cb7806332",
+      "_fetched_at": "2027-01-01T11:55:11.482480+00:00",
+      "seo_title": "Anche 1 Intinity Mirror Room x \"Yayoi Kusama. Infinito Presente\" — ARTBOOMS",
+      "seo_description": "Sarà Palazzo della Ragione di Bergamo  \"Yayoi Kusama. Infinito Presente\". Una personale dedicata a Yayoi Kusama che tra le altre cose esporrà una delle sue \"Infinity Mirror Room\"."
     },
     "https://www.artbooms.com/blog/toshihiko-shibuya-generation": {
       "url": "https://www.artbooms.com/blog/toshihiko-shibuya-generation",
@@ -13475,7 +13481,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 951,
-  "last_scan": "2027-01-01T11:40:11.189040+00:00",
+  "cursor": 954,
+  "last_scan": "2027-01-01T11:55:10.930699+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
