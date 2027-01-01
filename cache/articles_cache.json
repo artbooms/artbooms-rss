@@ -3743,8 +3743,10 @@
       "published": "2021-11-24T10:58:00+01:00",
       "modified": "2022-01-17T02:47:47+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/61997b451cc421520fb654b8/1637448517897/Sun-Peng.jpg?format=1500w",
-      "_hash": "a799af2ff31ae5bcb22dd1df5c7ba6ed3dec8dcd3e9be4ed05567048dbeb2bac",
-      "_fetched_at": "2026-10-28T01:38:03.878476+00:00"
+      "_hash": "fa2366173805ee84363bba70ed894de2cf3ba48aef91529fbbfcd3eec0a1031f",
+      "_fetched_at": "2026-12-31T23:55:08.713072+00:00",
+      "seo_title": "Tutte le sculture iperrealiste iconiche. Da DeAndrea a Sun Yuan e Peng Yu — ARTBOOMS",
+      "seo_description": "Proprio tutte le opere iconiche della scultura iperrealista. Dalla sexy “Kathy Hague” di John DeAndrea (quella che compare nelle Vacanze Intelligenti) fino al terrorista di \"I am Here \"di Sun Yuan e Peng Yu. Staranno insieme per tre mesi soltanto."
     },
     "https://www.artbooms.com/blog/li-song-song-pittura-figurativa-astratta": {
       "url": "https://www.artbooms.com/blog/li-song-song-pittura-figurativa-astratta",
@@ -3754,8 +3756,10 @@
       "published": "2021-11-23T11:03:00+01:00",
       "modified": "2022-01-17T02:50:34+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6192f55d388cab1e203fa260/1642384234973/songsong-4-960x1144%402x.jpg?format=1500w",
-      "_hash": "aeed6143b023aa436131b369dd41cdb1f705e0d75857d60b46227f090f6b1db4",
-      "_fetched_at": "2026-10-28T01:38:02.743663+00:00"
+      "_hash": "80f33a8bf38284325ac57792b9d694c82d3542cb6874441bf7f39966766cce47",
+      "_fetched_at": "2026-12-31T23:55:07.700934+00:00",
+      "seo_title": "La pittura figurativa e astratta di Li Songsong — ARTBOOMS",
+      "seo_description": "La pittura di Li Song Song salva dei frammenti di Storia ma è anche un diario emotivo. Un paradosso, come l'essere figurativa e astratta allo stesso tempo."
     },
     "https://www.artbooms.com/blog/hans-op-de-beeck-boatman": {
       "url": "https://www.artbooms.com/blog/hans-op-de-beeck-boatman",
@@ -3765,8 +3769,10 @@
       "published": "2021-11-19T10:54:00+01:00",
       "modified": "2023-01-23T00:48:33+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61918cb266ada547ff659324/1674431313279/BIG_HAOP2021_dc.jpg?format=1500w",
-      "_hash": "eb468fc82b7b4577a99c2f197e9830fc86da3a7c06f087d11fc451819f99316c",
-      "_fetched_at": "2026-10-28T01:38:01.534691+00:00"
+      "_hash": "a6f89879f9ec897c389f7632f776bc3e5d86d520be925467e153e0e8ff004c65",
+      "_fetched_at": "2026-12-31T23:55:06.557399+00:00",
+      "seo_title": "L'iperrealismo trasognato e amaro di Hans Op De Beeck — ARTBOOMS",
+      "seo_description": "Iperrealiste fino a riprodurre il dettaglio più minuto, le  sculture di Hans Op De Beeck, raccontando storie dolci amare. Ne è un esempio “The Boatman”  (Il Barcaiolo), in cui un uomo, forse un senza tetto, impacchettati tutti i suoi averi prende il largo tra canneti e ninfee."
     },
     "https://www.artbooms.com/blog/frida-kahlo-film-ali-ray": {
       "url": "https://www.artbooms.com/blog/frida-kahlo-film-ali-ray",
@@ -13187,7 +13193,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 807,
-  "last_scan": "2026-12-31T23:40:06.615301+00:00",
+  "cursor": 810,
+  "last_scan": "2026-12-31T23:55:06.296116+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
