@@ -1961,8 +1961,10 @@
       "published": "2023-04-21T10:57:00+02:00",
       "modified": "2023-06-14T01:20:38+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/643c822d01788c5ec8e16d61/1686698438466/15_LE_Batiment_01.jpg?format=1500w",
-      "_hash": "3797911c17f102784c228e6bf9e22be4ccd51851c6a808eba05fe2b98877788e",
-      "_fetched_at": "2026-10-28T03:31:18.298619+00:00"
+      "_hash": "6d0e4356edb522d2ae858227860a8d6df21dbf1ab38f660a798a20a9e6e300d5",
+      "_fetched_at": "2027-01-01T13:25:14.250968+00:00",
+      "seo_title": "Oltre la Soglia: Leandro Erlich a Palazzo Reale di Milano — ARTBOOMS",
+      "seo_description": "Il famoso artista Leandro Erlich, capace di stupire e divertire i visitatori, sarà a Palazzo Reale di Milano con la grande mostra \"Oltre la Soglia\"."
     },
     "https://www.artbooms.com/blog/tessuto-mattoni-alcova-milano-2023": {
       "url": "https://www.artbooms.com/blog/tessuto-mattoni-alcova-milano-2023",
@@ -1972,8 +1974,10 @@
       "published": "2023-04-20T10:57:00+02:00",
       "modified": "2023-06-14T01:23:32+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6440688187b1894a836f9f47/1686698612912/brick-textiles-natural-material-studio-alcova-milan-design-week-hero.jpg?format=1500w",
-      "_hash": "2711d291c9ea1b72240e70fa791a92f1c906d3aebdec6bb4d63461572fe1039d",
-      "_fetched_at": "2026-10-28T03:31:16.958559+00:00"
+      "_hash": "2c73cc617189df7e18f9ad1bba54c445cdf24912bd0bca2d026976333ccc1be2",
+      "_fetched_at": "2027-01-01T13:25:12.900759+00:00",
+      "seo_title": "I tessuti fatti di mattoni ad Alcova per la Milano Design Week — ARTBOOMS",
+      "seo_description": "I tessuti. inventati da Natural Material Studio e Zuzanna Skurka, , sono fatti di mattoni.. Sono stati presentati allo spazio Alcova in occasione della Miano Design Week"
     },
     "https://www.artbooms.com/blog/daliland-film-salvador-dali": {
       "url": "https://www.artbooms.com/blog/daliland-film-salvador-dali",
@@ -1983,8 +1987,10 @@
       "published": "2023-04-19T10:57:00+02:00",
       "modified": "2023-06-14T01:25:48+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/643c8b61bd20c01b64c300f9/1686698748618/copia.jpg?format=1500w",
-      "_hash": "09b2f6f4c18ba5646f3d243eacf2323cd2cfebf3b0d67b13223208a616c1d660",
-      "_fetched_at": "2026-10-28T03:31:15.602533+00:00"
+      "_hash": "68227de582c6a11726d657c50d1df42c6ff6bfd93e0815ecd904fa05d521e236",
+      "_fetched_at": "2027-01-01T13:25:11.704017+00:00",
+      "seo_title": "Daliland: il glamour e gli eccessi degli ultimi anni di Salvador Dalì  — ARTBOOMS",
+      "seo_description": "Daliland, il film con Ben Kingsley, nei panni di Salvador Dalì, e Barbara Sukowa, in quelli della moglie Gala, sarà nei cinema dal 25 maggio 2023."
     },
     "https://www.artbooms.com/blog/ugo-mulas-le-stanze-della-fotografia": {
       "url": "https://www.artbooms.com/blog/ugo-mulas-le-stanze-della-fotografia",
@@ -13511,7 +13517,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 969,
-  "last_scan": "2027-01-01T13:10:11.658572+00:00",
+  "cursor": 972,
+  "last_scan": "2027-01-01T13:25:11.372558+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
