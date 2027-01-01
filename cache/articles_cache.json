@@ -3512,8 +3512,10 @@
       "published": "2022-01-21T10:55:00+01:00",
       "modified": "2022-01-21T10:55:48+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61e9def9e9bacc0844fc8580/1642758948816/Oliver+Beer_Simple+Rights+_+Unattained+Goals_photo+by+Hedi+Jaansoo_7.jpg?format=1500w",
-      "_hash": "8a3c6a9f8ce495730730f2e175aa6851b0e1dcef76697465bbbf44a827e440b9",
-      "_fetched_at": "2026-10-28T01:52:45.567808+00:00"
+      "_hash": "c0731ea6522ec82359bdc73dc533613698eee5d96d2138bae1e9d28e34d51425",
+      "_fetched_at": "2027-01-01T01:40:10.446471+00:00",
+      "seo_title": "Oliver Beer che fa cantare vasi, pentole ed edifici — ARTBOOMS",
+      "seo_description": "Nelle sue installazioni l'artista Oliver Beer fa cantare oggetti o edifici.  Si è infatti convinto presto che dentro ogni oggetto inanimato si nasconda un suono. E talvolta una nota perfetta."
     },
     "https://www.artbooms.com/blog/sabbia-ghiacciata-lago-michigan-foto-joshua-nowicki": {
       "url": "https://www.artbooms.com/blog/sabbia-ghiacciata-lago-michigan-foto-joshua-nowicki",
@@ -3523,8 +3525,10 @@
       "published": "2022-01-20T10:47:00+01:00",
       "modified": "2022-01-20T10:47:06+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61e0ac0cd826514b2131370b/1642672026960/nowicki-5-960x640%402x.jpg?format=1500w",
-      "_hash": "46e2256723f15c537229bc430e39fc4a8d06027ccad688641f9994d7070696e3",
-      "_fetched_at": "2026-10-28T01:52:44.259812+00:00"
+      "_hash": "5c9edd7cbaa146803b8679a421bed15767841825f88737dcf8c2f568a05aeb8f",
+      "_fetched_at": "2027-01-01T01:40:09.254329+00:00",
+      "seo_title": "Le sculture di sabbia ghiacciata fotografate da  Nowicki — ARTBOOMS",
+      "seo_description": "Il  fotografo  statunitense Joshua Nowicki ha recentemente condiviso  delle immagini che  mostrano le sculture di sabbia ghiacciata erosa dal vento. Il fenomeno  si  verifica  in inverno sulle spiagge del Lago Michigan."
     },
     "https://www.artbooms.com/blog/daina-taimina-instllazione-uncinetto-iperbolico": {
       "url": "https://www.artbooms.com/blog/daina-taimina-instllazione-uncinetto-iperbolico",
@@ -3534,8 +3538,10 @@
       "published": "2022-01-19T11:52:00+01:00",
       "modified": "2025-12-01T03:19:40+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/619c23cf29144a2258346609/1764555580298/Daina_Taimina_Dreams_and_Memories_01_by_Didzis_Grozds.jpg?format=1500w",
-      "_hash": "ea19bb0f11e801eed21d9eb08d7d9c80a3b07e91e78ab83e871a4fcb5638ad00",
-      "_fetched_at": "2026-10-28T01:52:42.975886+00:00"
+      "_hash": "7b3c93a1455b53744c3b98e7989dd74bb9796a3afbbbdcef2e6bafa35da81959",
+      "_fetched_at": "2027-01-01T01:40:08.012997+00:00",
+      "seo_title": "L'opera di forme iperboliche di Daina Taimina. Fatta all'uncinetto — ARTBOOMS",
+      "seo_description": "La monumentale installazione “Dreams and Memories” della matematica  lettone, Daina Taimina, composta da centinaia di forme iperboliche fatte all’uncinetto, è stata costruita lavorando solo filati riciclati. Come lana ma anche sacchetti di plastica o nastri di vecchie videocassette"
     },
     "https://www.artbooms.com/blog/ronda-di-notte-rembrandt-foto-altissima-definizione": {
       "url": "https://www.artbooms.com/blog/ronda-di-notte-rembrandt-foto-altissima-definizione",
@@ -13229,7 +13235,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 828,
-  "last_scan": "2027-01-01T01:25:06.879551+00:00",
+  "cursor": 831,
+  "last_scan": "2027-01-01T01:40:07.493166+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
