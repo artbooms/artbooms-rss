@@ -3446,8 +3446,10 @@
       "published": "2022-02-03T10:56:00+01:00",
       "modified": "2022-02-03T10:56:01+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61f4642a75e6f941361417ab/1643882161488/bowl-1.jpg?format=1500w",
-      "_hash": "9f4acd10e5180d4e2a4b1e4b48c2e7b44f760383170f2e3d10a0dd97ad8b8c6f",
-      "_fetched_at": "2026-10-28T01:56:56.695121+00:00"
+      "_hash": "1d7c4a8de457aa351af182a85f770ec06956637c172f405794286524fe880e29",
+      "_fetched_at": "2027-01-01T02:10:10.247901+00:00",
+      "seo_title": "Trovata integra una ciotola romana in vetro blu di 2000 anni fa — ARTBOOMS",
+      "seo_description": "A Nimega nei Paesi Bassi è stata  da poco rinvenuta una ciotola romana in vetro blu.  Si stima sia stata creata 2000 anni fa e che sia rimasta sepolta per centinaia d’anni. Tuttavia non ha nemmeno un graffio."
     },
     "https://www.artbooms.com/blog/precious-okoyomon": {
       "url": "https://www.artbooms.com/blog/precious-okoyomon",
@@ -3457,8 +3459,10 @@
       "published": "2022-02-01T10:52:00+01:00",
       "modified": "2022-02-03T01:05:58+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61db80e95e8e0701b569b381/1643846758326/mmk_precious_okoyomon_1.1920x0.jpg?format=1500w",
-      "_hash": "7ddb6ef1814041b385440b144d94c677f2cceab908733eeb172cd37c07709c80",
-      "_fetched_at": "2026-10-28T01:56:55.414518+00:00"
+      "_hash": "7d2b301dd2d3facbf6642727b0132264c88974ec3c091c7d0564f0eddc6added",
+      "_fetched_at": "2027-01-01T02:10:08.822485+00:00",
+      "seo_title": "Precious Okoyomon che tramuta i musei in poetiche foreste — ARTBOOMS",
+      "seo_description": "Artista visuale, poetessa e chef, la nigeriano-americana Precius Okoyomon, è giovane e molto apprezzata. Cecilia Alemanni (che quest’anno curerà Biennale di Venezia) ha inserito una sua installazione tra le migliori cose del 2021."
     },
     "https://www.artbooms.com/blog/emanuelle-maureaux-installazioni-colorate": {
       "url": "https://www.artbooms.com/blog/emanuelle-maureaux-installazioni-colorate",
@@ -3468,8 +3472,10 @@
       "published": "2022-01-28T10:52:00+01:00",
       "modified": "2022-01-28T10:52:52+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61f3294e4ab5ef4e7e2d06b7/1643363572220/4_emmanuelle_moureaux_100_colors_35_mt-960x640%402x.jpg?format=1500w",
-      "_hash": "9e51f8e3d67f3ec87d00f16edce212416281e0539183f228eaa403a4cecb9416",
-      "_fetched_at": "2026-10-28T01:56:54.362421+00:00"
+      "_hash": "eaeea1d05ef8f0718f0d4ae9090e0f87118b98442cdf8a8c0f499f9b65f65487",
+      "_fetched_at": "2027-01-01T02:10:07.802195+00:00",
+      "seo_title": "La colorata installazione di Emanuelle Moureaux in washi tape — ARTBOOMS",
+      "seo_description": "Emanuelle Moureaux usato 6000 strisce di nastro adesivoi per realizzare la sua ultima colorata installazione. E' arrivata quasi al soffitto della fabbrica. Ma senza dimenticare di lasciare una galleria dove le persone potevano passare immergendosi nel colore."
     },
     "https://www.artbooms.com/blog/dmitry-kokh-foto-orsi-polari-isola-kolyuchin": {
       "url": "https://www.artbooms.com/blog/dmitry-kokh-foto-orsi-polari-isola-kolyuchin",
@@ -13241,7 +13247,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 834,
-  "last_scan": "2027-01-01T01:55:07.070475+00:00",
+  "cursor": 837,
+  "last_scan": "2027-01-01T02:10:07.587565+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
