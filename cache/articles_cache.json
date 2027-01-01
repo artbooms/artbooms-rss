@@ -3116,8 +3116,10 @@
       "published": "2022-04-06T10:56:00+02:00",
       "modified": "2022-04-06T10:56:57+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/62478a2f32472f6b1e0c3122/1649235417438/ENESS_A7R4743%2B%284k%2B16x9%29%2Bbanner.jpg?format=1500w",
-      "_hash": "cb0661324157b82b736f4b7ab3ee84ad51eb1770522377ac036aeabe656cc916",
-      "_fetched_at": "2026-10-28T02:17:55.677478+00:00"
+      "_hash": "c1f01661a4525669b3a0ef84c9449e4fbd0566b79ceab7e9769cff98705adb6b",
+      "_fetched_at": "2027-01-01T04:40:11.370280+00:00",
+      "seo_title": "Come manga 3d le sculture gonfiabili interattive di Eness  — ARTBOOMS",
+      "seo_description": "Lo studio australiano Eness crea delle coloratissime installazioni che mixano diversi tipi di tecnologie per suscitare stupore.  Spesso opere d’arte pubblica  sono fatte di gonfiabili."
     },
     "https://www.artbooms.com/blog/ai-weiwei-la-commedia-umana": {
       "url": "https://www.artbooms.com/blog/ai-weiwei-la-commedia-umana",
@@ -3127,8 +3129,10 @@
       "published": "2022-04-05T10:56:00+02:00",
       "modified": "2022-04-05T10:56:33+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6248e4f52ac77714212aa568/1649148993911/03_Weiwei_6490_photo+credit+Edward+Smith.jpg?format=1500w",
-      "_hash": "cd14eb37d16122a80b9b5e1453feee72c0a7ba1667f62741e2a7c0d6d285d25c",
-      "_fetched_at": "2026-10-28T02:17:54.377829+00:00"
+      "_hash": "533ea9269525430752dbc871f9832060d00c38375c77edb1552a41c07081fcd9",
+      "_fetched_at": "2027-01-01T04:40:10.164013+00:00",
+      "seo_title": "La Commedia Umana Ai Weiwei un colossale lampadario — ARTBOOMS",
+      "seo_description": "L’opera La Commedia Umana di Ai Weiwei è una scultura in vetro carica di humor nero e riferimenti alla Storia dell’Arte. Un enorme lampadario in vetro di Murano che è stato installato alle Terme di Diocleziano a Roma."
     },
     "https://www.artbooms.com/blog/asta-polvere-luna": {
       "url": "https://www.artbooms.com/blog/asta-polvere-luna",
@@ -3138,8 +3142,10 @@
       "published": "2022-04-01T10:58:00+02:00",
       "modified": "2022-04-01T10:58:39+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/62462fd3252824426e07134d/1648803519400/image.jpg?format=1500w",
-      "_hash": "28d728e85235a2b0f2bf3537c4571efe59ac9b04345ba9ee73fda7df93525f14",
-      "_fetched_at": "2026-10-28T02:17:53.307072+00:00"
+      "_hash": "aadc37142ee53c7cda0cebfab9c5f775d67f4b6b92d5769a9104275d8097da9a",
+      "_fetched_at": "2027-01-01T04:40:08.889069+00:00",
+      "seo_title": "All’asta il campione di polvere lunare raccolto da Apollo 11 — ARTBOOMS",
+      "seo_description": "Il mese prossimo la casa d’aste Bonham metterà in vendita il primo campione di polvere lunare raccolto dall’astronauta statunitense Neil Armstrong, durante la celebre missione apollo 11."
     },
     "https://www.artbooms.com/blog/maurizio-cattelan-you": {
       "url": "https://www.artbooms.com/blog/maurizio-cattelan-you",
@@ -13301,7 +13307,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 864,
-  "last_scan": "2027-01-01T04:25:08.391202+00:00",
+  "cursor": 867,
+  "last_scan": "2027-01-01T04:40:08.466141+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
