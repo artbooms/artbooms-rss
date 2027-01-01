@@ -3479,8 +3479,10 @@
       "published": "2022-01-27T10:58:00+01:00",
       "modified": "2022-01-27T10:58:32+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61f1e0133508804793958eb0/1643277512674/kokh-3.jpg?format=1500w",
-      "_hash": "6d043ce6fc9afc3aefa91f7c92b0c26cf8ff328553082fb789332d881dd6a091",
-      "_fetched_at": "2026-10-28T01:54:51.287963+00:00"
+      "_hash": "94469e78f4de32fc14b154580a7e4db9521575587b6d2dada281576d921b5ea3",
+      "_fetched_at": "2027-01-01T01:55:09.784505+00:00",
+      "seo_title": "Le foto  di Dmitry Kokh agli orsi polari diventati padroni  di casa  — ARTBOOMS",
+      "seo_description": "Dmitry Kokh ha fotografato gli orsi polari sulla remota Isola di Kolyuchin. Gli animali erano intenti  a guardarlo dalle finestre di una stazione meterologica \n russa abbandonata."
     },
     "https://www.artbooms.com/blog/anicka-yi-metaspore": {
       "url": "https://www.artbooms.com/blog/anicka-yi-metaspore",
@@ -3490,8 +3492,10 @@
       "published": "2022-01-26T10:54:00+01:00",
       "modified": "2022-03-15T02:23:45+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61f06388360a0d0ee1699a75/1647307425462/anicka-yi-picc.jpg?format=1500w",
-      "_hash": "1399b365900c5b706ea7b77dbe2a7786330cc8fdec1836e84dc79e8a071b3c4b",
-      "_fetched_at": "2026-10-28T01:54:49.976814+00:00"
+      "_hash": "862c216ca01c39fcaef8485554aea21df049524bd7fa4a29867f6b72ae2c9ead",
+      "_fetched_at": "2027-01-01T01:55:08.523012+00:00",
+      "seo_title": "L’arte di Anicka Yi tra batteri, fiori fritti e strani profumi — ARTBOOMS",
+      "seo_description": "L’artista Anicka Yi lavora con una moltitudine di materiali diversi e inconsueti. Ma i suoi preferiti sono le colture di batteri e i profumi. In occasione della mostra Metaspore al Pirelli Hangar Bicocca si potranno vedere e annusare tutti dal vivo."
     },
     "https://www.artbooms.com/blog/jakob-kudsk-steensen": {
       "url": "https://www.artbooms.com/blog/jakob-kudsk-steensen",
@@ -3501,8 +3505,10 @@
       "published": "2022-01-25T10:58:00+01:00",
       "modified": "2022-01-25T10:58:17+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/61d4f91c1430494a8d77c20a/1641347356416/arte-digitale-02.jpg?format=1500w",
-      "_hash": "65277420f278e5240b1891b34c92e70e5c7f8f88b3bde3af38452e297853ed7f",
-      "_fetched_at": "2026-10-28T01:54:48.600457+00:00"
+      "_hash": "58f31d5052665b71b699bb9bd5334fb0861b3a358d85e636c462f34fa511e155",
+      "_fetched_at": "2027-01-01T01:55:07.304075+00:00",
+      "seo_title": "I romantici paesaggi virtuali di Jakob Kudsk Steensen — ARTBOOMS",
+      "seo_description": "L’artista di origine danese Jakob Kudsk Steensen ricostruisce ambienti naturali incontaminati e fiabeschi usando le tecnologie più all’avanguardia, Realtà virtuale compresa."
     },
     "https://www.artbooms.com/blog/oliver-beer": {
       "url": "https://www.artbooms.com/blog/oliver-beer",
@@ -13235,7 +13241,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 831,
-  "last_scan": "2027-01-01T01:40:07.493166+00:00",
+  "cursor": 834,
+  "last_scan": "2027-01-01T01:55:07.070475+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
