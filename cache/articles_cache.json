@@ -3314,8 +3314,10 @@
       "published": "2022-03-01T10:54:00+01:00",
       "modified": "2022-03-05T23:33:26+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/621d59af57d55645869a39ec/1646519606459/russia-padiglione.jpg?format=1500w",
-      "_hash": "1efa4e1e8eebef83d1959dd608252e6296235ef9424a419f8a5f4c15f01a486e",
-      "_fetched_at": "2026-10-28T02:05:21.227238+00:00"
+      "_hash": "dd2ffb819f3c1eb5d634987bb5ee80371223969ab6b66451f2e3a0959990ca89",
+      "_fetched_at": "2027-01-01T03:10:10.683831+00:00",
+      "seo_title": "Alla Biennale Arte 2022 non ci sarà il Padiglione Russia — ARTBOOMS",
+      "seo_description": "Alla Biennale di Venezia 2022 il Padiglione Russia non ci sarà. Gli artisti Kirill Savchenkov, Alexandra Sukhareva e il curatore Raimundas Malasauskas, hanno dato le dimissioni. In bilico anche la partecipazione dell'Ucraina dopo l'inizio del conflitto."
     },
     "https://www.artbooms.com/blog/anicka-yi-biologizing-the-machine-spillover-zoonotica-metaspore": {
       "url": "https://www.artbooms.com/blog/anicka-yi-biologizing-the-machine-spillover-zoonotica-metaspore",
@@ -3325,8 +3327,10 @@
       "published": "2022-02-24T10:49:00+01:00",
       "modified": "2022-03-05T23:35:51+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6216c36945ecc76b07a915b6/1646519751309/9_Q1A2155.jpg?format=1500w",
-      "_hash": "737c0328d940a87d4f3ab1ef421966711b58c67e8db071b2e1d501365c917447",
-      "_fetched_at": "2026-10-28T02:05:19.707822+00:00"
+      "_hash": "2e659948418f81725097ac9527a10ba02dde4aa7440a0431671265c876144639",
+      "_fetched_at": "2027-01-01T03:10:09.332766+00:00",
+      "seo_title": "Biologizing the Machine (spillover zoonotica) di Anicka Yi — ARTBOOMS",
+      "seo_description": "Da lontano sembrano una serie di dipinti astratti.  Ma Biologizing the Machine (Spillover Zoonotica), realizzata da Anicka Yi per Pirelli Hangar Bicocca (Milano) in occasione della mostra Metaspore, è un'insieme di colture batteriche."
     },
     "https://www.artbooms.com/blog/jeff-koons-art-car-bmw": {
       "url": "https://www.artbooms.com/blog/jeff-koons-art-car-bmw",
@@ -3336,8 +3340,10 @@
       "published": "2022-02-23T10:54:00+01:00",
       "modified": "2025-12-07T05:19:02+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6215524896cda973e40261aa/1765081142968/bmw-8-x-jeff-koons-104-1644948454.jpg?format=1500w",
-      "_hash": "f5d60e5504a045fe84eee1fe4ba7219ca8567f5b6c419c9fe198022e352cb057",
-      "_fetched_at": "2026-10-28T02:05:18.587215+00:00"
+      "_hash": "7e5a10fcd052d4bfa56194bc6d9719e34f6b90c59f39edc5bc29d5e59ac0aa03",
+      "_fetched_at": "2027-01-01T03:10:08.082122+00:00",
+      "seo_title": "The 8 x Jeff Koons: La seconda Bmw Art Car di Jeff Koons — ARTBOOMS",
+      "seo_description": "The 8 x Jeff Koons, la Bmw firmata da Jeff Koons è un’auto coloratissima in edizione limitata, a un prezzo tutto sommato abbordabile. Koons è il primo art a disegnare due Bmw Art Cars da quando la serie è stata inaugurata nel 1975."
     },
     "https://www.artbooms.com/blog/steve-mcqueen-static-sunshine-state": {
       "url": "https://www.artbooms.com/blog/steve-mcqueen-static-sunshine-state",
@@ -13265,7 +13271,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 846,
-  "last_scan": "2027-01-01T02:55:07.494071+00:00",
+  "cursor": 849,
+  "last_scan": "2027-01-01T03:10:07.798565+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
