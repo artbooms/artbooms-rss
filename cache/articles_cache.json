@@ -1103,8 +1103,10 @@
       "published": "2024-05-22T10:54:00+02:00",
       "modified": "2024-05-22T10:54:32+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/664d26223623b217317ae6ae/1716332066644/24.05.16.FB_Sommerausstellung_21442_Def.jpg?format=1500w",
-      "_hash": "23dd83690c9c890eaa9ebfdf2498c394c1deb17604a77b741cc4191f4d4dc08e",
-      "_fetched_at": "2026-10-28T04:25:50.359665+00:00"
+      "_hash": "cc7e9d958d6a3ce2a7ea97e53b38d3008b02009bf1f2f519234f89d27da4674c",
+      "_fetched_at": "2027-01-01T19:55:16.917473+00:00",
+      "seo_title": "“Dance with Daemons” alla Fondazione Beyeler, — ARTBOOMS",
+      "seo_description": "Con \"Dance with Daemons\" i visitatori della Fondazione Beyeler vedrannp un museo del tutto trasformato. All'esposizione hanno  lavorato gli artisti più stimati, vere e proprie star, come Carsten Holler col suo letto-robot."
     },
     "https://www.artbooms.com/blog/padiglione-italia-massimo-bartolini": {
       "url": "https://www.artbooms.com/blog/padiglione-italia-massimo-bartolini",
@@ -1114,8 +1116,10 @@
       "published": "2024-05-21T10:57:00+02:00",
       "modified": "2024-05-21T10:57:19+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/664aa114c94862378f1423e9/1716166932637/AVZ-ITALIA-8518.jpg?format=1500w",
-      "_hash": "4d9c06290985f423acd0b44fcd85b879ec3357c64822ec76cd05159582c24035",
-      "_fetched_at": "2026-10-28T04:25:48.982323+00:00"
+      "_hash": "be3e8ee5e9e8b3ff79bc07467c34c8c76652e3c8d5bb3e23dee01b58edb9bde5",
+      "_fetched_at": "2027-01-01T19:55:15.699792+00:00",
+      "seo_title": "Biennale Venezia 2024| Il Padiglione Italia di Massimo Bartolini — ARTBOOMS",
+      "seo_description": "Magari un po' fuori  posto nella biennale  della decolonizzazione,  “Due qui / To Hear”, il Padiglione Italia di Massimo Bartolini per la 60esima Esposizione Internazionale d’Arte – La Biennale di Venezia è comunque molto bello."
     },
     "https://www.artbooms.com/blog/julian-charriere-calls-for-action": {
       "url": "https://www.artbooms.com/blog/julian-charriere-calls-for-action",
@@ -1125,8 +1129,10 @@
       "published": "2024-05-16T10:51:00+02:00",
       "modified": "2024-05-21T22:45:13+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/66453c5f88acbf7abd98e308/1716324313935/02_JulianCharrriere_WesternAndeanCloudForest_Ecuador_2024.jpg?format=1500w",
-      "_hash": "612e3055d01c07331257d73a8096d0b94b30020d629e89e70c80febfb0e6163a",
-      "_fetched_at": "2026-10-28T04:25:47.836210+00:00"
+      "_hash": "05b5e2339ae585c1beeb28e6adb972415ee0e2625d1753b03d64b0ab561c89e0",
+      "_fetched_at": "2027-01-01T19:55:14.499116+00:00",
+      "seo_title": "\"Calls for action\" l'opera pubblica di Julian Charrière a Basilea — ARTBOOMS",
+      "seo_description": "Da giugno chi passerà per Basilea si potrà godere “Calls for Action”, una grande opera d’arte pubblica di Julian Charrière. Il progetto prevede un mega schermo per vedere una foresta nelle Ande e una cabina telefonica per parlarci."
     },
     "https://www.artbooms.com/blog/padiglione-senegal-alioune-diagne": {
       "url": "https://www.artbooms.com/blog/padiglione-senegal-alioune-diagne",
@@ -13665,7 +13671,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1047,
-  "last_scan": "2027-01-01T19:40:14.369737+00:00",
+  "cursor": 1050,
+  "last_scan": "2027-01-01T19:55:14.059991+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
