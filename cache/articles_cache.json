@@ -2126,8 +2126,10 @@
       "published": "2023-03-14T10:53:00+01:00",
       "modified": "2023-06-14T02:21:24+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/640e3e1613b627123d809213/1686702084329/7%28DSC08931%29%C2%A9ElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "1089ddb021f165ca4aca0bd545cfe0477a4375d583fc804409e4c199d2d86bbe",
-      "_fetched_at": "2026-10-28T03:20:49.749291+00:00"
+      "_hash": "d14908fd30dc39f1f9a22cb5c24608815484b540a624a97e0243ad4dfa09d685",
+      "_fetched_at": "2027-01-01T12:10:14.536077+00:00",
+      "seo_title": "I ritratti senza forma del Gian  Maria Tosatti pittore — ARTBOOMS",
+      "seo_description": "Conosciuto per le installazioni ambientali, Gian Maria Tosatti, è anche pittore. Dipinge opere astratte pensate come ritratti collettivi."
     },
     "https://www.artbooms.com/blog/-vivian-maier-autoritratti": {
       "url": "https://www.artbooms.com/blog/-vivian-maier-autoritratti",
@@ -2137,8 +2139,10 @@
       "published": "2023-03-10T10:58:00+01:00",
       "modified": "2023-06-14T02:23:34+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/640682ddbd9f93133e8560df/1686702214568/Self-portrait-New-York-1953-%25C2%25A9Estate-of-Vivian-Maier-Courtesy-of-Maloof-Collection-and-Howard-Greenberg-Gallery-NY.jpg?format=1500w",
-      "_hash": "b98b543dbb641b2332b5fae6a801bc89f2eeb88faa4b85b89badd9de7a92a56d",
-      "_fetched_at": "2026-10-28T03:20:48.200313+00:00"
+      "_hash": "db6a1c041a20f3a7bb8ba703d6bf12fb7877287cfe04534e85ba4c2266f5bf02",
+      "_fetched_at": "2027-01-01T12:10:13.260446+00:00",
+      "seo_title": "L'essenza inafferrabile degli autoritratti di Vivian Maier — ARTBOOMS",
+      "seo_description": "La famosa tata-fotografa, Vivian Maier, scattò molti autoritratti.  In queste immagini Maier appare condizionata dall’ambiente a volte fusa ad esso. Come se diventasse invisibile."
     },
     "https://www.artbooms.com/blog/aldo-mondino-palazzo-boncompagni": {
       "url": "https://www.artbooms.com/blog/aldo-mondino-palazzo-boncompagni",
@@ -2148,8 +2152,10 @@
       "published": "2023-03-09T10:59:00+01:00",
       "modified": "2023-06-14T02:25:55+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/640911205cc43707f0a6a41f/1686702355110/02-Palazzo-Boncompagni-Aldo-Mondino-Sala-del-Papa.jpg?format=1500w",
-      "_hash": "502b030bacc502e26179ab68e95cef0bb806b68928ae60d02869c8728cc2bac2",
-      "_fetched_at": "2026-10-28T03:20:46.723340+00:00"
+      "_hash": "65d5681a8a812b09907e3e1f9053d7b1d2776a5988a9b9835b76d4b138ec225f",
+      "_fetched_at": "2027-01-01T12:10:12.067879+00:00",
+      "seo_title": "Aldo Mondino a Palazzo Boncompagni di Bologna — ARTBOOMS",
+      "seo_description": "Tra tappeti di chicchi di caffè e mosaici di cioccolatini, le opere di materiali  bizzarri di Aldo Mondino, nelle suntose sale di Palazzo Boncompagni di Bologna."
     },
     "https://www.artbooms.com/blog/wayne-thiebaud-fondazione-beyeler": {
       "url": "https://www.artbooms.com/blog/wayne-thiebaud-fondazione-beyeler",
@@ -13481,7 +13487,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 954,
-  "last_scan": "2027-01-01T11:55:10.930699+00:00",
+  "cursor": 957,
+  "last_scan": "2027-01-01T12:10:11.496838+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
