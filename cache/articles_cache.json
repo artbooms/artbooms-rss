@@ -2753,8 +2753,10 @@
       "published": "2022-10-26T10:57:00+02:00",
       "modified": "2022-10-26T10:57:02+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63545229e9527344bfdf2cd5/1666774622990/ArtForumW%C3%BCrthCapena_NAMIBIA_FotoMostra_FotoLiviaGranati+%281%29.jpg?format=1500w",
-      "_hash": "7bb83d10e35fe843926dcf3f424571fa42ab8b7dfe8d426aa8ea7cf537fb2c95",
-      "_fetched_at": "2026-10-28T02:41:01.111334+00:00"
+      "_hash": "a3a72c00e6bb555c34e18a3160c3a222bc586b885cda147d5dab58e2107b7ede",
+      "_fetched_at": "2027-01-01T07:25:12.068273+00:00",
+      "seo_title": "Arte contemporanea in Namibia all’Art Forum Wurth di Capena — ARTBOOMS",
+      "seo_description": "L’Art Forum Wurth di Capena ospita la mostra Namibia. Arte di una giovane generazione. Si tratta della più grande esposizione mai tenutasi in Italia sull'arte contemporanea della Namibia."
     },
     "https://www.artbooms.com/blog/olafur-eliasson-palazzo-strozzi-firenze": {
       "url": "https://www.artbooms.com/blog/olafur-eliasson-palazzo-strozzi-firenze",
@@ -2764,8 +2766,10 @@
       "published": "2022-10-25T10:52:00+02:00",
       "modified": "2023-03-15T23:28:58+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/635702000ca62623e5ba79ab/1678919338028/37%28DSC05496%29%C2%A9photoElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "664b10f8e1d1dbfa19208cf1db143851ff6765fd6d51bac1b9e8049979b2c71d",
-      "_fetched_at": "2026-10-28T02:40:59.711039+00:00"
+      "_hash": "9bd11dde7420da7935191a6d302645746aac3321e55b79cfb4a207501169eda9",
+      "_fetched_at": "2027-01-01T07:25:10.811838+00:00",
+      "seo_title": "Olafur Eliasson a Palazzo Strozzi di Firenze con mostra- capolavoro — ARTBOOMS",
+      "seo_description": "Nel tuo tempo in corso a Palazzo Strozzi è la più grande mostra mai dedicata in Italia a Olafur Eliasson. E ha già avuto successo con i suoi 30mila visitatori a pochi giorni dall’inaugurazione."
     },
     "https://www.artbooms.com/blog/fotografia-telescopio-webb-pilastri-della-creazione": {
       "url": "https://www.artbooms.com/blog/fotografia-telescopio-webb-pilastri-della-creazione",
@@ -2775,8 +2779,10 @@
       "published": "2022-10-21T10:53:00+02:00",
       "modified": "2022-10-21T10:53:26+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6351e4339a619d198d7245b5/1666342406994/pillars-detail-2-960x664%402x.jpg?format=1500w",
-      "_hash": "d17b8e21ea09034f662afd8ecda900517bda8856d5a940c377b7a815842eb779",
-      "_fetched_at": "2026-10-28T02:40:58.204233+00:00"
+      "_hash": "38d2524921c6e6736690c82fc4915bf6fa72bb3ecf03461cda39c95d06e6c404",
+      "_fetched_at": "2027-01-01T07:25:09.493522+00:00",
+      "seo_title": "I Pilastri della Creazione in una foto del telescopio Webb — ARTBOOMS",
+      "seo_description": "Il Telescopio Spaziale James Webb ha recentemente scattato una  fotografia senza precedenti dei Pilastri della Creazione. Dove nascono le stelle."
     },
     "https://www.artbooms.com/blog/anselm-kiefer-installazione-pittorica-venezia": {
       "url": "https://www.artbooms.com/blog/anselm-kiefer-installazione-pittorica-venezia",
@@ -13367,7 +13373,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 897,
-  "last_scan": "2027-01-01T07:10:09.293706+00:00",
+  "cursor": 900,
+  "last_scan": "2027-01-01T07:25:09.070397+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
