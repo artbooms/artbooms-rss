@@ -1895,8 +1895,10 @@
       "published": "2023-05-17T10:56:00+02:00",
       "modified": "2023-06-14T01:02:41+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/64640a2630c5946d58e709f5/1686697361247/gilder-14-960x720%402x.jpg?format=1500w",
-      "_hash": "06c68d99907105e0c8fa29605fd1d31458ca3e6cb84ec37dcc49527644083322",
-      "_fetched_at": "2026-10-28T03:35:30.711779+00:00"
+      "_hash": "da0976f8798b4404ea83002e349f424ad77b0d48c2e58c4940e0fb93b149852b",
+      "_fetched_at": "2027-01-01T13:55:14.462503+00:00",
+      "seo_title": "Il Gilder Center di NYC disegnato dallo Studio Gang — ARTBOOMS",
+      "seo_description": "Il Gilder Center parte dell’American Museum of Natural History di New York, ha un’architettura meravigliosa e sorprendente. Con interni che sembrano caverne disegnati dallo Studio Gang di Chicago. E vetri a prova di uccellini"
     },
     "https://www.artbooms.com/blog/maurizio-cattelan-comedian-seul": {
       "url": "https://www.artbooms.com/blog/maurizio-cattelan-comedian-seul",
@@ -1906,8 +1908,10 @@
       "published": "2023-05-16T10:53:00+02:00",
       "modified": "2023-06-14T01:06:13+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6462b0f6342ef839fbae45e9/1686697573271/maurizio-cattelan-banana-comedian.png?format=1500w",
-      "_hash": "f7e7eafc59c94006e3a7b27df0b3d9eeedf7924615c820028e9f26f63adf4bcc",
-      "_fetched_at": "2026-10-28T03:35:29.215844+00:00"
+      "_hash": "47012db15095b95eb2794a900fc8bc67641d1c8d4f80a89e454a504a8db45dd6",
+      "_fetched_at": "2027-01-01T13:55:13.077130+00:00",
+      "seo_title": "“We” di Maurizio Cattelan procede ma a Seul il clima si è fatto teso — ARTBOOMS",
+      "seo_description": "La notizia di uno studente che si è mangiato “Comedian” di Maurizio Cattelan  (ancora) ha fatto il giro del mondo. Un contrattempo da poco per  il museo di Seul ma lo staff adesso è sul chi vive"
     },
     "https://www.artbooms.com/blog/miriam-cahn-opera-danneggiata": {
       "url": "https://www.artbooms.com/blog/miriam-cahn-opera-danneggiata",
@@ -1917,8 +1921,10 @@
       "published": "2023-05-10T10:59:00+02:00",
       "modified": "2023-06-14T01:08:52+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/645aaf8c87005c4d80c9e6a9/1686697732286/1cahn-damn.jpeg?format=1500w",
-      "_hash": "1b7d59eb9a73088b3175c3220c52fd5fce709734388c1d43f8265ecc605b8d30",
-      "_fetched_at": "2026-10-28T03:35:28.077776+00:00"
+      "_hash": "14c6747e7923de549c452259fc69d34d6d88bcc41296779a64425f3950b71308",
+      "_fetched_at": "2027-01-01T13:55:11.815126+00:00",
+      "seo_title": "Danneggiata la contestata opera Miriam Cahn a Parigi — ARTBOOMS",
+      "seo_description": "La mostra di Miriam Cahn al Palais de Tokyo di Parigi è stata scossa dal gesto di un uomo che ha deturpato il dipinto “Fuck abstration!”. L'opera è stata contestatissima fin dall'inizio dello show"
     },
     "https://www.artbooms.com/blog/incoronazione-re-carlo-arte-contemporanea": {
       "url": "https://www.artbooms.com/blog/incoronazione-re-carlo-arte-contemporanea",
@@ -13523,7 +13529,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 975,
-  "last_scan": "2027-01-01T13:40:11.697674+00:00",
+  "cursor": 978,
+  "last_scan": "2027-01-01T13:55:11.592166+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
