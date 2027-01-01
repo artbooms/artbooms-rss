@@ -2390,8 +2390,10 @@
       "published": "2023-01-20T10:58:00+01:00",
       "modified": "2023-06-14T03:26:05+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63b4a9cad60c6b00e106505d/1686705965349/6.06.+Yiadom-Boayke+Lynette_Switcher+%281%29.jpg?format=1500w",
-      "_hash": "b7d4edcb71b65bcf9e84e32f6ae3b6a5ad5f1b84ab95083f0fd00182a9e1d39d",
-      "_fetched_at": "2026-10-28T03:04:03.466243+00:00"
+      "_hash": "b31c05ee6dbc11b394d31972335ffb548f6c6079d299fe1fc049c946e506c9e6",
+      "_fetched_at": "2027-01-01T10:10:13.656674+00:00",
+      "seo_title": "\"Reaching for the Stars\" e l'anno da record di Palazzo Strozzi — ARTBOOMS",
+      "seo_description": "Palazzo Strozzi ha chiuso il 2022 con numeri di visite da record.  Per il 2023 ha annunciato \"Reaching for the Stars\"., che esporrà artistars come Maurizio Cattelan e Lynette Yiadom-Boakye ."
     },
     "https://www.artbooms.com/blog/gian-maria-tosatti-pirelli-hangar-bicocca-nowhere": {
       "url": "https://www.artbooms.com/blog/gian-maria-tosatti-pirelli-hangar-bicocca-nowhere",
@@ -2401,8 +2403,10 @@
       "published": "2023-01-19T10:54:00+01:00",
       "modified": "2023-06-14T03:28:06+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63c8756881b92b2af8f6b05b/1686706086682/Tosatti+12.jpg?format=1500w",
-      "_hash": "448ca15f7de723c699e412a2b1936fa271d8f4def227bedbf1b66b1aeba65157",
-      "_fetched_at": "2026-10-28T03:04:02.085431+00:00"
+      "_hash": "5b1968a06da30674af4b84719b1625cf50d9bbb846a35bb5d13f9fe503934d1c",
+      "_fetched_at": "2027-01-01T10:10:12.377334+00:00",
+      "seo_title": "\"Now/here\"  di Gian Maria Tosatti al Pirelli Hangar Bicocca — ARTBOOMS",
+      "seo_description": "Il Pirelli Hangar Bicocca a febbraio  ospiterà Gian Maria Tosatti. L’artista è stato il primo nella storia ultra- centenaria della Biennale a rappresentare  l’Italia da solo."
     },
     "https://www.artbooms.com/blog/yayoi-kusama-louis-vuitton-2023": {
       "url": "https://www.artbooms.com/blog/yayoi-kusama-louis-vuitton-2023",
@@ -2412,8 +2416,10 @@
       "published": "2023-01-18T10:57:00+01:00",
       "modified": "2025-12-01T03:12:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63bb40e8cb84542ccb046311/1764555147389/1673021650.jpg?format=1500w",
-      "_hash": "8b0c60fabb2ec4674efdf8105add651063260d642503511e0ee6d9c293a90dbb",
-      "_fetched_at": "2026-10-28T03:04:00.950425+00:00"
+      "_hash": "2a3f10b82f229e8e5842e44184faf418849fc9ca256f477be43f83098979ccb1",
+      "_fetched_at": "2027-01-01T10:10:11.159149+00:00",
+      "seo_title": "Yoyoi Kusama per Louis  Vuitton torna dopo 10 anni — ARTBOOMS",
+      "seo_description": "Dopo 10 anni dalla collaborazione tra Yayoi Kusama e Louis Vuitton, il destino dell’artista è tornato a incrociare quello del marchio di moda.  Ne sono uscite una collezione  e una campagna pubblicitaria impegnative."
     },
     "https://www.artbooms.com/blog/olafur-eliasson-esperimenti-forma-colore": {
       "url": "https://www.artbooms.com/blog/olafur-eliasson-esperimenti-forma-colore",
@@ -13433,7 +13439,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 930,
-  "last_scan": "2027-01-01T09:55:09.988863+00:00",
+  "cursor": 933,
+  "last_scan": "2027-01-01T10:10:10.664520+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
