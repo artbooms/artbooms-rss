@@ -1928,8 +1928,10 @@
       "published": "2023-05-09T10:58:00+02:00",
       "modified": "2023-06-14T01:12:08+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/64580c32e27ba5143f653a25/1686697928896/12%28DSC08974%29%C2%A9photoElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "fae2daa4bdd0177b31b7dff6fb74703bdf1edd93dfffcb1e81dd56c63292effe",
-      "_fetched_at": "2026-10-28T03:33:25.033822+00:00"
+      "_hash": "8e5e4f228a4f97318c14f1d8de3b99df1a4ceb886cad98dcc8ca447f12bfdfd9",
+      "_fetched_at": "2027-01-01T13:40:15.062109+00:00",
+      "seo_title": "Festeggiare l’incoronazione con gli Young British Artists — ARTBOOMS",
+      "seo_description": "Per festeggiare in Italia l’incoronazione di Re Carlo III , una buona idea potrebbe essere quella di andare a vedere i cattivi ragazzi dell’arte contemporanea britannica. Gli Young British Artists."
     },
     "https://www.artbooms.com/blog/david-popa-graffiti-ghiaccio": {
       "url": "https://www.artbooms.com/blog/david-popa-graffiti-ghiaccio",
@@ -1939,8 +1941,10 @@
       "published": "2023-04-27T10:58:00+02:00",
       "modified": "2023-06-14T01:14:44+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/64485b1b297e0874af819401/1686698084742/1popa-1-scaled.jpg?format=1500w",
-      "_hash": "d2133f71ef92999a31ea2c27b0ab13f6251e1222665eca6a57608d501e2c1f30",
-      "_fetched_at": "2026-10-28T03:33:23.208160+00:00"
+      "_hash": "215bc2faf2390576a7d82f4e4c15d2ac1e01b4968f4d8e1e132d1e71ddd56c7b",
+      "_fetched_at": "2027-01-01T13:40:13.664411+00:00",
+      "seo_title": "David Popa, che realizza giganteschi graffiti sul ghiaccio alla deriva — ARTBOOMS",
+      "seo_description": "David Popa,  ha sviluppato un suo modo  di fare street-art. Realizza,  dei grandi graffiti in mezzo alla natura. Spesso su lastre di ghiaccio alla deriva.."
     },
     "https://www.artbooms.com/blog/warsaw-1945-1949-rising-from-rubble": {
       "url": "https://www.artbooms.com/blog/warsaw-1945-1949-rising-from-rubble",
@@ -1950,8 +1954,10 @@
       "published": "2023-04-26T10:53:00+02:00",
       "modified": "2023-06-14T01:17:06+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6447087510ec280b8b4702f6/1686698226838/Rising+from+Rubble_cover.jpg?format=1500w",
-      "_hash": "1095440aea5ed244bfab4db9ccb3a72c48578a9d9e4a93540f99799e273a8de3",
-      "_fetched_at": "2026-10-28T03:33:21.738507+00:00"
+      "_hash": "cdc6cc8f4b555abbb3f810592873a458014e01b00f5e1167138cbaa04b42e99d",
+      "_fetched_at": "2027-01-01T13:40:12.282823+00:00",
+      "seo_title": "Come Varsavia venne ricostruita riciclando le rovine — ARTBOOMS",
+      "seo_description": "La mostra \"Warsaw 1945-1949: Rising from Rubble\", in corso al Museo di Varsavia, racconta come la città venne ricostruita riciclando le rovine.  Sono esposti reperti eterogenei, comprese opere d'arte contemporanea."
     },
     "https://www.artbooms.com/blog/leandro-erlich-palazzo-reale-milano": {
       "url": "https://www.artbooms.com/blog/leandro-erlich-palazzo-reale-milano",
@@ -13517,7 +13523,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 972,
-  "last_scan": "2027-01-01T13:25:11.372558+00:00",
+  "cursor": 975,
+  "last_scan": "2027-01-01T13:40:11.697674+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
