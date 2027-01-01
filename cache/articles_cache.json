@@ -641,8 +641,10 @@
       "published": "2025-04-08T10:54:00+02:00",
       "modified": "2025-05-02T01:29:07+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67f1963fa8d54b5046ebd5e1/1746142147488/_DSC3821+copia.jpg?format=1500w",
-      "_hash": "5d8eacc89afbceadd967ed45cd96696a3f62bd6c3cc43d2a542d41273b07d3ea",
-      "_fetched_at": "2026-10-28T04:55:08.907653+00:00"
+      "_hash": "e2c894270ecaedc9f671e6eb898a1e9d9cf6cb28f637b846aa76545a88f101f9",
+      "_fetched_at": "2027-01-01T23:25:17.797826+00:00",
+      "seo_title": "Paradiso di Gian Maria Tosatti: un Viaggio tra Arte e Memoria  — ARTBOOMS",
+      "seo_description": "“Paradiso” di Gian Maria Tosatti  è un’installazion concepita per gli spazi degli ex Magazzini Raccordati della Stazione Centrale di Milano. A cui è stata affiancata la personale “Es brent!” da Lia Rumma."
     },
     "https://www.artbooms.com/blog/mostra-tracey-emin-recensione": {
       "url": "https://www.artbooms.com/blog/mostra-tracey-emin-recensione",
@@ -652,8 +654,10 @@
       "published": "2025-03-28T10:51:00+01:00",
       "modified": "2025-03-30T00:03:01+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67e5b3568d638076c7284f43/1743289381121/1tracey_emin_12032025_ludovica_arcero_saywho_10.jpg?format=1500w",
-      "_hash": "0e1b7c079d10a6dcd961cb26eb21ab2901872369694247814ba76f96c8e4f9ea",
-      "_fetched_at": "2026-10-28T04:55:07.839394+00:00"
+      "_hash": "8ec950c6d2f953b65650e93ba89b8d91b1ea73db7f5a4e580137dc77a8500844",
+      "_fetched_at": "2027-01-01T23:25:16.746584+00:00",
+      "seo_title": "Tracey Emin dimostra il suo talento in una mostra irrinunciabile — ARTBOOMS",
+      "seo_description": "A  Palazzo Strozzi di Firenze Tracey Emin ha dimostrato  di essere sempre stata un'artista a tutto tondo. Con più di un capolavoro \"Sex and Solitude\" è un appuntamento imprescindibile dell'anno."
     },
     "https://www.artbooms.com/blog/trace-emin-opere-pubbliche-firenze": {
       "url": "https://www.artbooms.com/blog/trace-emin-opere-pubbliche-firenze",
@@ -663,8 +667,10 @@
       "published": "2025-03-18T10:56:00+01:00",
       "modified": "2025-03-24T01:15:54+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67d8c01d3ae2dc74fc88549b/1742775354352/PXL_20250313_092931795.jpg?format=1500w",
-      "_hash": "ffc067c6e5ad93e4d333048396ddf76fc15895cbc793c20bda47d87626623ca5",
-      "_fetched_at": "2026-10-28T04:55:06.379914+00:00"
+      "_hash": "fd77bb29ed4fde3c806a1f56621f695120ba7521e2a5aa42c18d209b6183ecf1",
+      "_fetched_at": "2027-01-01T23:25:15.626266+00:00",
+      "seo_title": "Le opere pubbliche di Tracey Emin a Firenze — ARTBOOMS",
+      "seo_description": "In occasione dell'importante personale \"Sex and Soltude\" che Palazzo Strozzi dedica a Tracey  Emin, la città ospiterà diverse opere pubbliche dell'artista inglese."
     },
     "https://www.artbooms.com/blog/leigh-bowery-tate-modern": {
       "url": "https://www.artbooms.com/blog/leigh-bowery-tate-modern",
@@ -13749,7 +13755,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1089,
-  "last_scan": "2027-01-01T23:10:15.706998+00:00",
+  "cursor": 1092,
+  "last_scan": "2027-01-01T23:25:15.376538+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
