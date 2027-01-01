@@ -2819,8 +2819,10 @@
       "published": "2022-10-14T10:50:00+02:00",
       "modified": "2022-10-17T23:13:38+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/633f5e076da3e95d611f5a92/1666041218528/_Q1A6353.jpg?format=1500w",
-      "_hash": "429b8254d34bd10d53b4c26a7255ec84f75c0e9adaa9e1a290504dabb77c6099",
-      "_fetched_at": "2026-10-28T02:36:49.309556+00:00"
+      "_hash": "a871f0c5d2b70b4cb905999f71b1241b7a641bfc96e2fe6b5479e9ea7bb6eb7c",
+      "_fetched_at": "2027-01-01T06:55:11.952385+00:00",
+      "seo_title": "Le straordinarie installazioni di Dineo Seshee Bopape — ARTBOOMS",
+      "seo_description": "L'artista Dineo Seshee Bopape, parla d’Africa, di colonialismo, memoria, identità e spiritualità, ma lo fa con un vocabolario talmente semplice  ed evocativo da risultare spiazzante"
     },
     "https://www.artbooms.com/blog/nanako-kume-lampade-trucioli-matita-sharpener": {
       "url": "https://www.artbooms.com/blog/nanako-kume-lampade-trucioli-matita-sharpener",
@@ -2830,8 +2832,10 @@
       "published": "2022-10-13T10:54:00+02:00",
       "modified": "2022-11-21T23:19:40+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/633b532cb5977f681c29c155/1669069180525/kume-5-960x620%402x.jpg?format=1500w",
-      "_hash": "b24d5e1e3b8a79fe823f8c6f1782962d39ad68c05e7fa2c81e6e8104425fdd4a",
-      "_fetched_at": "2026-10-28T02:36:47.869923+00:00"
+      "_hash": "5c0c1bf91d7203d404a10df14d6538288789bf5e6dda9bd4b9030470f63d71b2",
+      "_fetched_at": "2027-01-01T06:55:10.686424+00:00",
+      "seo_title": "Come trucioli di matite colorate  le lampade di Nanako Kume — ARTBOOMS",
+      "seo_description": "La serie di lampade Sharpener della designer Nanako Kume imita alla perfezione i trucioli di matita colorata. Tanto che per crearle ha dovuto inventarsi un temperino gigante."
     },
     "https://www.artbooms.com/blog/sami-pavillon-maret-anne-sara-anders-sunna-feodoroff": {
       "url": "https://www.artbooms.com/blog/sami-pavillon-maret-anne-sara-anders-sunna-feodoroff",
@@ -2841,8 +2845,10 @@
       "published": "2022-10-12T10:57:00+02:00",
       "modified": "2022-10-13T02:08:59+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63437507d7b2616ff505831c/1665619739955/_MRC1775_Paesi+Nordici+%281%29.jpg?format=1500w",
-      "_hash": "5f3a622e3747c3fb3b62f980147504fb6b4c651d22b73181835f6b4336ef1603",
-      "_fetched_at": "2026-10-28T02:36:46.449443+00:00"
+      "_hash": "b62e3693cdd0d1d5eca14af1bb9f1be62c8d5f17786cb81f502dde1adc88fefb",
+      "_fetched_at": "2027-01-01T06:55:09.435598+00:00",
+      "seo_title": "Biennale di Venezia 2022| The Sami Pavilion — ARTBOOMS",
+      "seo_description": "Nel 2022 i Paesi Nordici  hanno ceduto il loro padiglione alla Biennale di Venezia al popolo Sami. The Sámi Pavilion è stato creato dai tre artisti indigeni Máret Ánne Sara, Anders Sunna e Pauliina Feodoroff."
     },
     "https://www.artbooms.com/blog/kaarina-kaikkonen-tied-together-installazione": {
       "url": "https://www.artbooms.com/blog/kaarina-kaikkonen-tied-together-installazione",
@@ -13355,7 +13361,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 891,
-  "last_scan": "2027-01-01T06:40:09.167786+00:00",
+  "cursor": 894,
+  "last_scan": "2027-01-01T06:55:08.985766+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
