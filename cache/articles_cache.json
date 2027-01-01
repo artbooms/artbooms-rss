@@ -2456,8 +2456,10 @@
       "published": "2022-12-21T10:57:00+01:00",
       "modified": "2023-06-14T03:39:55+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6398f5607ac4cb319062b1d3/1686706795584/1Senza+titolo.jpg?format=1500w",
-      "_hash": "4b171fd1d06e7cd7c5674ff2f1fa73244219002c579738af3467f2dcdc2555b9",
-      "_fetched_at": "2026-10-28T02:59:51.313993+00:00"
+      "_hash": "1c542f0b1f1aad6fcab6d2815ac4973a59e5c9d164bc862287fd1f121e228f79",
+      "_fetched_at": "2027-01-01T09:40:13.364546+00:00",
+      "seo_title": "Le storie d'arte più amate nel 2022  su Artbooms- Seconda Parte — ARTBOOMS",
+      "seo_description": "Le storie più viste dai lettori durante il 2022. Storie d’Arte (principalmente) ma anche di Fotografia e Design.  Per interpretare il futuro rileggendo il più recente passato"
     },
     "https://www.artbooms.com/blog/xu-tiantian-dna-design-and-architecture-swiss-architectural-award": {
       "url": "https://www.artbooms.com/blog/xu-tiantian-dna-design-and-architecture-swiss-architectural-award",
@@ -2467,8 +2469,10 @@
       "published": "2022-12-20T10:56:00+01:00",
       "modified": "2023-06-14T03:41:58+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63a0e77d8524944207a82d31/1686706918094/Tofu+Factory+Caizhai+1.jpg?format=1500w",
-      "_hash": "89cf017f8975da51478b94d627f8d8feb19fbd27b7a378183e96f9f4c8edf45b",
-      "_fetched_at": "2026-10-28T02:59:49.905860+00:00"
+      "_hash": "5c84cd4b103ded580b3d41d0022efca7564d4b0eff8e46121de045dc46ae83b5",
+      "_fetched_at": "2027-01-01T09:40:12.163346+00:00",
+      "seo_title": "Xu Tiantian ha vinto lo Swiss Architectural Award — ARTBOOMS",
+      "seo_description": "Lo studio DnA Design and Architecture di Xu Tiantian, ha vinto lo Swiss Architectural Award. Il premio non è il primo per Tiantian che applica all'architettura un approccio olistico"
     },
     "https://www.artbooms.com/blog/adriano-pedrosa-curatore-biennale-arte-venezia-2024": {
       "url": "https://www.artbooms.com/blog/adriano-pedrosa-curatore-biennale-arte-venezia-2024",
@@ -2478,8 +2482,10 @@
       "published": "2022-12-16T10:52:00+01:00",
       "modified": "2023-06-14T03:45:31+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/639bbc9e23f1c933bd478133/1686707131468/pedrosa-22.jpg?format=1500w",
-      "_hash": "a6b637a227a1e5fbe0b54aa404972825d0c90707d38ea8d786bdaee08db29dfd",
-      "_fetched_at": "2026-10-28T02:59:48.739565+00:00"
+      "_hash": "dddac56bc048e45821affed1182d50af7081d0a6f1cec97253647ed17b8f2c28",
+      "_fetched_at": "2027-01-01T09:40:10.841889+00:00",
+      "seo_title": "Adriano Pedrosa curerà la Biennale Arte di Venezia 2024 — ARTBOOMS",
+      "seo_description": "Al curatore brasiliano Adriano Pedrosa è stata affidata la guida della prossima edizione dell’Esposzione Internazionale d’Arte. La sessantesima Biennale di Venezia."
     },
     "https://www.artbooms.com/blog/refik-anadol-unsupervised-moma": {
       "url": "https://www.artbooms.com/blog/refik-anadol-unsupervised-moma",
@@ -13421,7 +13427,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 924,
-  "last_scan": "2027-01-01T09:25:09.888834+00:00",
+  "cursor": 927,
+  "last_scan": "2027-01-01T09:40:10.289782+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
