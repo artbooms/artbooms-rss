@@ -2489,8 +2489,10 @@
       "published": "2022-12-15T10:50:00+01:00",
       "modified": "2023-06-14T03:47:38+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/638bde6ad967ef284a5a5e2b/1686707258281/K4A6064_edit_2000px.jpeg?format=1500w",
-      "_hash": "b5e035cfaea49a69478ee74e52b1c6e9d317ef4316638c3478362c4a80743150",
-      "_fetched_at": "2026-10-28T02:57:45.433325+00:00"
+      "_hash": "a8808fd2141375feb399634a0abe47d368776b7fadd258abab7413246d6e4edd",
+      "_fetched_at": "2027-01-01T09:25:12.969401+00:00",
+      "seo_title": "Refik Anadol fa condensare all'IA tutta la collezione del Moma — ARTBOOMS",
+      "seo_description": "Unsupervisited di Refik Anadol, esposta al Moma di NY, condensa e reiterpreta l’intera collezione del museo. Cioè opere che coprono di 200 anni di Storia dell'Arte"
     },
     "https://www.artbooms.com/blog/storie-arte-top-2022-prima-parte": {
       "url": "https://www.artbooms.com/blog/storie-arte-top-2022-prima-parte",
@@ -2500,8 +2502,10 @@
       "published": "2022-12-14T10:56:00+01:00",
       "modified": "2023-06-14T03:49:59+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/639100652cba265ebd5368f8/1686707399419/1Senza+titolo.jpg?format=1500w",
-      "_hash": "76f8c3acc1e360fe7bfc5cda3530520453e6130e2641b8dabd61242589aa6490",
-      "_fetched_at": "2026-10-28T02:57:44.086012+00:00"
+      "_hash": "d9a90086d965627fabf1d7cd8af9d44a15e9677d59e67c5836725c42b37809f7",
+      "_fetched_at": "2027-01-01T09:25:11.560187+00:00",
+      "seo_title": "Le storie d'arte più amate nel 2022 su Artbooms- Prima Parte — ARTBOOMS",
+      "seo_description": "Un articolo che raccoglie tutte le storie, a tema arte, più amate dai lettori di Artbooms durante il 2022. Prima Parte."
     },
     "https://www.artbooms.com/blog/jan-fabre-disegni-sangue-sculture-corallo": {
       "url": "https://www.artbooms.com/blog/jan-fabre-disegni-sangue-sculture-corallo",
@@ -2511,8 +2515,10 @@
       "published": "2022-12-13T10:58:00+01:00",
       "modified": "2022-12-13T22:48:34+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/638fec405a1662397cf4e358/1670968114119/GalleriaMucciaccia_MostraJanFabre_FotoLucaZampieri+%2829%29.jpg?format=1500w",
-      "_hash": "6e95523c7445282097fce26d5584e2b9e9c0dcd8e34e59619776bb63d818d372",
-      "_fetched_at": "2026-10-28T02:57:42.959338+00:00"
+      "_hash": "26cb01064f80165c4cb9b9e1fe1344ffa61deb3b3def305f859edab90fb372a0",
+      "_fetched_at": "2027-01-01T09:25:10.339327+00:00",
+      "seo_title": "Jan Fabre disegna col suo sangue la gestazione del figlio — ARTBOOMS",
+      "seo_description": "In mostra a Roma, l'artista belga Jan Fabre, presenta una nuova serie di  sculture di corallo prezioso e dei disegni  inediti che ha tratteggiato con il suo  stesso sangue il figlio nel ventre materno."
     },
     "https://www.artbooms.com/blog/pinocchio-film-animazione-stop-motion": {
       "url": "https://www.artbooms.com/blog/pinocchio-film-animazione-stop-motion",
@@ -13415,7 +13421,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 921,
-  "last_scan": "2027-01-01T09:10:10.072398+00:00",
+  "cursor": 924,
+  "last_scan": "2027-01-01T09:25:09.888834+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
