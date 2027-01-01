@@ -3611,8 +3611,10 @@
       "published": "2021-12-16T10:55:00+01:00",
       "modified": "2022-01-17T01:52:17+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61b7f501c0395f2189250065/1642380737431/1_Max+Magaldi_Vainglory+%C2%A9+Roberto+Conte.jpg?format=1500w",
-      "_hash": "63b358f59bb06889d1c0f0dd883098f20514a2b3d9b93da2cd4f420ef06e3b7c",
-      "_fetched_at": "2026-10-28T01:46:27.680450+00:00"
+      "_hash": "6e565aae2230d39ea07f1d9c3bc6544508750933bd3fdace785407f99c3b0c59",
+      "_fetched_at": "2027-01-01T00:55:09.579325+00:00",
+      "seo_title": "La scultura sonora e visiva di Max Magaldi fatta con 150 telefoni — ARTBOOMS",
+      "seo_description": "L'artista Max Magaldi ha sostituito tutti i posti a sedere di un antco teatro con dei telefonini. Ben 150 dispositivi. Ognuno riproduceva dell musica e mostrava immagini hakerate dai social."
     },
     "https://www.artbooms.com/blog/jeff-koons-marry-me-palazzo-strozzi": {
       "url": "https://www.artbooms.com/blog/jeff-koons-marry-me-palazzo-strozzi",
@@ -3622,8 +3624,10 @@
       "published": "2021-12-15T10:58:00+01:00",
       "modified": "2025-12-07T05:21:12+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61b923feb94cd16dfa9df603/1765081272790/IMG_0737+%281%29.jpg?format=1500w",
-      "_hash": "6eb6712d1bf0c587f44af2e7c6591b656a7690cfdf814012d367a06de652eda8",
-      "_fetched_at": "2026-10-28T01:46:26.310219+00:00"
+      "_hash": "f579d2cf75369f68df789d8e77cc589338ff720435b9680fd7cbe4cd19c6508c",
+      "_fetched_at": "2027-01-01T00:55:08.362625+00:00",
+      "seo_title": "Vandalizzata la sede della  mostra di Jeff Koons — ARTBOOMS",
+      "seo_description": "Palazzo Strozzi è stato imbrattato dalla scritta 'Jeff Koons marry me' (Jeff Koons sposami). Nell’edificio rinascimentale fiorentino è in corso la mostra 'Shine' che ripercorre 30 anni della carriera di Koons ."
     },
     "https://www.artbooms.com/blog/aziz-hazara-bow-echo": {
       "url": "https://www.artbooms.com/blog/aziz-hazara-bow-echo",
@@ -3633,8 +3637,10 @@
       "published": "2021-12-14T10:58:00+01:00",
       "modified": "2022-01-17T02:04:18+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61b5366624f09d5347ee367e/1642381458645/aziz-hazara-bow-echo-2019.jpg?format=1500w",
-      "_hash": "d85c948b5f17abbc3d4f375d69f3ae626221d6bbbae479b86f467f0b7979736f",
-      "_fetched_at": "2026-10-28T01:46:25.115393+00:00"
+      "_hash": "5d14930f097f5a308bec54c851e80eb0aa3d0d4ad357fe048ddb05d35245c343",
+      "_fetched_at": "2027-01-01T00:55:07.275613+00:00",
+      "seo_title": "I bimbi afgani di Aziz Hazara che giocano in balia del vento — ARTBOOMS",
+      "seo_description": "Aziz Hazara è un giovane artista afgano e “Bow Echo” (”Eco ad Arco”) è la sua opera più famosa. Si tratta di una video installazione semplice eppure poetica, che si è aggiudicata il premio internazionale Future Generation Art Prize 2021"
     },
     "https://www.artbooms.com/blog/over-the-continents-chiharu-shiota": {
       "url": "https://www.artbooms.com/blog/over-the-continents-chiharu-shiota",
@@ -13211,7 +13217,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 819,
-  "last_scan": "2027-01-01T00:40:06.861683+00:00",
+  "cursor": 822,
+  "last_scan": "2027-01-01T00:55:06.603398+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
