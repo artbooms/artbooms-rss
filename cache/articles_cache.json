@@ -2291,8 +2291,10 @@
       "published": "2023-02-08T10:52:00+01:00",
       "modified": "2023-06-14T02:58:04+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63bf4222e1235c0c3a863789/1686704284259/02.+Werner+Bischof_MASI.jpg?format=1500w",
-      "_hash": "6056a6a0cd42608490f91c6b4d892c9e2c2771ceb6e2cfe2597dbdc04b1d40bd",
-      "_fetched_at": "2026-10-28T03:10:21.358955+00:00"
+      "_hash": "a376ab43f01a1c46959ab3a997a4b9c2c1c87e2b39b656d6617de0d842634444",
+      "_fetched_at": "2027-01-01T10:55:14.082804+00:00",
+      "seo_title": "Werner Bischof e la storia della fotografia  a colori — ARTBOOMS",
+      "seo_description": "Werner Bischof che con le sue immagini raccontò lla Seconda Guerra Mondiale sarà al Masi di Lugano con \"Unseen Color\". Al centro della mostra la sua fotografia a colori."
     },
     "https://www.artbooms.com/blog/meredith-monk-pirelli-hangar-bicocca": {
       "url": "https://www.artbooms.com/blog/meredith-monk-pirelli-hangar-bicocca",
@@ -2302,8 +2304,10 @@
       "published": "2023-02-07T10:54:00+01:00",
       "modified": "2023-06-14T03:02:33+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63e178d9d87caa7d32273d5a/1686704553854/FOG+2023+Meredith+Monk_photoChristineAlicino_Hands.jpg?format=1500w",
-      "_hash": "904a7204102b934e380a3fcecfd027300db85ea736914eb9f314230de33d20a5",
-      "_fetched_at": "2026-10-28T03:10:20.139060+00:00"
+      "_hash": "139969ccc92dc7b34c9b118ed622605b745af25ad0ad903829dc401d0895140d",
+      "_fetched_at": "2027-01-01T10:55:13.063690+00:00",
+      "seo_title": "La voce di Meredith Monk a Pirelli Hangar Bicocca e in Triennale — ARTBOOMS",
+      "seo_description": "Dopo il concerto alla Triennale di Milano, Meredith Monk, sarà al Pirelli Hangar Bicocca per parlare della sua amicizia con Bruce Nauman e di quanto l’arte dell’uno abbia preso da quella dell’altra e viceversa."
     },
     "https://www.artbooms.com/blog/brooklyn-whelan-paesaggi": {
       "url": "https://www.artbooms.com/blog/brooklyn-whelan-paesaggi",
@@ -2313,8 +2317,10 @@
       "published": "2023-02-03T10:53:00+01:00",
       "modified": "2023-06-14T03:05:15+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63dc412cba546635da2df501/1686704715203/unnamed+%282%29.jpg?format=1500w",
-      "_hash": "315d4a7737e6e491288d63e9d145f86b4061ff72082fe92fb86f288826b542ff",
-      "_fetched_at": "2026-10-28T03:10:18.740442+00:00"
+      "_hash": "c003f408d6e8eae805374775cdd7d623b7cb113982e84bb95320a550c8facfc9",
+      "_fetched_at": "2027-01-01T10:55:11.827160+00:00",
+      "seo_title": "L'attesa inquieta nei paesaggi di Brooklyn Whelan — ARTBOOMS",
+      "seo_description": "Brooklyn Whelan, riprende la pittura romantica e la reimmagina in chiave contemporanea. Ad interessarlo è il paesaggio. O meglio le tempeste e i tornado."
     },
     "https://www.artbooms.com/blog/jimmie-durham-scultore-mostra-madre": {
       "url": "https://www.artbooms.com/blog/jimmie-durham-scultore-mostra-madre",
@@ -13451,7 +13457,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 939,
-  "last_scan": "2027-01-01T10:40:10.895808+00:00",
+  "cursor": 942,
+  "last_scan": "2027-01-01T10:55:10.672656+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
