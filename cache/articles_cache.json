@@ -3677,8 +3677,10 @@
       "published": "2021-12-03T10:51:00+01:00",
       "modified": "2022-01-17T02:18:10+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61a946e29495e55bb772d02c/1642382290451/najbrt-1.jpg?format=1500w",
-      "_hash": "b41ca6d534299243930d645db40b5891bf8fd1edc4d05528fe4feb5f8a5b7707",
-      "_fetched_at": "2026-10-28T01:42:15.502357+00:00"
+      "_hash": "4444d9bff9fe7556c53b9c4538afc536b013f0b76c8eb2cd8841f67dee03aab9",
+      "_fetched_at": "2027-01-01T00:25:09.244101+00:00",
+      "seo_title": "Il logo di Kunsthalle Praha che avvolge l'angolo del museo  — ARTBOOMS",
+      "seo_description": "La Kunstahalle Praha, un nuovo museo d’arte di Praga, ha puntato sul type design per distinguersi. Il logo deato dallo Studio Najbrt avvolge l’agolo con spesse lettere in bronzo."
     },
     "https://www.artbooms.com/blog/anicka-yi-in-love-with-the-world": {
       "url": "https://www.artbooms.com/blog/anicka-yi-in-love-with-the-world",
@@ -3688,8 +3690,10 @@
       "published": "2021-12-02T11:00:00+01:00",
       "modified": "2022-01-27T23:09:15+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61a6ad06ae588a3d46ba99b4/1643321355739/csm_hyundai-tate-anicka-yi-in-love-with-the-world-01-1610_82df98fe1c.jpg?format=1500w",
-      "_hash": "bb26fe0769f022d4cd6aef5b823104d0377edae372b460e9049c7d4f1c259a52",
-      "_fetched_at": "2026-10-28T01:42:14.301794+00:00"
+      "_hash": "977225eaab7403bcdee7b9fbf1ac4df664ff817349c70325534d88f9306f9877",
+      "_fetched_at": "2027-01-01T00:25:08.143370+00:00",
+      "seo_title": "In Love with the world di Anicka Yi alla Tate Modern — ARTBOOMS",
+      "seo_description": "Anicka Yi ha occupato la Tate Modern con “In Love with the world”. L’installazione costituita da due serie di robot fluttuanti e 53 litri di profumo ha trasformato lo spazio in uno strano acquario sospeso."
     },
     "https://www.artbooms.com/blog/funghi-giganti-carsten-holler": {
       "url": "https://www.artbooms.com/blog/funghi-giganti-carsten-holler",
@@ -3699,8 +3703,10 @@
       "published": "2021-12-01T10:52:00+01:00",
       "modified": "2022-01-17T02:32:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/61a2c1ceea88e36988bb6b3d/1642383147492/BIG_CAHL2021_db.jpg?format=1500w",
-      "_hash": "68e73554360b6f6e0e632adb860852e845ef544f75b5a84f6a2526bf436a3afe",
-      "_fetched_at": "2026-10-28T01:42:13.178574+00:00"
+      "_hash": "293e51a6474e70c8d432015b7e6d3a8beac2eee71a837f2f3dc125837690ec98",
+      "_fetched_at": "2027-01-01T00:25:07.120995+00:00",
+      "seo_title": "I funghi giganti di Carsten Höller — ARTBOOMS",
+      "seo_description": "I funghi giganti sono tra le opere più conosciute e amate di Carsten Holler. Sia nella versione semplice, in quella Giant Duble Mushroom, sia in quella capovolta. Rievocano la psichedelia degli hippie, i riti sciamanici e i cartoni animati."
     },
     "https://www.artbooms.com/blog/giancarlo-pediconi-roma-tramonto-bianco-e-nero": {
       "url": "https://www.artbooms.com/blog/giancarlo-pediconi-roma-tramonto-bianco-e-nero",
@@ -13199,7 +13205,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 813,
-  "last_scan": "2027-01-01T00:10:06.773414+00:00",
+  "cursor": 816,
+  "last_scan": "2027-01-01T00:25:06.686370+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
