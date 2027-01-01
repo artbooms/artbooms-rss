@@ -3281,8 +3281,10 @@
       "published": "2022-03-04T10:56:00+01:00",
       "modified": "2022-03-04T23:54:22+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/622001e88fcc44557e7ebb4f/1646434462482/love-4-960x504%402x.jpg?format=1500w",
-      "_hash": "88fe136f696888bb168b0176953981000e7e9650428fb3167d5bfbbbd3dfaee7",
-      "_fetched_at": "2026-10-28T02:07:27.079295+00:00"
+      "_hash": "242631274d21bdf30cacd97bb24edc00b5e7c37efd5a31afe60ca2299c913d32",
+      "_fetched_at": "2027-01-01T03:25:10.528397+00:00",
+      "seo_title": "I tutorial d'animazione di cucina di feltro di Andrea Love — ARTBOOMS",
+      "seo_description": "Andrea Love crea corti d’animazione in stop motion che hanno fatto il giro del suo Paese. Usa il feltro lavorato ad ago. Ogni tanto si diverte anche a fare degli spassosi tutorial di cucina. In Cooking with Wool: Pizza ha preparato anche la capricciosa.\n\nOgni"
     },
     "https://www.artbooms.com/blog/luke-jerram-glass-microbiology": {
       "url": "https://www.artbooms.com/blog/luke-jerram-glass-microbiology",
@@ -3292,8 +3294,10 @@
       "published": "2022-03-03T10:57:00+01:00",
       "modified": "2022-03-03T10:57:25+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/621bfd3accd58173ac3e51d3/1646301445011/jerram-3-960x604%402x.jpg?format=1500w",
-      "_hash": "e24c32d084f9b56a8acb561953cc65b9841ae9aa94161127c57267662208fb28",
-      "_fetched_at": "2026-10-28T02:07:25.772971+00:00"
+      "_hash": "29c5dec191577e42ca4e524b39e9d0ebdbdaf03900a7fa67f5b2b3e31537d760",
+      "_fetched_at": "2027-01-01T03:25:09.279104+00:00",
+      "seo_title": "Con il vetro Luke Jerram ritrae i virus senza colore — ARTBOOMS",
+      "seo_description": "Nelle sculture Glass Microbiology, Luke Jerram racconta i più temibili killer microscopici tra accuratezza scientifica e bellezza. Usa il vetro soffiato e non si prende licenze creative."
     },
     "https://www.artbooms.com/blog/serge-attukwei-clottey-gold-falls-desert-x-alula": {
       "url": "https://www.artbooms.com/blog/serge-attukwei-clottey-gold-falls-desert-x-alula",
@@ -3303,8 +3307,10 @@
       "published": "2022-03-02T10:57:00+01:00",
       "modified": "2022-03-02T10:57:33+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/62181dcce54e6a2e4d9795ad/1646215053035/dxa-serge-attukwei-clottey-12-lance-gerber-3000px.jpg?format=1500w",
-      "_hash": "57f2265dc7f3579e80bec86aa55ceab78ef416e5cf6b5d2fedc3585cc3d9f8b3",
-      "_fetched_at": "2026-10-28T02:07:24.724443+00:00"
+      "_hash": "1211996c72c1d12e38d5468bdf0ff556646580a540cf648733ff42e0db2d0ebe",
+      "_fetched_at": "2027-01-01T03:25:07.948354+00:00",
+      "seo_title": "Gold Falls di Serge Attukwei Clottey una cascata nel deserto — ARTBOOMS",
+      "seo_description": "L'impressionante installazione Gold Falls. realizzata da Serge Attukwei Clottey per la seconda edizione di Desert X AlUla, è un enorme mosaico composto da migliaia di pezzi di vecchie taniche gialle. Rappresenta una cascata."
     },
     "https://www.artbooms.com/blog/biennale-arte-2022-padiglione-russia-chiuso": {
       "url": "https://www.artbooms.com/blog/biennale-arte-2022-padiglione-russia-chiuso",
@@ -13271,7 +13277,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 849,
-  "last_scan": "2027-01-01T03:10:07.798565+00:00",
+  "cursor": 852,
+  "last_scan": "2027-01-01T03:25:07.505555+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
