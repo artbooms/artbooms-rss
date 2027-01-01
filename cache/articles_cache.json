@@ -2951,8 +2951,10 @@
       "published": "2022-05-19T10:50:00+02:00",
       "modified": "2023-03-15T23:31:22+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/62857148104f52205c5e1ffd/1678919482978/02+Refik+Anadol+%28_DSC3275%29+%C2%A9photoElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "1b997619fa55a880caef2ee1337c589ec9047c46da28797fccce0fcf4dcf1f15",
-      "_fetched_at": "2026-10-28T02:28:25.898955+00:00"
+      "_hash": "48c03795a84dd1955c3d0a5a792332b49aea377c0a6f36234b3956206894bc7c",
+      "_fetched_at": "2027-01-01T05:55:11.117241+00:00",
+      "seo_title": "Let's Get Digital| NFT e Criptoarte in mostra a Palazzo Strozzi  — ARTBOOMS",
+      "seo_description": "Palazzo Strozzi di Firenze ha inaugurato Let’s Get Digital Una mostra dedicata agli esponenti più noti di NFT e criptoarte. Per scoprire tutti i segeti della  rivoluzione più discussa della  Storia  dell'Arte"
     },
     "https://www.artbooms.com/blog/sigurur-gujnsson-padiglione-islanda-perpetual-motion": {
       "url": "https://www.artbooms.com/blog/sigurur-gujnsson-padiglione-islanda-perpetual-motion",
@@ -2962,8 +2964,10 @@
       "published": "2022-05-13T10:58:00+02:00",
       "modified": "2022-05-15T23:48:00+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/627c444fcc43d91aa844c691/1652651280092/1Sigur%C3%B0ur+Gu%C3%B0j%C3%B3nsson%2C+Still+from+Perpetual+Motion%2C+2022%2C+courtesy+of+the+artist+and+BERG+Contemporary.jpg?format=1500w",
-      "_hash": "d05a81df3f75407b82384bb12a8f930f010244286891e952bd4c3218cf6e2fd2",
-      "_fetched_at": "2026-10-28T02:28:24.523633+00:00"
+      "_hash": "4bdd1be4768a12687a0dda1f4d1b0d16147f6b8b5750cdaa6470b54fc191e1da",
+      "_fetched_at": "2027-01-01T05:55:09.886204+00:00",
+      "seo_title": "Biennale 2022| Il Padiglione Islanda di Sigurður Guðjónsson — ARTBOOMS",
+      "seo_description": "Il Padiglione Islanda Sigurður Guðjónsson, con la mostra Perpetual Motion alla Biennale di Venezia 2022, sospende il visitatore tra iperrealismo e astrazione. Con poesia."
     },
     "https://www.artbooms.com/blog/simone-leigh-sovereignty-padiglione-stati-uniti": {
       "url": "https://www.artbooms.com/blog/simone-leigh-sovereignty-padiglione-stati-uniti",
@@ -2973,8 +2977,10 @@
       "published": "2022-05-12T10:56:00+02:00",
       "modified": "2022-11-18T22:49:48+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6276e8c5add5633b4c57d375/1668808188978/Simone+Leigh+Fa%C3%A7ade+and+Satellite+DSC_9608.jpg?format=1500w",
-      "_hash": "e4fe4f88016850dadc3b8954b80e81fc77f1da68fb40e08c25078770952696cb",
-      "_fetched_at": "2026-10-28T02:28:23.227295+00:00"
+      "_hash": "92d49175af526068a7925169cea5fb88d9bfa8ca7bd0fe4fe347c852f17ef431",
+      "_fetched_at": "2027-01-01T05:55:08.884174+00:00",
+      "seo_title": "Sovereignty il Padiglione Stati Uniti di Simone Leigh — ARTBOOMS",
+      "seo_description": "Parla di autodeteminazione e libertà Sovereignty (Sovranità) di Simone Leigh, il Padigilione Stati Unti per la Biennale di Venezia. Una mostra fatta di sculture mozzafiato in bronzo e ceramica"
     },
     "https://www.artbooms.com/blog/yunchul-kim-gyre-padiglione-corea": {
       "url": "https://www.artbooms.com/blog/yunchul-kim-gyre-padiglione-corea",
@@ -13331,7 +13337,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 879,
-  "last_scan": "2027-01-01T05:40:08.662227+00:00",
+  "cursor": 882,
+  "last_scan": "2027-01-01T05:55:08.481703+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
