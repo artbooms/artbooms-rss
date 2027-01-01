@@ -1268,8 +1268,10 @@
       "published": "2024-03-24T22:52:32+01:00",
       "modified": "2025-01-10T03:03:22+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6600a6ec4eb5c34668e98be2/1736474602723/01-04%28DSC09947%29%C2%A9photoElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "083f203ea9bc7c2f1425079b672bbc22ac995ab4b44f7e1d94dbecec0d40e299",
-      "_fetched_at": "2026-10-28T04:15:21.603763+00:00"
+      "_hash": "d604ec27fbd06ee11a0055046efd4c2b553d629e19f5dae39e750385f3c79eca",
+      "_fetched_at": "2027-01-01T18:40:16.813750+00:00",
+      "seo_title": "\"Angeli Caduti\": la mostra di Anselm Kiefer a Palazzo Strozzi — ARTBOOMS",
+      "seo_description": "“Angeli Caduti”, l’importante personale di Anselm Kiefer  a Palazzo Strozzi di Firenze è un monumentale confronto dell'artista tedesco con la pittura del Rinascimento e una mostra imperdibile."
     },
     "https://www.artbooms.com/blog/ranjani-shettar-barbican": {
       "url": "https://www.artbooms.com/blog/ranjani-shettar-barbican",
@@ -1279,8 +1281,10 @@
       "published": "2024-03-14T10:52:00+01:00",
       "modified": "2024-06-14T00:38:08+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/65f240e8fad31c0974a28d91/1710375144732/2.+Ranjani+Shettar%2C+Cloud+songs+on+the+horizon%2C+2023.+Installation+view+of+Ranjani+Shettar+Cloud+songs+on+the+horizon%2C+Barbican+Conservatory+2023..jpg?format=1500w",
-      "_hash": "37b9bcaa5db3d93ae5b6b18d94058a31dc932892ec01d2395938b0d08696965a",
-      "_fetched_at": "2026-10-28T04:15:20.452513+00:00"
+      "_hash": "335a6d34b72c83236b58aad3c6e879fb8076fdd9da999dd8473b0114c887c870",
+      "_fetched_at": "2027-01-01T18:40:15.603895+00:00",
+      "seo_title": "Le sculture biomorfe di Ranjani Shettar al nell’oasi del Barbican — ARTBOOMS",
+      "seo_description": "Ranjani Shettar è protagonista di una mostra nell’oasi tropicale del Barbican Conservatory di Londra. Si tratta del primo grande show dedicato all’artista indiana in Europa."
     },
     "https://www.artbooms.com/blog/carrie-mae-weems-basilea": {
       "url": "https://www.artbooms.com/blog/carrie-mae-weems-basilea",
@@ -1290,8 +1294,10 @@
       "published": "2024-03-13T10:41:00+01:00",
       "modified": "2024-03-13T22:48:53+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65f0e81b678fc45058f04303/1710366533827/gd13_a004070_20231024_24.jpg?format=1500w",
-      "_hash": "a8fc3b3e7c53d31ee154dd6b77c0de2814f4006a32891539aeeecc6459c01b2e",
-      "_fetched_at": "2026-10-28T04:15:19.140503+00:00"
+      "_hash": "5da3f464ba193d2ca9d5cb117a8501632ec2284b249e0490c3868f87f1b1b61c",
+      "_fetched_at": "2027-01-01T18:40:14.325024+00:00",
+      "seo_title": "Carrie Mae Weems al Museo d’arte contemporanea di Basilea — ARTBOOMS",
+      "seo_description": "“The Evidence of Things Not Seen” la mostra di Carrie Mae Weems al Kunstmuseum Basel, il museo d’arte contemporanea di Basilea, è la più grande che la Svizzera le abbia mai tributato."
     },
     "https://www.artbooms.com/blog/maurizio-cattelan-moderna-museet": {
       "url": "https://www.artbooms.com/blog/maurizio-cattelan-moderna-museet",
@@ -13635,7 +13641,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1032,
-  "last_scan": "2027-01-01T18:25:13.366414+00:00",
+  "cursor": 1035,
+  "last_scan": "2027-01-01T18:40:13.858902+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
