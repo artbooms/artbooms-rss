@@ -3215,8 +3215,10 @@
       "published": "2022-03-16T11:00:00+01:00",
       "modified": "2022-03-23T22:07:05+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/62310c7d5fbdda738ac65cde/1648069625964/0304AFK_DSF0040_1104.jpg?format=1500w",
-      "_hash": "b427954a9876577fbfad0cf901dd22911d401f5e47862e2278c492dac3ec27db",
-      "_fetched_at": "2026-10-28T02:11:39.205131+00:00"
+      "_hash": "c8100e3faa4b94345e3faea0da6c04b352bc303ad3283da436a9d90da1659498",
+      "_fetched_at": "2027-01-01T03:55:10.858478+00:00",
+      "seo_title": "Una bambola kokeshi e dei robot komainu al tempio di Kyoto — ARTBOOMS",
+      "seo_description": "All’ingresso del tempio di Kiyomizu-dera una bambola tradizionale kokeshi gigante accoglie i visitatori insieme a una coppia di leoni komainu robot. Le opere sono state realizzate dal collettivo giapponese Yotta e dall’artista Kenji Yanobe."
     },
     "https://www.artbooms.com/blog/metaspore-anicka-yi": {
       "url": "https://www.artbooms.com/blog/metaspore-anicka-yi",
@@ -3226,8 +3228,10 @@
       "published": "2022-03-15T10:56:00+01:00",
       "modified": "2022-03-22T23:35:30+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/622fc12e86c90516e1cb54a8/1647988530669/4_Q1A2209.jpg?format=1500w",
-      "_hash": "65cd249994fe2e5dce97353eec574639753f382946789d9810d810802148f378",
-      "_fetched_at": "2026-10-28T02:11:38.067541+00:00"
+      "_hash": "77af31c0b3c59a322b4a5a0c698a4640b29415d9e6ee018654fdf233980fc3cb",
+      "_fetched_at": "2027-01-01T03:55:09.496035+00:00",
+      "seo_title": "Metaspore di Anicka Yi: Cosa vedere  al Pirelli Hangar Bicocca — ARTBOOMS",
+      "seo_description": "Metaspore la più grande mostra mai dedicata all’artista coreano-americana Anicka Yi. Ma cosa si troverà di fronte chi visiterà il Pirelli Hangar Bicocca di Milano? L'abbiamo visitata per voi."
     },
     "https://www.artbooms.com/blog/kehinde-wile-the-prelude": {
       "url": "https://www.artbooms.com/blog/kehinde-wile-the-prelude",
@@ -3237,8 +3241,10 @@
       "published": "2022-03-11T10:51:00+01:00",
       "modified": "2022-03-22T23:37:42+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/62268ef5aa92b6061d0be198/1647988662374/wiley_1_expander.jpg?format=1500w",
-      "_hash": "994bd838b4fa6efbac19ea4648a0970da48f5640b02268e21e43e3a9a171d481",
-      "_fetched_at": "2026-10-28T02:11:36.603818+00:00"
+      "_hash": "dea959c0e5cc67d719f33e2022843bfe7e3469a171da77250b4a33d669bdf0c4",
+      "_fetched_at": "2027-01-01T03:55:08.213914+00:00",
+      "seo_title": "Il Romanticismo black di Kehinde Wiley alla National Gallery  — ARTBOOMS",
+      "seo_description": "L’artista Kehinde Wiley è alla National Gallery di Londra. L’esposizione si intitola The Prelude ed è una rilettura della pittura romantica. Ma Wiley sarà anche a Venezia in occasione della Biennale con una mostra organizzata dal Musée d'Orsay."
     },
     "https://www.artbooms.com/blog/la-venere-di-willendorf-viene-dal-lago-di-garda": {
       "url": "https://www.artbooms.com/blog/la-venere-di-willendorf-viene-dal-lago-di-garda",
@@ -13283,7 +13289,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 855,
-  "last_scan": "2027-01-01T03:40:07.960148+00:00",
+  "cursor": 858,
+  "last_scan": "2027-01-01T03:55:07.902664+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
