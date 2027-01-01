@@ -707,8 +707,10 @@
       "published": "2025-02-13T10:52:00+01:00",
       "modified": "2025-02-13T21:48:10+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67ad3b40755e3f213017352e/1739479690121/Bozar_WhenWeSeeUs_Credit_JuliePollet-0976.JPG?format=1500w",
-      "_hash": "2894af15129bcee597f2d417030c2e249da139e3f1f17e0b6109f94f1519409d",
-      "_fetched_at": "2026-10-28T04:50:58.274568+00:00"
+      "_hash": "a681356eed5f6754ae2416cb4a8d527626eef5deb0f3f15bf6ed5d24e18dfc18",
+      "_fetched_at": "2027-01-01T22:55:18.622707+00:00",
+      "seo_title": "“When we see us”: la blackness secondo Koyo Kouoh — ARTBOOMS",
+      "seo_description": "La mostra “When We See Us”  al Bozar di Bruxelles curata da Koyo Kouoh (cui è stata affidata la Biennale di Venezia 2026), è un affresco senza tempo ne luogo dell’autorappresentazione nera."
     },
     "https://www.artbooms.com/blog/the-milky-way-galleria-continua": {
       "url": "https://www.artbooms.com/blog/the-milky-way-galleria-continua",
@@ -718,8 +720,10 @@
       "published": "2025-02-07T10:55:00+01:00",
       "modified": "2025-02-07T10:55:41+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67a544f3a922e74c352d44d9/1738922141090/04+installatiin+vuew.jpg?format=1500w",
-      "_hash": "ecc89b0d192e3cecd3eec03de2f515c878c381f854a4ffbdd2e1da72a221d35a",
-      "_fetched_at": "2026-10-28T04:50:57.120369+00:00"
+      "_hash": "a1b62610db6faa0c6d7c982ffa21d0f7129939896938e83d8be3628085a39ab6",
+      "_fetched_at": "2027-01-01T22:55:17.411782+00:00",
+      "seo_title": "La “The Milky way” di Galleria Continua a San Gimignano — ARTBOOMS",
+      "seo_description": "Si concluderà domani in un luccichio di star la settima edizione di “The Milky Way”. L’iniziativa a scopo benefico quest’anno si è svolta a Galleria Continua e in mostra c'è  la sua stellare scuderia di artisti."
     },
     "https://www.artbooms.com/blog/tracey-emin-sex-and-solitude": {
       "url": "https://www.artbooms.com/blog/tracey-emin-sex-and-solitude",
@@ -729,8 +733,10 @@
       "published": "2025-02-05T10:54:00+01:00",
       "modified": "2025-02-06T01:06:30+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/67a2c17ae2d2eb3a39b5918b/1738800390831/Tracey+Emin_Palazzo+Strozzi.jpg?format=1500w",
-      "_hash": "4aee35a4dadaccd1e332b01caefff16e6fb1eb2d27052f7c2d7bc4270bc27e38",
-      "_fetched_at": "2026-10-28T04:50:55.715365+00:00"
+      "_hash": "543405444cf99ebfdc3a3dfab51a2a616917b036f66ed83c882af1ff5806ed42",
+      "_fetched_at": "2027-01-01T22:55:16.188892+00:00",
+      "seo_title": "Tracey Emin a Palazzo Strozzi con una super mostra — ARTBOOMS",
+      "seo_description": "“Tracey Emin. Sex and Solitude” a Palazzo Strozzi di Firenze, sarà la più grande esposizione mai dedicata in Italia dedicata alla star degli YBA"
     },
     "https://www.artbooms.com/blog/louvre-progetto-restauro": {
       "url": "https://www.artbooms.com/blog/louvre-progetto-restauro",
@@ -13737,7 +13743,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1083,
-  "last_scan": "2027-01-01T22:40:15.270557+00:00",
+  "cursor": 1086,
+  "last_scan": "2027-01-01T22:55:15.287976+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
