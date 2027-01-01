@@ -2918,8 +2918,10 @@
       "published": "2022-05-25T10:57:00+02:00",
       "modified": "2022-05-25T10:57:50+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/628d599ecbd2175c0587eeb1/1653469070812/AVZ-MALTA-8897.jpg?format=1500w",
-      "_hash": "9898d33b29349709fd8699cbc4cb2a46e5c2050dbe8df1e2e471b7095ffd23ac",
-      "_fetched_at": "2026-10-28T02:30:31.697219+00:00"
+      "_hash": "a4895b594e1355a0e4f8e625f9a0c2195b1d31111f4c41c953bbe3425e3ed56f",
+      "_fetched_at": "2027-01-01T06:10:11.721955+00:00",
+      "seo_title": "Biennale Venezia '22| Il Padiglione Malta di Arcangelo Sassolino — ARTBOOMS",
+      "seo_description": "Diplomazija Astuta, il Padiglione Malta per la Biennale di Venezia 2022, è frutto di una collaborazione tra Arcangelo Sassolino e  Giuseppe Schembri Bonacci. Ed è bellissimo."
     },
     "https://www.artbooms.com/blog/gian-maria-tosatti-padiglione-italia-biennale-venezia-2022": {
       "url": "https://www.artbooms.com/blog/gian-maria-tosatti-padiglione-italia-biennale-venezia-2022",
@@ -2929,8 +2931,10 @@
       "published": "2022-05-24T10:52:00+02:00",
       "modified": "2022-05-24T10:52:52+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6281844cd33f5b73c96ef289/1653382372283/Mare+09+%28_DSC2901%29.jpg?format=1500w",
-      "_hash": "6b1f590d2f446259bc3ab8b8d7e4d73e8b6c4ad04482189ad24ed3d2095f1842",
-      "_fetched_at": "2026-10-28T02:30:30.429482+00:00"
+      "_hash": "debafbe4786aacbf7f81c02cc955a4c3856f766dc0e1012e44db33a05b052610",
+      "_fetched_at": "2027-01-01T06:10:10.721155+00:00",
+      "seo_title": "Biennale 2022| Il Padiglione Italia di Gian Maria Tosatti — ARTBOOMS",
+      "seo_description": "Tra gli imperdibii della Biennale di Venezia 2022, Storia della Notte e Destino delle Comete, il Padiglione Italia di Gian Maria Tosatti è un racconto malinconico, a tratti struggente, fatto di immagini."
     },
     "https://www.artbooms.com/blog/ignasi-aball-padiglione-spagna-correction": {
       "url": "https://www.artbooms.com/blog/ignasi-aball-padiglione-spagna-correction",
@@ -2940,8 +2944,10 @@
       "published": "2022-05-20T10:53:00+02:00",
       "modified": "2022-05-20T10:53:48+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/627da04e58cbcc0e8e774d29/1653036828794/14-SPANISH+PAVILION_Correcci%C3%B3n%2C+Ignasi+Aball%C3%AD%2C+2022.+Photo+Claudio+Franzini.+Cortes%C3%ADa+de+AECID.jpg?format=1500w",
-      "_hash": "3ba142ff22529465533e7b750134abb9647744c65dd66d4a04b4cf0163751db0",
-      "_fetched_at": "2026-10-28T02:30:29.138916+00:00"
+      "_hash": "eb7c3bae680307af00abe1dfe5054350926a5fb5f9554d9ed0d9052d32ffb136",
+      "_fetched_at": "2027-01-01T06:10:09.529523+00:00",
+      "seo_title": "Biennale di Venezia 2022| Il Padiglione Spagna di Ignasi Aballí  — ARTBOOMS",
+      "seo_description": "Correction il Padiglione di Ignasi Aballí alla Biennale di Venezia. 2022  è un intervento patriottico. Che restituisce alla Spagna il posto giusto."
     },
     "https://www.artbooms.com/blog/nft-criptoarte-palazzo-strozzi-firenze": {
       "url": "https://www.artbooms.com/blog/nft-criptoarte-palazzo-strozzi-firenze",
@@ -13337,7 +13343,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 882,
-  "last_scan": "2027-01-01T05:55:08.481703+00:00",
+  "cursor": 885,
+  "last_scan": "2027-01-01T06:10:08.961576+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
