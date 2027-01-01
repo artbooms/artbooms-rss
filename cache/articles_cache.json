@@ -2192,8 +2192,10 @@
       "published": "2023-02-28T10:55:00+01:00",
       "modified": "2023-06-14T02:35:20+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63f7db670274b109035080d5/1686702920773/20230207_161907_4+Best.jpg?format=1500w",
-      "_hash": "f51408445773b45214161ac5154a1fd380e2d13b5624a8191dc019dd2f1a8eeb",
-      "_fetched_at": "2026-10-28T03:16:39.051455+00:00"
+      "_hash": "d858fc89d8e3fcd5702a524c99266a10b0b8057b097a123fdf14bfb2faa83bd2",
+      "_fetched_at": "2027-01-01T11:40:14.468716+00:00",
+      "seo_title": "La silenziosa foresta intessuta di spilli  di Toshihiko Shibuya — ARTBOOMS",
+      "seo_description": "Parte del ciclo scultoreo “Generation”, la nuova serie di opere di Toshihiko Sibuya, celebra la poesia di una foresta avvolta dal silenzio e la bellezza mutevole della natura."
     },
     "https://www.artbooms.com/blog/md-fazla-rabbi-fatiq-samdani-art-award": {
       "url": "https://www.artbooms.com/blog/md-fazla-rabbi-fatiq-samdani-art-award",
@@ -2203,8 +2205,10 @@
       "published": "2023-02-24T10:56:00+01:00",
       "modified": "2023-06-14T02:38:12+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63e436c673ba41395aa0b2db/1686703092306/Untitled_33-1024x768.jpg?format=1500w",
-      "_hash": "52493adbf647899b6bb453bd4a248576deaed7e5b69a79980ff3c98481e0cc89",
-      "_fetched_at": "2026-10-28T03:16:37.908941+00:00"
+      "_hash": "2da82a8d424582cc916d1c355d4d1c70a680d85d6cdaffba804ae42a8f1c5b40",
+      "_fetched_at": "2027-01-01T11:40:12.926879+00:00",
+      "seo_title": "Le fotografie di ponti incompiuti di Md Fazla Rabbi Fatiq — ARTBOOMS",
+      "seo_description": "Le fotografie dell’artista bangalese, Md Fazla Rabbi Fatiq, condensano nella metafora dei ponti incompiuti i problemi del suo paese. Gli sono valse anche il premio Samdani Art Award."
     },
     "https://www.artbooms.com/blog/werner-bischof-unseen-colour-masi-lugano": {
       "url": "https://www.artbooms.com/blog/werner-bischof-unseen-colour-masi-lugano",
@@ -2214,8 +2218,10 @@
       "published": "2023-02-23T10:55:00+01:00",
       "modified": "2024-03-28T01:43:55+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/63eff24e0ab36354706e4f79/1711586635519/MASI_WernerBischof_Espo-02.jpg?format=1500w",
-      "_hash": "eb627c06fe56120e8a5cfb4d934e21a9db8ebe125aba1ce690ea7723ce951d7b",
-      "_fetched_at": "2026-10-28T03:16:36.764899+00:00"
+      "_hash": "8eba2021add0e3cab377ea7e2d6f7e3dadcdc7092ef86b0cf6741ea0b2526e64",
+      "_fetched_at": "2027-01-01T11:40:11.685585+00:00",
+      "seo_title": "L' \"Unseen Color\" di Werner Bischof al Masi di Lugano — ARTBOOMS",
+      "seo_description": "La mostra di Werner Bischof “Unseen Colour”, al Masi di Lugano, getta uno sguardo inedito su uno dei grandi della della fotografia.  Con immagini nuove. Dai colori mai visti."
     },
     "https://www.artbooms.com/blog/lynette-yiadom-boakye-tate-britain": {
       "url": "https://www.artbooms.com/blog/lynette-yiadom-boakye-tate-britain",
@@ -13469,7 +13475,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 948,
-  "last_scan": "2027-01-01T11:25:10.578225+00:00",
+  "cursor": 951,
+  "last_scan": "2027-01-01T11:40:11.189040+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
