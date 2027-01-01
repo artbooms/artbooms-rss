@@ -1202,8 +1202,10 @@
       "published": "2024-04-30T10:59:00+02:00",
       "modified": "2025-01-11T03:02:47+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/663033431299365c4493a9d5/1714434883679/16.jpg?format=1500w",
-      "_hash": "1682e95ec35391c30095030aff0491e9d78a88458e7a6d9a97317a6ad163ea03",
-      "_fetched_at": "2026-10-28T04:19:32.780085+00:00"
+      "_hash": "4891c380c37fa9e76e16b281b663a260cda9b3f36a33aaf3eb13a48e0b6c1160",
+      "_fetched_at": "2027-01-01T19:10:16.775817+00:00",
+      "seo_title": "Biennale Venezia | Il Padiglione Australia di Archie Moore  — ARTBOOMS",
+      "seo_description": "“Kith and Kin”, il bellissimo Padiglione Astralia di Archie Moore che si è aggiudicato il Leone d'Oro, è un memoriale effimero in cui trova posto un albero genealogico disegnato a mano che risale di 65mila anni."
     },
     "https://www.artbooms.com/blog/stranieri-ovunque-biennale-venezia-2024": {
       "url": "https://www.artbooms.com/blog/stranieri-ovunque-biennale-venezia-2024",
@@ -1213,8 +1215,10 @@
       "published": "2024-04-25T10:57:00+02:00",
       "modified": "2026-06-10T02:12:55+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/662989e9cf991604313ae29d/1781050375775/AVZ-8317.jpg?format=1500w",
-      "_hash": "cd481fc25ecfdef151ab96bfb97fe71e6d8ee76bc0cd9c7257b44d8d76e11ee1",
-      "_fetched_at": "2026-10-28T04:19:31.355623+00:00"
+      "_hash": "b6e0b44594396edfef63d6219578bac84b94ab4245af867aa236d1c1a6345435",
+      "_fetched_at": "2027-01-01T19:10:15.762941+00:00",
+      "seo_title": "Biennale Arte di Venezia 2024 recensione — ARTBOOMS",
+      "seo_description": "“Stranieri Ovunque- Foreigners Everywere”  la Biennale di Venezia di Adriano Pedrosa  si propone di cambiare molte cose. E' una mostra che avrà un prima e un dopo"
     },
     "https://www.artbooms.com/blog/ottchil-lacca-coreana": {
       "url": "https://www.artbooms.com/blog/ottchil-lacca-coreana",
@@ -1224,8 +1228,10 @@
       "published": "2024-04-11T10:51:00+02:00",
       "modified": "2024-04-11T10:51:39+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/661709ea10ad7177cb72bc1f/1712825499658/Senza+titolo.jpg?format=1500w",
-      "_hash": "957abeed32f1ae2b5beedea5f7a00055f805175196bc357dbbe7643d61e43895",
-      "_fetched_at": "2026-10-28T04:19:30.220617+00:00"
+      "_hash": "4ad37bc3ca6a8400aa7310b5ab7f0586344d6302f6fb31eea1720e4bb8098685",
+      "_fetched_at": "2027-01-01T19:10:14.439939+00:00",
+      "seo_title": "Se Ottchil, la lacca tradizionale coreana incontra il design — ARTBOOMS",
+      "seo_description": "In contemporanea con la Milano Design Week 2024 l’ADI Design Museum presenterà dei mobili laccati secondo la tecnica tradizionale coreana, l’Ottchil. Sono stati fatti apposta per la mostra che proseguirà fino a maggio"
     },
     "https://www.artbooms.com/blog/lee-ufan-hamburger-bahnhof": {
       "url": "https://www.artbooms.com/blog/lee-ufan-hamburger-bahnhof",
@@ -13647,7 +13653,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1038,
-  "last_scan": "2027-01-01T18:55:13.481004+00:00",
+  "cursor": 1041,
+  "last_scan": "2027-01-01T19:10:13.870322+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
