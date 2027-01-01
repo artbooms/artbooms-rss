@@ -3380,8 +3380,10 @@
       "published": "2022-02-16T10:51:00+01:00",
       "modified": "2022-03-05T23:49:25+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/620984868382e434383d9aaf/1646520565165/ZOE+VHappening+view.jpg?format=1500w",
-      "_hash": "087cc05a0892ad48b76697e7ca342ed77f4d8f98544e1cf129d3a9818c37ae9f",
-      "_fetched_at": "2026-10-28T02:01:09.130091+00:00"
+      "_hash": "abe2c86d578edaaa36a503917ed5acf99fd5dcc14c9c0b49216e0295b24cdec3",
+      "_fetched_at": "2027-01-01T02:40:11.287077+00:00",
+      "seo_title": "Zoé Vayssières fa un elenco di donne dimenticate lungo 43 secoli — ARTBOOMS",
+      "seo_description": "L’artista Zoé Vayssières per le installazioni che compongono Les Eclipsées ha fatto una monumenta ricerca. Arrivando a selezionare cento nomi di donne che si distinsero nella loro epoca e poi dimenticate. In un arco di tempo lungo 43 secoli."
     },
     "https://www.artbooms.com/blog/toshihiko-shibuya-snow-pallet": {
       "url": "https://www.artbooms.com/blog/toshihiko-shibuya-snow-pallet",
@@ -3391,8 +3393,10 @@
       "published": "2022-02-15T10:58:00+01:00",
       "modified": "2022-12-22T02:45:34+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/620976b693dd371732166cff/1644787382470/Snowpallet15+2022January+2-1.jpg?format=1500w",
-      "_hash": "903f8acc81b4081779682e9326bfe7bb62fa803268a61564499a87d8410f122a",
-      "_fetched_at": "2026-10-28T02:01:07.631848+00:00"
+      "_hash": "2de5759393ec918d5aadba6d375ebdccbacfe84c71dc9b662d2d297fdc0cb653",
+      "_fetched_at": "2027-01-01T02:40:09.969464+00:00",
+      "seo_title": "Toshihiko Shibuya crea la più  grande opera dedicata alla neve — ARTBOOMS",
+      "seo_description": "Gli ultimi due interventi della serie di installazioni Snow Pallet, dell'artista Toshihiko Shibuya, insieme, compongono il più grade intervento artistico dedicato alla neve mia visto in Giappone."
     },
     "https://www.artbooms.com/blog/collezione-fondazione-mast-the-mast-collection": {
       "url": "https://www.artbooms.com/blog/collezione-fondazione-mast-the-mast-collection",
@@ -3402,8 +3406,10 @@
       "published": "2022-02-10T10:53:00+01:00",
       "modified": "2022-03-06T00:03:29+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/62044f5406e7496fe51df719/1646521409908/15.+PETER_FRASER_Robotic+Arm+with+seven+degrees+of+movement.jpg?format=1500w",
-      "_hash": "2a0935aef892e996eaabc42aa944eccbffc2ee85a5af5117f1eff0bc931cf304",
-      "_fetched_at": "2026-10-28T02:01:06.130373+00:00"
+      "_hash": "8a5b068c58748a0e61644f88ce39cd354411f074c207c80594e304b681a00a44",
+      "_fetched_at": "2027-01-01T02:40:08.366672+00:00",
+      "seo_title": "The Mast Collection: l'industria da Man Ray a David Lynch — ARTBOOMS",
+      "seo_description": "La Fondazione Mast propone la prima grande esposizione dedicata alla propria collezione. Ben 500 immagini tra fotografie, album e video di importanti autori. Si intitola: THE MAST COLLECTION Un alfabeto visivo dell'industria, del lavoro e della tecnologia."
     },
     "https://www.artbooms.com/blog/hugh-hayden-brier-patch": {
       "url": "https://www.artbooms.com/blog/hugh-hayden-brier-patch",
@@ -13253,7 +13259,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 840,
-  "last_scan": "2027-01-01T02:25:07.390738+00:00",
+  "cursor": 843,
+  "last_scan": "2027-01-01T02:40:07.759799+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
