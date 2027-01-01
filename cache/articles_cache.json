@@ -2588,8 +2588,10 @@
       "published": "2022-11-24T10:59:00+01:00",
       "modified": "2022-11-24T10:59:06+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/637d3f23478c444a49efbd6e/1669283946987/RM_Arsenale_37+Jessie+Homer+French_5816.jpg?format=1500w",
-      "_hash": "34da56137812677f68d216c08b010967e3b45bd84595754b878d2c73939a3b2a",
-      "_fetched_at": "2026-10-28T02:51:28.303691+00:00"
+      "_hash": "f5b595e817933025f9c99b59e80e45dafb6856390393d2ef6d29e710acfb628e",
+      "_fetched_at": "2027-01-01T08:40:12.917338+00:00",
+      "seo_title": "I paesaggi onirici e indifferenti dipinti  da Jessie Homer French — ARTBOOMS",
+      "seo_description": "I paesaggi dipinti dall'artista statunitense Jessi Homer French sono onirici  e silenziosi. Ritraggono la natura della West Cost e i pericoli dell'inquinamento."
     },
     "https://www.artbooms.com/blog/noah-davis-pittura": {
       "url": "https://www.artbooms.com/blog/noah-davis-pittura",
@@ -2599,8 +2601,10 @@
       "published": "2022-11-23T10:52:00+01:00",
       "modified": "2022-11-23T22:08:31+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/637a9a40c78228508342e869/1669237711488/picRM_Arsenale_28+Noah+Davis_5676.jpg?format=1500w",
-      "_hash": "ed70eaa32e3a0462c1c9619e36d7d548ae944b2018445ea8f575245000f5c0a3",
-      "_fetched_at": "2026-10-28T02:51:27.239632+00:00"
+      "_hash": "20320052f32e1a37a80dce7d6a2d0a7db9270e7544b2c7321f5a8d6554912e98",
+      "_fetched_at": "2027-01-01T08:40:11.674299+00:00",
+      "seo_title": "La pittura surreale da record di Noah Davis — ARTBOOMS",
+      "seo_description": "Le atmosfere surreali della pittura dell'artista afroamericano Noah Davis, sono in mostra alla Biennale di Venezia e hanno conquistato Cristie's,  dove Davis ha messo a segno un record d'asta"
     },
     "https://www.artbooms.com/blog/subodh-gupta-cooking-the-world-new": {
       "url": "https://www.artbooms.com/blog/subodh-gupta-cooking-the-world-new",
@@ -2610,8 +2614,10 @@
       "published": "2022-11-22T10:53:00+01:00",
       "modified": "2022-11-22T10:53:33+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6378083c1d805773f58bbd3b/1669110813533/BIG_SUGU2017_11ib.jpeg?format=1500w",
-      "_hash": "ac91a817449b0754287949cc96f59c9e6a6f56ea8281bf9016c2cffa46c265f3",
-      "_fetched_at": "2026-10-28T02:51:25.965573+00:00"
+      "_hash": "13403aa76ed74c8a06ccfeb7870f7f66280c3e610079d831bfe616d2a9677fef",
+      "_fetched_at": "2027-01-01T08:40:10.463933+00:00",
+      "seo_title": "L'installazione \"Cooking the world” di  Subodh Gupta — ARTBOOMS",
+      "seo_description": "L’artista indiano Subodh Gupta, ha costruito un ristorante  a Venezia con centinaia di vecchi utensili da cucina metallici. L’opera si intitola “Cooking the world”."
     },
     "https://www.artbooms.com/blog/under-the-weather-olafur-eliasson-effetto-moire": {
       "url": "https://www.artbooms.com/blog/under-the-weather-olafur-eliasson-effetto-moire",
@@ -13397,7 +13403,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 912,
-  "last_scan": "2027-01-01T08:25:09.577883+00:00",
+  "cursor": 915,
+  "last_scan": "2027-01-01T08:40:09.992346+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
