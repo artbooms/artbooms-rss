@@ -1532,8 +1532,10 @@
       "published": "2024-01-17T10:55:00+01:00",
       "modified": "2024-03-27T03:31:52+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65a71c35a77c727b42c88a48/1711506712673/public-6-960x736.jpeg?format=1500w",
-      "_hash": "9ecf2c564426ca6825bcffbd378696dbc4341adb6f1312f29dbc61f04e113c50",
-      "_fetched_at": "2026-10-28T03:58:35.473453+00:00"
+      "_hash": "01253ffb7ee725388880ed9b5707345c163d6945a1ac63c7145da8974709a657",
+      "_fetched_at": "2027-01-01T16:40:16.444830+00:00",
+      "seo_title": "Topolino e Minnie sono di pubbico dominio. Ma solo negli Usa — ARTBOOMS",
+      "seo_description": "Dal 1 gennaio 2024 migliaia tra film, canzoni, libri e illustrazioni sono di pubblico dominio. Tra loro un cartone animato di Topolino. Ma.non in Europa."
     },
     "https://www.artbooms.com/blog/toshihiko-shibuya-snow-pallet-17": {
       "url": "https://www.artbooms.com/blog/toshihiko-shibuya-snow-pallet-17",
@@ -1543,8 +1545,10 @@
       "published": "2024-01-16T10:56:00+01:00",
       "modified": "2024-10-09T23:06:42+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/65a5c81eb891c23b115f5693/1705363486620/20231229_123555.jpg?format=1500w",
-      "_hash": "9d579978b6aeb80055166b160b9f8e8ed5addab473d320de201a7036a55d90c6",
-      "_fetched_at": "2026-10-28T03:58:34.040501+00:00"
+      "_hash": "9e4829766f336ae357b3d5d4865393ac5dfbc9f78154d6c554f15591684ece76",
+      "_fetched_at": "2027-01-01T16:40:15.087340+00:00",
+      "seo_title": "Snow Pallet 17:  la Snow Art di Toshihiko Shibuya a Sapporo — ARTBOOMS",
+      "seo_description": "L'ultima versione della serie scultorea Snow Pallet di Toshihiko Shibuya in cui l'artista usa la neve per creare volumi è stata concepita per il cuore di Sapporo."
     },
     "https://www.artbooms.com/blog/anish-kapoor-void-pavillon": {
       "url": "https://www.artbooms.com/blog/anish-kapoor-void-pavillon",
@@ -1554,8 +1558,10 @@
       "published": "2023-12-12T10:56:00+01:00",
       "modified": "2024-03-27T04:04:59+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/6577c996776f374f2f29144d/1702349206883/Cortille+A.jpg?format=1500w",
-      "_hash": "f245c8ead8488614c0cb2353cf5cbabcb409eca1a062403cd7d2bc5735478216",
-      "_fetched_at": "2026-10-28T03:58:32.619614+00:00"
+      "_hash": "990c08934b695df02adea64aea500c35b0d4224e5bf5a23f852f5b80789140b1",
+      "_fetched_at": "2027-01-01T16:40:13.804890+00:00",
+      "seo_title": "“Void Pavillion VII”, l' opera pubblica di Anish Kapoor a Firenze  — ARTBOOMS",
+      "seo_description": "Ideato appositamente per Palazzo Strozzi in occasione della mostra “Untrue-Unreal”, “Void Pavillion VII” il Padiglione del Vuoto di Anish Kapoor, è una straordinaria opera d’arte pubblica accessibile a tutti gratuitamente"
     },
     "https://www.artbooms.com/blog/noor-riyadh-light-art": {
       "url": "https://www.artbooms.com/blog/noor-riyadh-light-art",
@@ -13587,7 +13593,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1008,
-  "last_scan": "2027-01-01T16:25:12.507286+00:00",
+  "cursor": 1011,
+  "last_scan": "2027-01-01T16:40:12.978127+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
