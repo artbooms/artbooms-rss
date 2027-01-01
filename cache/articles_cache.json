@@ -1004,8 +1004,10 @@
       "published": "2024-06-18T10:58:00+02:00",
       "modified": "2024-06-22T03:35:12+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6670aade57fb6b65b05405f9/1719020112953/PdT+2024-Mohamed+Bourouissa-075.jpg?format=1500w",
-      "_hash": "139e0df639a4148a2e17753efd90a5e49a441d22cfe1368418c3e580bfbbc884",
-      "_fetched_at": "2026-10-28T04:32:07.067618+00:00"
+      "_hash": "aabaf0a22ef2e63c8e1e3bc89c80a9280a0e5ce2600149a6d69bcf8acec55999",
+      "_fetched_at": "2027-01-01T20:40:17.573448+00:00",
+      "seo_title": "Mohamed Bourouissa al Palais de Tokyo — ARTBOOMS",
+      "seo_description": "L'artista Mohamed  Bourouissa, ora protagonista della mostra “Signal” al Palais de Tokyo di Parigi parla di razzismo, migrazioni, confinamento e postcolonialismo."
     },
     "https://www.artbooms.com/blog/summer-exhibition-2024-royal-accademy": {
       "url": "https://www.artbooms.com/blog/summer-exhibition-2024-royal-accademy",
@@ -1015,8 +1017,10 @@
       "published": "2024-06-14T10:56:00+02:00",
       "modified": "2024-06-14T10:56:43+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/666b9ddb89bd187434dbb379/1718328796053/turner-1-2048x1536.jpg?format=1500w",
-      "_hash": "ec3d4080ef5a3511ad20a964919ba1e86332cb9d699524910fccc53e7484e9d4",
-      "_fetched_at": "2026-10-28T04:32:05.962245+00:00"
+      "_hash": "4682883cae5f4d9073d366d62d9026555db1760178980e100c548edd685eb8d7",
+      "_fetched_at": "2027-01-01T20:40:16.333510+00:00",
+      "seo_title": "La  Summer Exhibition 2024 della Royal Accademy  — ARTBOOMS",
+      "seo_description": "Sta  per aprire la Summer Exhibition della Royal Accademy mentre l’Inghilterra si chiede se sia una longeva abitudine da proteggere o da abolire nel cortile la scultura di Nicola Turner si prepara ad accogliere i visitatori"
     },
     "https://www.artbooms.com/blog/leilah-babirye-yorkshire-sculpture-park": {
       "url": "https://www.artbooms.com/blog/leilah-babirye-yorkshire-sculpture-park",
@@ -1026,8 +1030,10 @@
       "published": "2024-06-12T10:56:00+02:00",
       "modified": "2024-06-12T10:56:09+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/6668f038a38a9876fa279cdf/1718153273044/Leilah-Babirye-Obumu-Unity-installation-1-view-at-Yorkshire-Sculpture-Park-2024.-Courtesy-the-artist-and-Stephen-Friedman-Gallery.-Photo-c-Jonty-Wilde-courtesy-YSP.13.jpg?format=1500w",
-      "_hash": "d741d08aadb6f17352993a80ebc1909f3470b82ae3be82c44033066fc7ac8dda",
-      "_fetched_at": "2026-10-28T04:32:04.558883+00:00"
+      "_hash": "57239167dc08e0f246e50638291115fa0ae076358923190b357318ea59ffe123",
+      "_fetched_at": "2027-01-01T20:40:15.102886+00:00",
+      "seo_title": "I clan di sculture in spazzatura di Leilah Babirye  — ARTBOOMS",
+      "seo_description": "“Obumu (Unity)” la mostra di Leilah Babirye nella Cappella dello Yorkshire Sculpture Park non è l'unico appuntamento con la sua opera, l'artista infatti è partecipa anche alla Biennale di Venezia 2024."
     },
     "https://www.artbooms.com/blog/john-akomfrah-padiglione-gran-bretagna": {
       "url": "https://www.artbooms.com/blog/john-akomfrah-padiglione-gran-bretagna",
@@ -13683,7 +13689,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1056,
-  "last_scan": "2027-01-01T20:25:14.400699+00:00",
+  "cursor": 1059,
+  "last_scan": "2027-01-01T20:40:14.689155+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
