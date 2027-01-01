@@ -1631,8 +1631,10 @@
       "published": "2023-10-31T10:54:00+01:00",
       "modified": "2024-03-27T02:57:49+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/654967f60f6d7a49afda9a33/1699309558761/11_The+Revenge+of+the+Wise+Woman.jpg?format=1500w",
-      "_hash": "d8bc37aaea144876b32eb26c11e1a76c2e34b0f59a61d0be7834db3e38c09288",
-      "_fetched_at": "2026-10-28T03:52:17.511043+00:00"
+      "_hash": "a6667dabc9f3da4b163e3c87c5fcd4cab5fc3dd60d129c76502b5cb9e8b70318",
+      "_fetched_at": "2027-01-01T15:55:15.213418+00:00",
+      "seo_title": "Paulina Olowska alla Fondazione Sandretto Re Rebaudengo — ARTBOOMS",
+      "seo_description": "In mostra alla Fondazione Sandretto Re Rebaudengo di Torino (\"Visual Persuasion\"  è il nome dello show), l'artista Paulina Olowska, ama i neon sovietici e gli oggetti polverosi."
     },
     "https://www.artbooms.com/blog/museo-dell-arte-proibita-barcellona": {
       "url": "https://www.artbooms.com/blog/museo-dell-arte-proibita-barcellona",
@@ -1642,8 +1644,10 @@
       "published": "2023-10-27T10:57:00+02:00",
       "modified": "2024-03-27T02:50:16+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/653b194551d5186312ce9541/1698371909425/1Immagineok.jpg?format=1500w",
-      "_hash": "7e95ee18c3926c5ee2f8015d01d53f72786715f0066489551f63cb8fe17c1bc5",
-      "_fetched_at": "2026-10-28T03:52:16.112408+00:00"
+      "_hash": "f06e544a92a8a73ce4c6882ddec602e9b6d84441a63dc21068e2ee262bfe45e4",
+      "_fetched_at": "2027-01-01T15:55:13.864568+00:00",
+      "seo_title": "Il museo dell’arte censurata ha inaugurato ieri a Barrcellona — ARTBOOMS",
+      "seo_description": "Il Museu de l'Art Prohibit o Museo dell’Arte Proibita, che ha inaugurato ieri a Barcellona, è unico al mondo. Raccoglie solo opere che nel tempo  sono state  censurate o contestate."
     },
     "https://www.artbooms.com/blog/peter-campus-myoptiks": {
       "url": "https://www.artbooms.com/blog/peter-campus-myoptiks",
@@ -1653,8 +1657,10 @@
       "published": "2023-10-24T10:57:00+02:00",
       "modified": "2024-03-27T02:46:08+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/65331d509847db22294276a7/1711503968634/straffe.jpg?format=1500w",
-      "_hash": "94b5f76ad0bd9e1d589cdab3bc2ffbb2e92548339cae06aed98163d1b84a2207",
-      "_fetched_at": "2026-10-28T03:52:14.748459+00:00"
+      "_hash": "862b46ff76795998995db59991ea436b3b66668005dcc4b4d91de98a5e33fe68",
+      "_fetched_at": "2027-01-01T15:55:12.855978+00:00",
+      "seo_title": "I video paesaggi di Peter Campus, manipolati pixel a pixel — ARTBOOMS",
+      "seo_description": "Vent'anni di video installazioni di Peter Campus sono al centro della mostra \"Myoptiks\".  Si concentrano tutti sulla bellezza del paesaggio della costa di Long Island."
     },
     "https://www.artbooms.com/blog/toshihiko-shibuya-nuove-opere": {
       "url": "https://www.artbooms.com/blog/toshihiko-shibuya-nuove-opere",
@@ -13569,7 +13575,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 999,
-  "last_scan": "2027-01-01T15:40:12.306400+00:00",
+  "cursor": 1002,
+  "last_scan": "2027-01-01T15:55:12.391298+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
