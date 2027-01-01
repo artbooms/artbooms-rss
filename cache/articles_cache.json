@@ -3083,8 +3083,10 @@
       "published": "2022-04-26T10:52:00+02:00",
       "modified": "2022-12-15T00:40:57+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/626715dd8834cb27254a6239/1671061257143/biennale1.jpg?format=1500w",
-      "_hash": "b39c31cf81f90addf0b2490cf01763033dc16cf6ff0ca6e575534645b1c02dba",
-      "_fetched_at": "2026-10-28T02:20:01.333823+00:00"
+      "_hash": "a0738275841d7277cfef153791a20e95c424a354e94f768d53ac750debfaff8b",
+      "_fetched_at": "2027-01-01T04:55:10.987910+00:00",
+      "seo_title": "Tutto il meglio della Biennale Arte Il Latte dei Sogni — ARTBOOMS",
+      "seo_description": "Attesissima, si è inaugurata lo scorso fine settimana a Venezia, la 59esima Esposizione Internazionale d’Arte, “Il Latte dei Sogni”. Tutto il meglio della Biennale Arte di Venezia."
     },
     "https://www.artbooms.com/blog/alicja-kwade": {
       "url": "https://www.artbooms.com/blog/alicja-kwade",
@@ -3094,8 +3096,10 @@
       "published": "2022-04-08T10:58:00+02:00",
       "modified": "2022-04-08T10:58:58+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/624a1ac7e549c26c16497345/1649408338723/Alicja+Kwade-1.jpg?format=1500w",
-      "_hash": "4376aa44d779fdea40f192b4c03acd8a62ae5458543c1c03904a01f6797dbb69",
-      "_fetched_at": "2026-10-28T02:19:59.810354+00:00"
+      "_hash": "ad11cabf826947b5838359a52d2578a51cc37e3f366a9e399a8dd5c4b3b30860",
+      "_fetched_at": "2027-01-01T04:55:09.676990+00:00",
+      "seo_title": "L'universo scultoreo surreale e minimal di Alicja Kwade — ARTBOOMS",
+      "seo_description": "Il lavoro dell'artista Alicja Kwade esplora la nostra percezione dello spazio e del tempo. Da il meglio nel paesaggio. E si pone domande vecchie come il mondo con un indole insospettabilmente dissidete."
     },
     "https://www.artbooms.com/blog/ai-weiwei-porcellane": {
       "url": "https://www.artbooms.com/blog/ai-weiwei-porcellane",
@@ -3105,8 +3109,10 @@
       "published": "2022-04-07T10:51:00+02:00",
       "modified": "2022-10-25T03:27:14+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/624cca67f469bf2e34796503/1666661234861/BIG_AIWE2022_9db.jpg?format=1500w",
-      "_hash": "731dde91d86af46f9ec0b07135468d678cf0f292f7ecb719d811f776dbe065e9",
-      "_fetched_at": "2026-10-28T02:19:58.926112+00:00"
+      "_hash": "b865ca56939d1e98ef858571bead67c6652a2755fda8a42c606e2868d750be83",
+      "_fetched_at": "2027-01-01T04:55:08.497470+00:00",
+      "seo_title": "La Cina di oggi e di ieri nelle porcellane di Ai Weiwei — ARTBOOMS",
+      "seo_description": "Da anni il controverso artista cinese, Ai Weiwei, usa la porcellana. Un materiale ideale per rassicurare e spingere all’ammirazione di una Cina affascinante. Ma è un inganno."
     },
     "https://www.artbooms.com/blog/eness-sculture-gonfiabili": {
       "url": "https://www.artbooms.com/blog/eness-sculture-gonfiabili",
@@ -13307,7 +13313,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 867,
-  "last_scan": "2027-01-01T04:40:08.466141+00:00",
+  "cursor": 870,
+  "last_scan": "2027-01-01T04:55:08.198468+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
