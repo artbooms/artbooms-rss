@@ -1169,8 +1169,10 @@
       "published": "2024-05-07T10:53:00+02:00",
       "modified": "2024-05-20T00:09:43+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/663960610bf32216047de782/1715036257349/CH24+Guerreiro+Superior+Superior+Civilizations+100266.jpg?format=1500w",
-      "_hash": "138986cdadc7c67dbe95eab28c94a4f23f7bd94455832f7a9aee2cd72d98ae99",
-      "_fetched_at": "2026-10-28T04:21:38.869580+00:00"
+      "_hash": "4b1e791b2368a683873d23a4e27ecb186044e6931c21ad314407a66eb8923c7d",
+      "_fetched_at": "2027-01-01T19:25:17.233799+00:00",
+      "seo_title": "Biennale di Venezia| La Svizzera di Guerreiro do Divino Amor — ARTBOOMS",
+      "seo_description": "Barocco e sovversivo, il Padiglione Svizzera “Super Superior Civilizations” di Guerreiro do Divino Amor alla Biennale di Venezia 2024, distrugge in maniera sistematica gli stereotipi che modellano  le identità nazionali.."
     },
     "https://www.artbooms.com/blog/padiglione-polonia-open-group": {
       "url": "https://www.artbooms.com/blog/padiglione-polonia-open-group",
@@ -1180,8 +1182,10 @@
       "published": "2024-05-03T10:58:00+02:00",
       "modified": "2024-05-20T00:14:23+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/6634337a3ec2d25a614296c0/1714697082343/fot.+Jacopo+Salvi+4..jpg?format=1500w",
-      "_hash": "8c7a529f798736237d6d4c69679a4d86cee3dcb8d284a00362b832f60ae61e23",
-      "_fetched_at": "2026-10-28T04:21:37.451137+00:00"
+      "_hash": "cafa2c9c066b59a9d92884f8b9bd19baea35c9d311bb18e63bd7bf8f21530aef",
+      "_fetched_at": "2027-01-01T19:25:15.959118+00:00",
+      "seo_title": "Biennale Venezia| \"Repeat After Me\" il Padiglione Polonia 2024 — ARTBOOMS",
+      "seo_description": "Il Padiglione Polonia con la mostra “Repeat After Me II” è una sorpresa della Biennale di Venezia 2024. Open Group, infatti, ha scelto di parlare di guerra, di armi letali e dei loro effetti con  il karaoke."
     },
     "https://www.artbooms.com/blog/padiglione-corea-koo-jeong-a": {
       "url": "https://www.artbooms.com/blog/padiglione-corea-koo-jeong-a",
@@ -1191,8 +1195,10 @@
       "published": "2024-05-02T10:59:00+02:00",
       "modified": "2024-05-20T00:18:03+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/6632d86cd3cd4f4442ebfb52/1714608236218/KOO+JEONG+A+-+ODORAMA+CITIES%2C+Korean+Pavilion+2024%2C+La+Biennale+di+Venezia%2C+Installation+view%2C+Courtesy+of+Pilar+Corrias%2C+London%2C+and+PKM+Gallery%2C+Seoul%2C+Photo+Mark+Blower+%284%29.jpg?format=1500w",
-      "_hash": "784090d6af9d6d63b0e286f7b027e0700a1287f20fa5aefd9074240502e6580b",
-      "_fetched_at": "2026-10-28T04:21:36.055535+00:00"
+      "_hash": "d356909365a1780b4dbb3b6ba17430e6e9d4ebf0abb5b88aea516bbcafb2f69e",
+      "_fetched_at": "2027-01-01T19:25:14.546462+00:00",
+      "seo_title": "Biennale Venezia| Il Padiglione Corea profumato di Koo Jeong A  — ARTBOOMS",
+      "seo_description": "“Odorama Cities” il Padiglione Corea di Koo Jeong A per la Biennale di Venezia 2024 si propone di portare in laguna l’intera penisola coreana attraverso i suoi odori più caratteristici."
     },
     "https://www.artbooms.com/blog/archie-moore-padiglione-australia-biennale": {
       "url": "https://www.artbooms.com/blog/archie-moore-padiglione-australia-biennale",
@@ -13653,7 +13659,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1041,
-  "last_scan": "2027-01-01T19:10:13.870322+00:00",
+  "cursor": 1044,
+  "last_scan": "2027-01-01T19:25:13.972344+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
