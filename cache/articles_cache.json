@@ -13672,8 +13672,10 @@
       "published": "2016-02-24T14:00:00+01:00",
       "modified": "2019-01-26T00:53:39+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56b02145356fb0b51c289615/1548460419126/?format=1500w",
-      "_hash": "e7cc2d2bb6d69ac54d9a318c34e778ec71fdc89dcd15f67fa11603ebffe178cd",
-      "_fetched_at": "2026-10-27T16:22:34.953771+00:00"
+      "_hash": "d6a080401e011db4fa9dae909c80a9fff6b4fb344e52b8a232ad29839c487b66",
+      "_fetched_at": "2027-01-02T05:40:21.403161+00:00",
+      "seo_title": "Le nuvole d’arcobaleno di Shang Chengxiang: — ARTBOOMS",
+      "seo_description": "E’ una pittura meticolosa quella dell'artista Shang Chengxiang. A volte tanto precisa sa essere ai limiti del mimetico. Una pittura che trova il proprio asse nella visione onirica."
     },
     "https://www.artbooms.com/blog/ritratti-di-personalita-a-quattro-zampe201623": {
       "url": "https://www.artbooms.com/blog/ritratti-di-personalita-a-quattro-zampe201623",
@@ -13683,8 +13685,10 @@
       "published": "2016-02-24T10:47:00+01:00",
       "modified": "2025-12-01T03:19:04+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56b15c07f699bb63721244e2/1764555544655/?format=1500w",
-      "_hash": "91e29cfe17faa88daa27674ad98fd7cd97f25ee2758cdd8383a3ddf27111543e",
-      "_fetched_at": "2026-10-27T16:22:33.644979+00:00"
+      "_hash": "6aaf7397dc67757eed1c68f7d8efc6489eaf10e6232e2480747040fb667d6370",
+      "_fetched_at": "2027-01-02T05:40:20.229793+00:00",
+      "seo_title": "RITRATTI DI PERSONALITA’ A QUATTRO ZAMPE: — ARTBOOMS",
+      "seo_description": "Gli scatti che il fotografo Robert Bahou dedica a cani e gatti sono stupefacenti. Densi di suggestioni che richiamano la Storia dell’arte. E, quel che più conta, capaci di farci cogliere l’unicità e la magia di ogni soggetto ritratto."
     },
     "https://www.artbooms.com/blog/james-mollison-fotografia-playground": {
       "url": "https://www.artbooms.com/blog/james-mollison-fotografia-playground",
@@ -13694,8 +13698,10 @@
       "published": "2016-02-23T14:04:00+01:00",
       "modified": "2016-12-25T23:35:47+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56cb9f49e707ebc39cee2377/1482705347374/?format=1500w",
-      "_hash": "dc51fc0a46ef6284961226f999fbd29d24dc604e95ca71b187032e7aa3dbcb96",
-      "_fetched_at": "2026-10-27T16:22:32.278545+00:00"
+      "_hash": "a3577a0516b72d329f203b6c1eda372b4b656b27be56452b4c3162dd6ff84c1f",
+      "_fetched_at": "2027-01-02T05:40:18.929037+00:00",
+      "seo_title": "UN FOTOGRAFO HA IMMORTALATO I CAMPI GIOCO DELLE SCUOLE DI TUTTO IL MONDO — ARTBOOMS",
+      "seo_description": "Dai ricordi scolastici del fotografo James Mollison prende le mosse il libro “Playgrounds”. Composto di immagini che catturano le aree ricreative di quattro continenti in 59 scatti."
     },
     "https://www.artbooms.com/blog/david-zinn-street-art-ann-arbor": {
       "url": "https://www.artbooms.com/blog/david-zinn-street-art-ann-arbor",
@@ -13890,7 +13896,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 15,
-  "last_scan": "2027-01-02T05:25:18.105559+00:00",
+  "cursor": 18,
+  "last_scan": "2027-01-02T05:40:18.401242+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
