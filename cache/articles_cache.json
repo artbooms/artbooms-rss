@@ -245,8 +245,10 @@
       "published": "2026-05-29T10:50:00+02:00",
       "modified": "2026-07-08T04:09:28+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6a18ded0d379703ca8541731/1783476568130/_AGO4560.jpg?format=1500w",
-      "_hash": "b84acccc6e1136bd7e0f91b3c46ac40c47515ece82850e3a3426ed358e66ae3d",
-      "_fetched_at": "2026-10-27T15:59:36.763458+00:00"
+      "_hash": "6adb8d8d7ee0cb16240258ef4128d0f078f8ad61774233fd37ff73f0ff21467c",
+      "_fetched_at": "2027-01-02T02:25:19.306464+00:00",
+      "seo_title": "Benni Bosetto: Rebecca al Pirelli Hangar Bicocca — ARTBOOMS",
+      "seo_description": "Con Rebecca, Benni Bosetto trasforma lo Shed del Pirelli Hangar Bicocca in una casa-corpo: una mostra immersiva tra Daphne du Maurier, desiderio e resistenza."
     },
     "https://www.artbooms.com/blog/biennale-venezia-2026-in-minor-keys-recensione": {
       "url": "https://www.artbooms.com/blog/biennale-venezia-2026-in-minor-keys-recensione",
@@ -256,8 +258,10 @@
       "published": "2026-05-23T10:55:00+02:00",
       "modified": "2026-06-10T02:11:20+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6a10dbeec21e3a5ca04e7dc9/1781050280136/JS_Otobong+Nkanga_15847.jpg?format=1500w",
-      "_hash": "04549cf25797000796a148284207a7afbc4ce7de681580567befa18f3873ec45",
-      "_fetched_at": "2026-10-27T15:59:35.875863+00:00"
+      "_hash": "7404091ea2a67c77b420ad86656d9483701691b133fb6cdf445285d524da918a",
+      "_fetched_at": "2027-01-02T02:25:18.035519+00:00",
+      "seo_title": "Biennale Venezia 2026: recensione di In Minor Keys — ARTBOOMS",
+      "seo_description": "Recensione della Biennale Venezia 2026: In Minor Keys tra polemiche, fantasmi, installazioni e momenti di grande bellezza."
     },
     "https://www.artbooms.com/blog/seaworld-venice-florentina-holzinger-padiglione-austria": {
       "url": "https://www.artbooms.com/blog/seaworld-venice-florentina-holzinger-padiglione-austria",
@@ -267,8 +271,10 @@
       "published": "2026-05-15T10:55:00+02:00",
       "modified": "2026-07-08T03:52:18+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6a06743c47fc3f37bca41f0d/1783475538886/padiglione-austria3.jpg?format=1500w",
-      "_hash": "7a6729393606d5f80a907536196aee8fcba229da07eace85776ee68520dbbf0f",
-      "_fetched_at": "2026-10-27T15:59:34.731595+00:00"
+      "_hash": "03809c6f9350904bf8fde4b39de7aa365d41bf7d530e7e1a965f5c0dc955549d",
+      "_fetched_at": "2027-01-02T02:25:16.999031+00:00",
+      "seo_title": "Seaworld Venice, il Padiglione Austria che divide la Biennale — ARTBOOMS",
+      "seo_description": "Nel Padiglione Austria Florentine Holzinger trasforma acqua, depurazione e performance in una critica spettacolare al turismo di massa."
     },
     "https://www.artbooms.com/blog/biennale-venezia-2026-giuria-dimessa-leoni-pubblico": {
       "url": "https://www.artbooms.com/blog/biennale-venezia-2026-giuria-dimessa-leoni-pubblico",
@@ -13821,7 +13827,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1125,
-  "last_scan": "2027-01-02T02:10:16.988520+00:00",
+  "cursor": 1128,
+  "last_scan": "2027-01-02T02:25:16.586299+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
