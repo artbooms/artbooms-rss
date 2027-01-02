@@ -80,8 +80,10 @@
       "published": "2026-11-11T10:56:00+01:00",
       "modified": "2026-11-17T01:20:11+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6af3d95bfad6cb548f9b0c6a/1794874811878/1-+Agn%C3%A8s+Varda%2C+Oncle+Yanco+%C2%A9+1967+cin%C3%A9-tamaris.jpg?format=1500w",
-      "_hash": "7f7c79797d94989f0f404e7867c0de279009477e2a05f7bfc6969731df557724",
-      "_fetched_at": "2026-11-17T03:20:53.597372+00:00"
+      "_hash": "8f364af90185137af9e1090439e8b839ad8fa2af1ad3f8078555576cd97ccc02",
+      "_fetched_at": "2027-01-02T03:40:20.357389+00:00",
+      "seo_title": "In ricordo di Serena — ARTBOOMS",
+      "seo_description": "Serena Scaramucci se n'è andata. Aveva solo 37 anni. Questo è l'ultimo articolo che ha pubblicato su Artbooms."
     },
     "https://www.artbooms.com/blog/hank-willis-thomas-galleria-continua": {
       "url": "https://www.artbooms.com/blog/hank-willis-thomas-galleria-continua",
@@ -91,8 +93,10 @@
       "published": "2026-11-07T10:59:00+01:00",
       "modified": "2026-12-12T15:59:39+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6aee8d280da68c53cfc3640b/1797087579871/HankWillisThomas%28DSB01253%29+%C2%A9photoElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "025b040f6ef24dbfba33df00b00ad41329c5b1e68bcdf7c1f31f424b7901a1db",
-      "_fetched_at": "2026-12-13T03:30:46.204406+00:00"
+      "_hash": "187baa3fd45336f7f2fe8d586c3298b3bf02d2955eedaa489cd6ab5d754ef28a",
+      "_fetched_at": "2027-01-02T03:40:19.075150+00:00",
+      "seo_title": "Hank Willis Thomas e la realtà surreale e bugiarda delle immagini  — ARTBOOMS",
+      "seo_description": "Presentato in ben tre sedi di Galleria Continua, l'artista Hank Willis Thomas parla della parzialità delle immagini che vediamo ogni giorno e, attraverso il confronto con Man Ray, di quanto l'attualità sappia essere surreale."
     },
     "https://www.artbooms.com/blog/art-basel-paris-2026-chiude-anticipo": {
       "url": "https://www.artbooms.com/blog/art-basel-paris-2026-chiude-anticipo",
@@ -102,8 +106,10 @@
       "published": "2026-10-23T09:02:00+02:00",
       "modified": "2026-10-23T09:02:39+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6ada76b2a066596390107683/1792738959830/Print_approx_21_x_14_cm_ABP26__General_Impressions__MC__PR_5_HiRes.jpg?format=1500w",
-      "_hash": "0db27e61a72b23a0fee8277c936fd16192b84b3f845fc144affce364ff1a3f63",
-      "_fetched_at": "2026-10-27T16:09:59.494071+00:00"
+      "_hash": "8a6a8fc8432cd1897fde844c586ece3bcb81ff0344ef9ccaace3ecafb3e0c918",
+      "_fetched_at": "2027-01-02T03:40:17.850531+00:00",
+      "seo_title": "Lo spettro dei tumulti fa chiudere in anticipo Art Basel Paris 2026 — ARTBOOMS",
+      "seo_description": "Art Basel Paris 2026 chiuderà stasera per evitare il fine settimana ad alta tensione a cui la capitale francese si sta preparando. Anche gran parte delle opere pubbliche verrà rimossa."
     },
     "https://www.artbooms.com/blog/art-basel-paris-sicurezza": {
       "url": "https://www.artbooms.com/blog/art-basel-paris-sicurezza",
@@ -13851,7 +13857,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1140,
-  "last_scan": "2027-01-02T03:25:16.873783+00:00",
+  "cursor": 1143,
+  "last_scan": "2027-01-02T03:40:17.596272+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
