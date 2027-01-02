@@ -476,8 +476,10 @@
       "published": "2025-07-29T10:56:00+02:00",
       "modified": "2025-11-13T02:28:44+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/68854350c018fe04c02679fa/1762997324872/PdT+2025-Vivian+Suter-239.jpg?format=1500w",
-      "_hash": "36150079a58d9b330cff117f275d383069b755c4c0166977a5da8f7a489195df",
-      "_fetched_at": "2026-10-28T05:05:38.328026+00:00"
+      "_hash": "c29a60766936196715ba782f1e8363e4d439b38f01f1d35231fd98100303d4b2",
+      "_fetched_at": "2027-01-02T00:40:18.898141+00:00",
+      "seo_title": "Vivian Suter conquista Parigi al Palais de Tokyo — ARTBOOMS",
+      "seo_description": "La mostra “Disco” porta 500 opere di Vivian Suter al Palais de Tokyo. Un viaggio tropicale tra arte, natura e memorie familiari."
     },
     "https://www.artbooms.com/blog/mimmo-jodice-mostra-udine": {
       "url": "https://www.artbooms.com/blog/mimmo-jodice-mostra-udine",
@@ -487,8 +489,10 @@
       "published": "2025-07-15T10:55:00+02:00",
       "modified": "2025-11-13T02:40:46+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/68756ee5ed515a5731f093e0/1762998046752/Marina+di+Licola%2C+Opera+n.3%2C+2008+%C2%A9Mimmo+Jodice.jpg?format=1500w",
-      "_hash": "89c6a71a3e89cad04d4ed7f582837349c903cf451b10595f72430612aa9f3c63",
-      "_fetched_at": "2026-10-28T05:05:37.162924+00:00"
+      "_hash": "3aadb05e62365aac15ae996a1fc1f4279e7f3e0e2f65ff6bad4e9cc6491768e3",
+      "_fetched_at": "2027-01-02T00:40:17.902179+00:00",
+      "seo_title": "La fotografia di Mimmo Jodice al Castello di Udine — ARTBOOMS",
+      "seo_description": "Al Castello di Udine è in corso “Mimmo Jodice. l’enigma della luce”, la prima mostra friulana dedicata al celebre fotografo napoletano Mimmo Jodice."
     },
     "https://www.artbooms.com/blog/jack-whitten-moma": {
       "url": "https://www.artbooms.com/blog/jack-whitten-moma",
@@ -498,8 +502,10 @@
       "published": "2025-07-10T10:55:00+02:00",
       "modified": "2026-02-02T02:54:04+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/686f11cb886a155d3e2e71e2/1769997244198/TR15688_Whitten-1-2000x1002.jpg?format=1500w",
-      "_hash": "bac0714dda215ea48f643b425a76816421d3889972d5db86bf74c3f5c2fdf777",
-      "_fetched_at": "2026-10-28T05:05:35.749998+00:00"
+      "_hash": "7d3c08aa5381d97ae80cbd4439afbbda45cdd6bdff1333599db002aef8091fd8",
+      "_fetched_at": "2027-01-02T00:40:16.682028+00:00",
+      "seo_title": "La grande mostra di Jack Whitten al Moma sta per concludersi — ARTBOOMS",
+      "seo_description": "“Jack Whitten: the Messenger” al Moma di New York copre quasi sei decadi di lavoro dell'artista afroamericano. E' la prima retrospettiva dedicata a  Jack Whitten ed era davvero molto attesa."
     },
     "https://www.artbooms.com/blog/vija-celmins-fondation-beyeler": {
       "url": "https://www.artbooms.com/blog/vija-celmins-fondation-beyeler",
@@ -13779,7 +13785,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1104,
-  "last_scan": "2027-01-02T00:25:16.079072+00:00",
+  "cursor": 1107,
+  "last_scan": "2027-01-02T00:40:16.203668+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
