@@ -13573,8 +13573,10 @@
       "published": "2016-03-08T13:31:00+01:00",
       "modified": "2016-12-21T03:20:31+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56de2bf659827e74477ba061/1482286831065/snow-2.jpg?format=1500w",
-      "_hash": "62a2e0ac4365cfb5279e809c789971b35df9b7ade061d4059fc1b181fcf8ec5c",
-      "_fetched_at": "2026-10-27T16:28:52.153487+00:00"
+      "_hash": "d8d6db55a9e270879d988fc39c8bb524eeef1f07e6fa42a8a78650a12c050ac9",
+      "_fetched_at": "2027-01-02T06:25:20.815490+00:00",
+      "seo_title": "2 CAMPI DA CALCIO E MEZZO CAMMINANDO SULLA NEVE PER IL TRONO DI SPADE. BY SIMON BECK — ARTBOOMS",
+      "seo_description": "Simon Beck è famoso per le incredibili opere d’arte che realizza camminando sulla neve. Ma per promuovere la sesta stagione della serie fantasy “Il trono di spade” si è superato."
     },
     "https://www.artbooms.com/blog/fotografia-anja-niemi": {
       "url": "https://www.artbooms.com/blog/fotografia-anja-niemi",
@@ -13584,8 +13586,10 @@
       "published": "2016-03-04T11:57:00+01:00",
       "modified": "2016-12-21T03:25:15+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56d7abdf859fd045d0375182/1482287115201/?format=1500w",
-      "_hash": "64314e248a296d6921192e3fcd81b554c935ac0a934c1fe3eea27cee2fa38f4e",
-      "_fetched_at": "2026-10-27T16:28:50.826148+00:00"
+      "_hash": "f4dbd39a24ad95150ad160d4eee66dbbbaa77f355a466d7b12de096be6f9427e",
+      "_fetched_at": "2027-01-02T06:25:19.665739+00:00",
+      "seo_title": "IL CONTENUTO DI UNA VALIGIA DEL ‘59 HA ISPIRATO QUESTE SOFISTICATE FOTOGRAFIE — ARTBOOMS",
+      "seo_description": "“Darlene &amp; me” è una serie, di tanto raffinate quanto scenografiche fotografie, dell’artista norvegese Anja Niemi. Ispirata al contenuto di una valigia del 1959."
     },
     "https://www.artbooms.com/blog/giappone-viti-col-sorriso": {
       "url": "https://www.artbooms.com/blog/giappone-viti-col-sorriso",
@@ -13595,8 +13599,10 @@
       "published": "2016-03-03T15:09:00+01:00",
       "modified": "2018-11-03T23:52:07+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56d77b75b09f951a53f91f69/1541285527915/?format=1500w",
-      "_hash": "08090f103ff73aadf00e88860235110935c161e4d730aed283a89c1386914a62",
-      "_fetched_at": "2026-10-27T16:28:49.754339+00:00"
+      "_hash": "2adfe829983174f2197aa120f791c1dea8ac36ff6bbc2f84b22e62f763526b32",
+      "_fetched_at": "2027-01-02T06:25:18.421918+00:00",
+      "seo_title": "IN GIAPPONE NASCONO LE VITI COL SORRISO — ARTBOOMS",
+      "seo_description": "Il designer giapponese Yuma Kano deve aver pensato che sarebbe bello ricostruire il mondo partendo dalle viti. Così, in collaborazione con la fabbrica di Osaka Komuro Seisakusho, ha creato e messo in commercio delle viti dal design inconsueto. Infatti, quelle firmate da Yuma Kano sorridono."
     },
     "https://www.artbooms.com/blog/christopher-cline-fotografie-cane-gigante": {
       "url": "https://www.artbooms.com/blog/christopher-cline-fotografie-cane-gigante",
@@ -13908,7 +13914,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 24,
-  "last_scan": "2027-01-02T06:10:18.180886+00:00",
+  "cursor": 27,
+  "last_scan": "2027-01-02T06:25:18.188689+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
