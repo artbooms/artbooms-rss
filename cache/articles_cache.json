@@ -13177,8 +13177,10 @@
       "published": "2016-04-15T11:04:00+02:00",
       "modified": "2016-12-17T02:25:13+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/571033f52fe131aa27411cd0/1481937913264/Moon_03.jpg?format=1500w",
-      "_hash": "ee98a4e0c0620709aaac4f31b0c5923b432a837d3bc5f743df6b244c856cad12",
-      "_fetched_at": "2026-10-27T16:54:06.816102+00:00"
+      "_hash": "a7e273bf5d0714de66811971970e3d825fca1f9ce6354ccb5d974c6429d58132",
+      "_fetched_at": "2027-01-02T09:25:22.042255+00:00",
+      "seo_title": "Moon è il mappaluna in 3D costruito con i dati della Nasa — ARTBOOMS",
+      "seo_description": "Si chiama “Moon” e riproduce la luna in ogni minuscolo particolare, cratere per cratere. Come una scultura straordinariamente accurata. E' intelligente e ruota sincronizzata con le fasi lunari."
     },
     "https://www.artbooms.com/blog/nuovi-dipinti-3d-stefan-pabst": {
       "url": "https://www.artbooms.com/blog/nuovi-dipinti-3d-stefan-pabst",
@@ -13188,8 +13190,10 @@
       "published": "2016-04-14T10:25:00+02:00",
       "modified": "2019-01-26T03:29:53+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/570ef19ed51cd4cb371daa94/1548469793209/535296_1010153445720797_1362174367849878359_n.jpg?format=1500w",
-      "_hash": "faa3f944d08cbbeb45ad81b25050f2cb1fa79a97bf4a97ff2059bf97645ed50a",
-      "_fetched_at": "2026-10-27T16:54:05.381819+00:00"
+      "_hash": "c2171b0230c254cb0e40ce1b138e4684856a807ace005f3122c27dc8c6733fdc",
+      "_fetched_at": "2027-01-02T09:25:20.751546+00:00",
+      "seo_title": "Le ultime fatiche 3D del pittore Stefan Pabst sono la sua mano sinistra e un gel per iniezioni intramuscolo  — ARTBOOMS",
+      "seo_description": "Stefan Pabst, ha sempre rappresentato soprattutto oggetti di uso quotidiano, ma ultimamente le sue scelte si sono fatte più ironiche. Le più recenti fatiche di Pabst, infatti, sono la sua mano sinistra e la confezione di un gel per iniezione intramuscolo. Tutto dipinto con la tecnica 3D"
     },
     "https://www.artbooms.com/blog/dragonfly-helmet-elmetto-scultura-giapponese": {
       "url": "https://www.artbooms.com/blog/dragonfly-helmet-elmetto-scultura-giapponese",
@@ -13199,8 +13203,10 @@
       "published": "2016-04-14T08:50:00+02:00",
       "modified": "2019-01-26T03:41:28+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/570edeac2eeb8126f6789d67/1548470488696/Dragonfly_Bubbler.jpg?format=1500w",
-      "_hash": "c034910c6ae56c28f3c46ad8c334f76aa114c08c80d9f6d8c1805ddbd45ab57c",
-      "_fetched_at": "2026-10-27T16:54:04.066194+00:00"
+      "_hash": "340bdb494301ecad8906d5dd68db5402f023399b149a5d11079507ba387ef49e",
+      "_fetched_at": "2027-01-02T09:25:19.751255+00:00",
+      "seo_title": "L'elmo libellula che sembra uscito da un film di Hollywood e invece veniva usato dai samurai nel 1600 — ARTBOOMS",
+      "seo_description": "Si chiama \"Dragonfly Helmet\" (elmo libellula) e sembra uscito direttamente da un deposito di oggetti di scena hollywoodiani. E invece è stato fabbricato in Giappone nel XVII secolo. Il \"Dragonfly Helmet\" fa parte della collezione del Minneapolis Institute of Art ed è un\"kawari kabuto\" cioè un elmetto esotico."
     },
     "https://www.artbooms.com/blog/biancoshock-ego-washer": {
       "url": "https://www.artbooms.com/blog/biancoshock-ego-washer",
@@ -13980,7 +13986,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 60,
-  "last_scan": "2027-01-02T09:10:19.605899+00:00",
+  "cursor": 63,
+  "last_scan": "2027-01-02T09:25:19.479685+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
