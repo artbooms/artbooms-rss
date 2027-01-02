@@ -13738,8 +13738,10 @@
       "published": "2016-02-18T10:41:00+01:00",
       "modified": "2019-01-25T23:34:48+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56b01737be7b96e2ba71210d/1548455688872/?format=1500w",
-      "_hash": "92ec776ff0a5df76731c1d3615ebec837b78730cacb5d000da8ae44e9f42878a",
-      "_fetched_at": "2026-10-27T16:18:22.759315+00:00"
+      "_hash": "9694beeab95cb4194c63109d43ea400b1fd1ac84628dc67dcb034f9466e1a3d6",
+      "_fetched_at": "2027-01-02T05:10:21.541137+00:00",
+      "seo_title": "Gli istanti magici di Floris Kloet: — ARTBOOMS",
+      "seo_description": "Le cinemagrafie dell’olandese Floris Kloet hanno la capacità di cogliere quel singolo momento che proietta l’osservatore in un mondo magico."
     },
     "https://www.artbooms.com/blog/ai-weiwei-veste-di-14mila-giubbotti-salvagente-la-konzerthaus-di-berlino2016217": {
       "url": "https://www.artbooms.com/blog/ai-weiwei-veste-di-14mila-giubbotti-salvagente-la-konzerthaus-di-berlino2016217",
@@ -13749,8 +13751,10 @@
       "published": "2016-02-17T14:35:00+01:00",
       "modified": "2016-12-26T00:00:24+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56c3dc6de707ebc56adecdc5/1482706824937/?format=1500w",
-      "_hash": "5b620232661ca1c6eee22517235e2bc416de276bd61e8ac7193b416f3220c9b2",
-      "_fetched_at": "2026-10-27T16:18:21.661147+00:00"
+      "_hash": "7777418fb277413c23ae227141ba679b4b125d3d86253c764cbcc830cf5994f7",
+      "_fetched_at": "2027-01-02T05:10:20.263177+00:00",
+      "seo_title": "Ai Weiwei veste di 14mila giubbotti salvagente la Konzerthaus di Berlino — ARTBOOMS",
+      "seo_description": "Ai Weiwei ha ricoperto con 14 mila giubbotti salvagente il colonnato della Konzerthaus di Berlino. L’installazione temporanea è stata montata nei giorni scorsi"
     },
     "https://www.artbooms.com/blog/il-fotografo-valecillos-usa-i-rifiuti-per-ricreare-gli-antichi-capolavori2016217": {
       "url": "https://www.artbooms.com/blog/il-fotografo-valecillos-usa-i-rifiuti-per-ricreare-gli-antichi-capolavori2016217",
@@ -13760,8 +13764,10 @@
       "published": "2016-02-17T11:49:00+01:00",
       "modified": "2018-07-17T03:48:20+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56c3c36b62cd942b3f8ca238/1531792100735/?format=1500w",
-      "_hash": "8787818ccab8969cf6989e41063c2f8d2ed8e73be5fbab89e77bb5693a865765",
-      "_fetched_at": "2026-10-27T16:18:20.243503+00:00"
+      "_hash": "0d64b599323e12eb39062c335a13c92765da20deb0a4dc6fd8db3958d978b8fb",
+      "_fetched_at": "2027-01-02T05:10:18.991150+00:00",
+      "seo_title": "Il fotografo Valecillos usa i rifiuti per ricreare gli antichi capolavori — ARTBOOMS",
+      "seo_description": "il fotografo Cristobal Valecillos insieme al suo staff costruisce tutto, dai costumi alla scenografia, con i rifiuti"
     },
     "https://www.artbooms.com/blog/viaggio-nella-giungla-delle-immagini-di-capolavori-in-hd": {
       "url": "https://www.artbooms.com/blog/viaggio-nella-giungla-delle-immagini-di-capolavori-in-hd",
@@ -13878,7 +13884,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 9,
-  "last_scan": "2027-01-02T04:55:17.577020+00:00",
+  "cursor": 12,
+  "last_scan": "2027-01-02T05:10:18.493701+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
