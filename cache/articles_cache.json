@@ -13309,8 +13309,10 @@
       "published": "2016-04-05T10:37:00+02:00",
       "modified": "2020-01-16T01:19:52+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5703012f20c647bc942fe72f/1579133992430/7633062_orig.jpg?format=1500w",
-      "_hash": "c773e7eb2ef180512f6ec94a44a6435c8dc24f889b31e5aa02c11a048d0e695b",
-      "_fetched_at": "2026-10-27T16:45:42.963307+00:00"
+      "_hash": "1876585eda44d0565d60115d35226642807099aacfb9b60d36735990ef438d77",
+      "_fetched_at": "2027-01-02T08:25:21.577205+00:00",
+      "seo_title": "L’ARTISTA BIANCOSHOCK COSTRUISCE MINI-APPARTAMENTI NEI TOMBINI TRA LODI E MILANO  — ARTBOOMS",
+      "seo_description": "Si chiama “Borderline” ed è un intervento dello street-artist Biancoshock, composto di tre installazioni a cui ha dato vita nei tombini tra Lodi e Milano. In ognuno di essi ha ricostruito una stanza."
     },
     "https://www.artbooms.com/blog/installazione-field-of-light-bruce-munro": {
       "url": "https://www.artbooms.com/blog/installazione-field-of-light-bruce-munro",
@@ -13320,8 +13322,10 @@
       "published": "2016-04-01T11:32:00+02:00",
       "modified": "2025-12-01T03:13:14+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56fdb57b7da24fc948cd1486/1764555194705/BruceMunro_07.jpg?format=1500w",
-      "_hash": "1b9d2ae01effd7865e98f71ef4342b19de4db794b34ce2efbad7314344bba72a",
-      "_fetched_at": "2026-10-27T16:45:41.708868+00:00"
+      "_hash": "d925c86d496d3bf24c443b8b653cefe31435b1d96e1751c5ffb0759fb67bd9e6",
+      "_fetched_at": "2027-01-02T08:25:20.580076+00:00",
+      "seo_title": "60 MILA LAMPADE A ENERGIA SOLARE PER RICOPRIRE DI STELLE LA TERRA ROSSA DELL’OUTBACK — ARTBOOMS",
+      "seo_description": "60 mila lampadine ad energia solare, coprono la terra brulla e piatta sotto il massiccio di Uluru. L’installazione, realizzata dall’artista Bruce Munro, nel silenzio dell’outback australiano, si chiama “Field of light”"
     },
     "https://www.artbooms.com/blog/fotografo-liam-wong-foto-tokio-notte": {
       "url": "https://www.artbooms.com/blog/fotografo-liam-wong-foto-tokio-notte",
@@ -13331,8 +13335,10 @@
       "published": "2016-03-31T15:09:00+02:00",
       "modified": "2016-12-17T23:28:52+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56fc79f8555986141a2ab4d2/1482013732727/96b581cb3e389c9ca2c2190f4eb989525ccb9b0c_860.jpg?format=1500w",
-      "_hash": "67b644b485adc349c374e474c94d1cc84520f174b0b00043ca8ecc8b6cd97a18",
-      "_fetched_at": "2026-10-27T16:45:40.437491+00:00"
+      "_hash": "ccaf20642c34f4d91174fa6bed9b8b507f2674cdcef43a3d0b9b83af61c9312e",
+      "_fetched_at": "2027-01-02T08:25:19.367169+00:00",
+      "seo_title": "LA CUPA TOKIO NOTTURNA DI UNA SERIE DI FOTOGRAFIE IN BILICO TRA IL FILM DI FANTASCIENZA E IL NOIR  — ARTBOOMS",
+      "seo_description": "Liam Wong è un grafic designer impegnato nel campo dei video-giochi. E non è un caso, se proprio una persona con il suo profilo, ha colto un lato inedito della Tokio by night. Una sfaccettatura dark e inquietante, documentata in una serie di fotografie"
     },
     "https://www.artbooms.com/blog/draghi-dipinti-hitofude-ryuu": {
       "url": "https://www.artbooms.com/blog/draghi-dipinti-hitofude-ryuu",
@@ -13956,7 +13962,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 48,
-  "last_scan": "2027-01-02T08:10:19.207584+00:00",
+  "cursor": 51,
+  "last_scan": "2027-01-02T08:25:18.979489+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
