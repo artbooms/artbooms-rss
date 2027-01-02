@@ -575,8 +575,10 @@
       "published": "2025-05-26T10:54:00+02:00",
       "modified": "2025-05-26T10:54:38+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6833b02a31e04f0bd1698b95/1748249678384/hamilton2.jpg?format=1500w",
-      "_hash": "26771b0f87c2f686908948a46f3c65073c783935aa1bca1ece5ac05a945eb09f",
-      "_fetched_at": "2026-10-28T04:59:21.135798+00:00"
+      "_hash": "4e6e09645229f0460924d7bd8a135c03a27124b09f5f2bcde21af351316eb45e",
+      "_fetched_at": "2027-01-01T23:55:17.964262+00:00",
+      "seo_title": "Anthea Hamilton alla Fondazione Memmo di Roma — ARTBOOMS",
+      "seo_description": "La Fondazione Memmo di Roma ospita fino al 2 Novembre 2025 “Soft You”, la prima mostra istituzionale nella capitale dell’artista britannica Anthea Hamilton"
     },
     "https://www.artbooms.com/blog/art-basel-qatar-padiglione-biennale": {
       "url": "https://www.artbooms.com/blog/art-basel-qatar-padiglione-biennale",
@@ -586,8 +588,10 @@
       "published": "2025-05-21T10:52:00+02:00",
       "modified": "2025-05-21T10:52:56+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/682d28687d61f46dca4fd08d/1747817576914/Print_approx_21_x_14_cm_ABB24__Public_Interactions__Galleries__Ge_HiRes-2.jpg?format=1500w",
-      "_hash": "9f74ea948fd24dc5d531805553e668b35dc296f5f12cbe41321109751d8dced1",
-      "_fetched_at": "2026-10-28T04:59:19.803526+00:00"
+      "_hash": "983ba3d86b986d4fb6a881d0eafd852eddbf5b3859c8debfa3f8084dea5e5176",
+      "_fetched_at": "2027-01-01T23:55:16.908074+00:00",
+      "seo_title": "il Qatar avrà Art Basel e un padiglione ai Giardini della Biennale — ARTBOOMS",
+      "seo_description": "Metre il mercato dell'arte flette la fiera Art Basel si espande in Qatar. Il paese che compete con altri in Madio Oriente per il primato culturale avrà anche un padiglione permanente ai Giardini della Biennale di Venezia."
     },
     "https://www.artbooms.com/blog/muore-koyo-kouoh-curatrice-biennale": {
       "url": "https://www.artbooms.com/blog/muore-koyo-kouoh-curatrice-biennale",
@@ -597,8 +601,10 @@
       "published": "2025-05-14T10:54:00+02:00",
       "modified": "2025-05-28T21:29:05+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6823bd30585190091b9dcd68/1748460545520/PMO2020_K.Kouoh_2_1200px%2B%C2%A9Mehdi%2BBenkler%2C%2BBAK.jpg?format=1500w",
-      "_hash": "733350185d6148d4a69c9967293cdf2e757bd6d00cf4db5fb6a1a32fa7fbb462",
-      "_fetched_at": "2026-10-28T04:59:18.465485+00:00"
+      "_hash": "7728599284726828186f23ef107748266d388fbd29ca149f113a6b7f419bd1d6",
+      "_fetched_at": "2027-01-01T23:55:15.895414+00:00",
+      "seo_title": "Il lutto per Koyo Kouoh e la Biennale che prende decisioni difficili — ARTBOOMS",
+      "seo_description": "Scomparsa a soli 57 anni Koyo Kouoh avrebbe dovuto essere la prima donna di colore a curare la Biennale di Venezia. Mentre il mondo dell'arte la piange il cda della biennale deve prendere decisioni difficili."
     },
     "https://www.artbooms.com/blog/giuseppe-penone-serpentine": {
       "url": "https://www.artbooms.com/blog/giuseppe-penone-serpentine",
@@ -13761,7 +13767,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1095,
-  "last_scan": "2027-01-01T23:40:16.004101+00:00",
+  "cursor": 1098,
+  "last_scan": "2027-01-01T23:55:15.601506+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
