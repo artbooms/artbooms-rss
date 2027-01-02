@@ -12913,8 +12913,10 @@
       "published": "2016-05-19T10:24:00+02:00",
       "modified": "2020-01-16T01:19:52+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/573cee0b07eaa01012eeb9f2/1579133992399/tumblr_o6wh43eQK51qzvks3o1_1280.jpg?format=1500w",
-      "_hash": "6fb5ee08913f3b857da05eac41f52997e3bf806d8a92718726842dbee159ac11",
-      "_fetched_at": "2026-10-27T17:10:55.065721+00:00"
+      "_hash": "da12ff5edda4159bca85de17426ec427040a1b4d98bd6aa5bc54f5397b1770ad",
+      "_fetched_at": "2027-01-02T11:25:23.050442+00:00",
+      "seo_title": "Un artista ha lavorato un anno e mezzo per ricoprire con centinaia di specchietti un bunker della seconda guerra mondiale — ARTBOOMS",
+      "seo_description": "Lo street-artist Anonyme ha ricoperto un bunker della seconda guerra mondiale con un mosaico composto da centinaia di specchietti. L’installazione permanente si chiama “Réflechir”."
     },
     "https://www.artbooms.com/blog/liz-west-installazione-our-color-reflection-al-visual-art-center-di-scunthorpe": {
       "url": "https://www.artbooms.com/blog/liz-west-installazione-our-color-reflection-al-visual-art-center-di-scunthorpe",
@@ -12924,8 +12926,10 @@
       "published": "2016-05-18T11:12:00+02:00",
       "modified": "2025-12-01T03:13:14+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/573ba4efc6fc08e098b73dfb/1764555194507/9c9e3cf8d62ef214367cbabffac23818a075b1e2_860.jpg?format=1500w",
-      "_hash": "b64725b8fa6710e7621b77e928dcc191bf9c249448dbea19c1f31614e405fede",
-      "_fetched_at": "2026-10-27T17:10:53.732808+00:00"
+      "_hash": "8d64b4947132800527c1dd5a7100211d835f789040f6deda4f910da1c3fe85dc",
+      "_fetched_at": "2027-01-02T11:25:21.877966+00:00",
+      "seo_title": "L’artista Liz West copre il pavimento di una chiesa gotica con più di 700 specchi dai colori vivaci — ARTBOOMS",
+      "seo_description": "L’artista Liz West ha realizzato l'installazione “Our color reflection” con centinaia di specchi colorati, posizionati sul pavimento della ex-chiesa neo-gotica St John’s Church a Scunthorpe per il “20-21 Visual art centre”"
     },
     "https://www.artbooms.com/blog/designer-mathieu-lehanneur-installazione-petite-loire-serie-liquid-marble-per-festival-internazionale-dei-giardini": {
       "url": "https://www.artbooms.com/blog/designer-mathieu-lehanneur-installazione-petite-loire-serie-liquid-marble-per-festival-internazionale-dei-giardini",
@@ -12935,8 +12939,10 @@
       "published": "2016-05-17T11:48:00+02:00",
       "modified": "2025-12-01T03:13:14+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/573a5361e707eb8fa9e41ebe/1764555194607/lehanneur-1-900x600.jpg?format=1500w",
-      "_hash": "4f56833757578827e407d3660df12fe3caa16489ba12963a0c1a7181aa24c1c8",
-      "_fetched_at": "2026-10-27T17:10:52.292199+00:00"
+      "_hash": "be4377b463f495e2a61d3fe14b6fc41362a0d1e49792db9eba7be832ec9cade0",
+      "_fetched_at": "2027-01-02T11:25:20.864746+00:00",
+      "seo_title": "L’installazione di Mathieu Lehanneur che sembra uno specchio d’acqua e invece è una lastra di marmo — ARTBOOMS",
+      "seo_description": "L’installazione “Petite Loire” del designer Mathieu Lehanneur sembra uno specchio d’acqua ma è una lastra di marmo. Parte della serie “Liquid Marble” è stata realizzata per il “Festival Internazionale dei Giardini” che si tiene nel castello di Chaumont-sur-Loire"
     },
     "https://www.artbooms.com/blog/ugo-rondinone-seven-magic-mountain-installazione-deserto": {
       "url": "https://www.artbooms.com/blog/ugo-rondinone-seven-magic-mountain-installazione-deserto",
@@ -14028,7 +14034,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 84,
-  "last_scan": "2027-01-02T11:10:20.373213+00:00",
+  "cursor": 87,
+  "last_scan": "2027-01-02T11:25:20.487690+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
