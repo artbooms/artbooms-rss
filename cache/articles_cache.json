@@ -179,8 +179,10 @@
       "published": "2026-07-13T10:42:00+02:00",
       "modified": "2026-07-13T10:42:23+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6a54348911b6a269a015e26c/1783932143597/pad-russo.jpg?format=1500w",
-      "_hash": "fdca3aca2e9562bd081213fb43d5d5c2a9ab6fd685d48220f6bbc4d4aa00869e",
-      "_fetched_at": "2026-10-27T16:03:47.179248+00:00"
+      "_hash": "62004d7de589310971ad1aa37cb0af1698924fc453e6e45dc10fc14953df3286",
+      "_fetched_at": "2027-01-02T02:55:20.110078+00:00",
+      "seo_title": "The Tree Is Rooted in the Sky: dentro il Padiglione russo — ARTBOOMS",
+      "seo_description": "Bruxelles ha revocato i fondi destinati alla Biennale di Venezia per il caso Russia. Ma com’era davvero il padiglione russo? L'ho visitato per voi.."
     },
     "https://www.artbooms.com/blog/superflex-intervista": {
       "url": "https://www.artbooms.com/blog/superflex-intervista",
@@ -190,8 +192,10 @@
       "published": "2026-07-04T10:55:00+02:00",
       "modified": "2026-07-06T01:15:01+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6a485b8258dabf40d3e74d0f/1783293301095/PXL_20260414_080639683.MP%7E5.jpg?format=1500w",
-      "_hash": "082bf9ff49c284024da2ac11d76a6e84b31f045ccc61be3d15a66486a476a836",
-      "_fetched_at": "2026-10-27T16:03:46.294538+00:00"
+      "_hash": "865f37b71ca8c8ef0a89de654ac80cab74ddc63b8ded146698d06c91b2e02144",
+      "_fetched_at": "2027-01-02T02:55:18.899257+00:00",
+      "seo_title": "Superflex intervista: arte e specie a Palazzo Strozzi — ARTBOOMS",
+      "seo_description": "Intervista esclusiva a Superflex: There Are Other Fish In The Sea a Palazzo Strozzi, clima, animali e Manifesto architettonico interspecie."
     },
     "https://www.artbooms.com/blog/david-hockney-morte": {
       "url": "https://www.artbooms.com/blog/david-hockney-morte",
@@ -201,8 +205,10 @@
       "published": "2026-06-12T14:55:10+02:00",
       "modified": "2026-06-15T02:10:16+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/6a2f42c6fff36f1c36db53c5/1781482182929/227977FLV.jpg?format=1500w",
-      "_hash": "ad2233994c8254295fb2845d144821e43e6e1f64430b17d6da2c3225ece6bc82",
-      "_fetched_at": "2026-10-27T16:03:45.408381+00:00"
+      "_hash": "78b9d3683b8716f50cca5ec8b201cb6dc4fba064eb172dd7eda5b2f5b7a99a07",
+      "_fetched_at": "2027-01-02T02:55:17.322159+00:00",
+      "seo_title": "E' morto a 88 anni il grande David Hockney — ARTBOOMS",
+      "seo_description": "Morto a quasi 89 anni David Hockney. Dalla Pop art alle sperimentazioni digitali, ha reinventato interi capitol di storia dell'arte senza mai abbandonare uno sguardo curioso e profondamente umano verso il mondo che lo circondava."
     },
     "https://www.artbooms.com/blog/agnes-varda-mostra": {
       "url": "https://www.artbooms.com/blog/agnes-varda-mostra",
@@ -13833,7 +13839,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1131,
-  "last_scan": "2027-01-02T02:40:16.958861+00:00",
+  "cursor": 1134,
+  "last_scan": "2027-01-02T02:55:16.700013+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
