@@ -13837,8 +13837,9 @@
       "published": "2016-02-10T16:15:00+01:00",
       "modified": "2018-07-17T03:13:57+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56baae23b09f959bdbdef9f6/1531790037662/?format=1500w",
-      "_hash": "824642d7a438c71c1c22c3b16a1f38097b14a8c6cf26d7a6dddb1fe484effdd7",
-      "_fetched_at": "2026-10-27T16:12:05.578852+00:00"
+      "_hash": "4805cfdd151777cee053d4265e7a5e3e8cb2e653276d67a2a18eac34f4adfe2f",
+      "_fetched_at": "2027-01-02T04:25:20.602345+00:00",
+      "seo_title": "In affitto su Airbnb la ricostruzione della camera di Van Gogh ad Arles — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/quando-la-pittura-diventa-pi-realista-della-fotografia201622": {
       "url": "https://www.artbooms.com/blog/quando-la-pittura-diventa-pi-realista-della-fotografia201622",
@@ -13848,8 +13849,10 @@
       "published": "2016-02-10T14:25:00+01:00",
       "modified": "2018-07-17T03:09:56+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56b0059d07eaa0088937e80f/1531789796708/?format=1500w",
-      "_hash": "a3abef1bf1d67bb1de7d870b1b7a09335fa0c927889ce20fc29936a430db0bd9",
-      "_fetched_at": "2026-10-27T16:12:04.474290+00:00"
+      "_hash": "fa81c821a507e1710e03edfdd606b745092c052be8d63c4ff61a54747d965afb",
+      "_fetched_at": "2027-01-02T04:25:19.173285+00:00",
+      "seo_title": "Marco Grassi: Quando la pittura diventa più realista della fotografia — ARTBOOMS",
+      "seo_description": "Il pittore Marco Grassi dipinger dei ritratti iper-realisti più accurati nella descrizione del soggetto di una fotografia"
     },
     "https://www.artbooms.com/blog/e-sbocciato-il-primo-fiore-nello-spazio201623": {
       "url": "https://www.artbooms.com/blog/e-sbocciato-il-primo-fiore-nello-spazio201623",
@@ -13859,11 +13862,12 @@
       "published": "2016-02-10T11:21:00+01:00",
       "modified": "2018-07-17T02:11:50+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56b1539e1bbee06392b1fb6c/1531786310994/?format=1500w",
-      "_hash": "9056458d348c52da9439365778451c23f8635356992ffb63c0946cfff6c28106",
-      "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
+      "_hash": "ee1f959c33601900d411cea82df61df0e86797fd2fcd6795aa2fe55a1dfdc971",
+      "_fetched_at": "2027-01-02T04:25:17.895887+00:00",
+      "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 0,
-  "last_scan": "2027-01-02T04:10:17.706918+00:00",
+  "cursor": 3,
+  "last_scan": "2027-01-02T04:25:17.491566+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
