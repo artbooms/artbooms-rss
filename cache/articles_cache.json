@@ -13045,8 +13045,10 @@
       "published": "2016-05-03T12:08:00+02:00",
       "modified": "2016-12-15T04:20:41+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5727f8924d088eb3ad92c995/1481772041719/img_8_1460671255_a037fa1063aa19f58d28f671a8dbc7b2.jpg?format=1500w",
-      "_hash": "5751ea587f10bd3c36bf8b9e97c908359c611b781fc7edbe014746f795b5e7b8",
-      "_fetched_at": "2026-10-27T17:02:31.261442+00:00"
+      "_hash": "ca365088a8abd73c0209e430daa75c7ddf4dc3e5a9f1c6a86f67f2d88d2fd139",
+      "_fetched_at": "2027-01-02T10:25:22.352180+00:00",
+      "seo_title": "Jet Capsule, gli UFO del mare che parlano napoletano — ARTBOOMS",
+      "seo_description": "Sembrano proprio Ufo, quelli dei fumetti e dei film anni ‘50, e invece sono barche di lusso dal design innovativo. Che, all’occorrenza, possono diventare piccole abitazioni galleggianti, dotate di tutti i confort. Le ha inventate la ditta napoletana Jet Capsule."
     },
     "https://www.artbooms.com/blog/performance-monte-fuji-droni-sky-magic": {
       "url": "https://www.artbooms.com/blog/performance-monte-fuji-droni-sky-magic",
@@ -13056,8 +13058,10 @@
       "published": "2016-05-03T09:37:00+02:00",
       "modified": "2016-12-16T02:47:08+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5727fe2eab48de9c1e55e012/1481852828510/sky-magic.jpg?format=1500w",
-      "_hash": "1ba403b792735d32be9e99b51af2092d801efb946c9e0e6ff6327e922d506968",
-      "_fetched_at": "2026-10-27T17:02:29.932860+00:00"
+      "_hash": "f8d77d02c8633a20f8a9c2878763c64f0c2d669aa6b6aec914f6086a4f803c7b",
+      "_fetched_at": "2027-01-02T10:25:21.355914+00:00",
+      "seo_title": "Sky Magic sono i 20 droni che hanno danzato nel cielo, illuminando il monte Fuji con i loro 16mila e 500 Leds — ARTBOOMS",
+      "seo_description": "Una spettacolare e innovativa performance è stata organizzata ai piedi del monte Fuji. Si potrebbe definire uno spettacolo di luci e danza accompagnato dalla musica tradizionale dello  shamisen . Solo che a ballare erano 20 droni avveniristici."
     },
     "https://www.artbooms.com/blog/sculture-eduard-martinet": {
       "url": "https://www.artbooms.com/blog/sculture-eduard-martinet",
@@ -13067,8 +13071,10 @@
       "published": "2016-04-29T10:33:00+02:00",
       "modified": "2025-12-01T03:11:44+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5722ab88f699bbbc9df2276d/1764555104479/martinet-1.jpg?format=1500w",
-      "_hash": "a0f731e35b3a1b826334a7ebb4f218401c4cc1847601f74e90ede188ea50311e",
-      "_fetched_at": "2026-10-27T17:02:28.885589+00:00"
+      "_hash": "c90b886d0f7cb8b530205afacb8e2d6d24dc51f54334f6194b6aeed80f7785f5",
+      "_fetched_at": "2027-01-02T10:25:20.334593+00:00",
+      "seo_title": "Eduard Martinet assembla pinze per torte, tergicristalli d'auto e loghi di bicicletta per creare delle straordinarie sculture — ARTBOOMS",
+      "seo_description": "L'artista,&nbsp;Eduard Martinet, non si accontenta di mettere insieme alla bell'e meglio oggetti di recupero comprati da robivecchi, botteghe antiquarie o sfasciacarrozze,&nbsp;per creare le sculture. Il suo, al contrario, è un lavoro meticoloso"
     },
     "https://www.artbooms.com/blog/casette-di-cartone-per-gatti-landmarks-di-poopy-cat": {
       "url": "https://www.artbooms.com/blog/casette-di-cartone-per-gatti-landmarks-di-poopy-cat",
@@ -14004,7 +14010,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 72,
-  "last_scan": "2027-01-02T10:10:20.169622+00:00",
+  "cursor": 75,
+  "last_scan": "2027-01-02T10:25:19.799896+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
