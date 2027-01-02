@@ -13210,8 +13210,10 @@
       "published": "2016-04-13T14:04:00+02:00",
       "modified": "2020-01-16T01:19:52+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/570d90408a65e2e984e5f9b3/1579133992422/12973566_1023648647726779_3405257559014050449_o.jpg?format=1500w",
-      "_hash": "96575020bbed7cce50957af6cf9a5f0bb99c7d04c89326c3c5e5514c60ac159a",
-      "_fetched_at": "2026-10-27T16:52:00.928132+00:00"
+      "_hash": "b4d4a0fe902339e6684c5d6ea10de3071cdcfb378afe81ae68f40130c54009a0",
+      "_fetched_at": "2027-01-02T09:10:22.086688+00:00",
+      "seo_title": "Una vecchia lavatrice abbandonata diventa il logo di Instagram nell'ultimo intervento di Biancoshock — ARTBOOMS",
+      "seo_description": "L'artista milanese Biancoshock, che appena la settimana scorsa ha fatto parlare di se per un'installazione nei tombini, merita di nuovo di essere citato. La sua ultima fatica si chiama \"Ego Washer\" &nbsp;ed è una lavatrice trasformata nel logo di Instagram."
     },
     "https://www.artbooms.com/blog/jonty-hurwitz-the-fragile-giant": {
       "url": "https://www.artbooms.com/blog/jonty-hurwitz-the-fragile-giant",
@@ -13221,8 +13223,10 @@
       "published": "2016-04-13T11:09:00+02:00",
       "modified": "2016-12-17T02:56:48+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/570d7ec74c2f85f6fd8a1960/1481939808478/download.jpg?format=1500w",
-      "_hash": "185cd486795680a28eb45443d3d0fde38c28d575552af735ad834d11d2cd80de",
-      "_fetched_at": "2026-10-27T16:51:59.657306+00:00"
+      "_hash": "2b7505e90ff287f3e4c596811b262767c45c9dc7ae76759c5ac56831652ca38c",
+      "_fetched_at": "2027-01-02T09:10:21.092697+00:00",
+      "seo_title": "E’ grande quanto un granello di polvere la più piccola scultura al mondo mai filmata e rappresenta un elefante By Jonty Hurwitz — ARTBOOMS",
+      "seo_description": "“The fragile giant” non può essere vista ad occhio nudo e per poterla filmare sono state necessarie delle nuove tecnologie. E’ opera dell’artista-ingegnereJonty Hurwitz. Diventato famoso per le sue nano-sculture"
     },
     "https://www.artbooms.com/blog/azuma-makoto-installazione-floreale-ape-piaggio": {
       "url": "https://www.artbooms.com/blog/azuma-makoto-installazione-floreale-ape-piaggio",
@@ -13232,8 +13236,10 @@
       "published": "2016-04-12T11:06:00+02:00",
       "modified": "2025-12-01T03:17:03+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/570c56d945bf21b2ab757e2a/1764555423293/FENDI-FLOWER-SHOP-by-Makoto-Azuma-9.jpg?format=1500w",
-      "_hash": "5279817d2f2476405f99bd50d53341133a213671299776f3ed84b62e4c5e1dea",
-      "_fetched_at": "2026-10-27T16:51:58.372842+00:00"
+      "_hash": "3097fbe69989ac0cc3be51962dd803e6ec7cfff0d90f2558d9cdfe2db05e7406",
+      "_fetched_at": "2027-01-02T09:10:19.879267+00:00",
+      "seo_title": "L'Ape Piaggio dell'artista Azuma Makoto è coperto da centinaia di fiori e migliaia di foglie verdi — ARTBOOMS",
+      "seo_description": "Un'Ape Piaggio come quella creata dall'artista, Azuma Makoto, di certo non si può vedere tutti i giorni. Si tratta di un'installazione composta da migliaia tra fiori e rami veri, elaborata per il negozio Fendi del quartiere di Tokyo,&nbsp;Ginza, in Giappone."
     },
     "https://www.artbooms.com/blog/posting-tail-vestito-cani-che-fotografa-e-posta": {
       "url": "https://www.artbooms.com/blog/posting-tail-vestito-cani-che-fotografa-e-posta",
@@ -13974,7 +13980,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 57,
-  "last_scan": "2027-01-02T08:55:19.292755+00:00",
+  "cursor": 60,
+  "last_scan": "2027-01-02T09:10:19.605899+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
