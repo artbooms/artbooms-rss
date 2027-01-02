@@ -13111,8 +13111,10 @@
       "published": "2016-04-27T11:36:00+02:00",
       "modified": "2016-12-17T00:55:44+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/571ec46fe3214003e960560c/1481932544000/Senza+titolo-2.jpg?format=1500w",
-      "_hash": "fa1af212bc0f717bde337f9d7e3f6b6696d22e4aa958dc7293d5954f53e3fa36",
-      "_fetched_at": "2026-10-27T16:58:19.812046+00:00"
+      "_hash": "817ec54ffb32c46a62d4531381723f3b485b766e0aa806f71f551f0ba356721c",
+      "_fetched_at": "2027-01-02T09:55:22.530350+00:00",
+      "seo_title": "Designer trasforma in sedie alla moda i motori di un Boeing 737 e non contento converte un missile della R.A.F. in mobile bar — ARTBOOMS",
+      "seo_description": "La \"737 Cowling Chair\" è una sedia di design,&nbsp;ottenuta imbottendo di pelle il motore di un aereo militare. Per l'esattezza un Boeing 737. E se questo vi sembra una stranezza, aspettate di visitare il sito della \"Fallen Forniture\" che l'ha disegnata e messa in commercio."
     },
     "https://www.artbooms.com/blog/tammy-swarek-shealter-pets-project-fotografie-cani": {
       "url": "https://www.artbooms.com/blog/tammy-swarek-shealter-pets-project-fotografie-cani",
@@ -13122,8 +13124,10 @@
       "published": "2016-04-22T12:09:00+02:00",
       "modified": "2025-12-01T03:19:04+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/57197c57b654f9dd5cbddf41/1764555544819/tammyswarekdogs9.jpg?format=1500w",
-      "_hash": "1050fc44b8e4a976b23233d4cfeb7b6c66a77a45f93b967430b269edfa1f22c8",
-      "_fetched_at": "2026-10-27T16:58:18.482624+00:00"
+      "_hash": "f6c7d6c45c225710a05c4763ed360e51c3f993881afda3fd8706628e878b4107",
+      "_fetched_at": "2027-01-02T09:55:21.254389+00:00",
+      "seo_title": "Tammy Swarek scatta una serie di delicate foto retrò-style per dare ai cani abbandonati una seconda chance — ARTBOOMS",
+      "seo_description": "Sono tutti ritratti, in bilico tra le fotografie dei primi del ‘900 e i dipinti degli impressionisti. Ma al centro di ognuno c’è un cane abbandonato. E la ferma volontà della fotografa Tammy Swarek di ridare loro una casa."
     },
     "https://www.artbooms.com/blog/peter-zimmermann-installazione-friburg-school": {
       "url": "https://www.artbooms.com/blog/peter-zimmermann-installazione-friburg-school",
@@ -13133,8 +13137,10 @@
       "published": "2016-04-21T11:00:00+02:00",
       "modified": "2025-12-01T03:13:15+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/5718191c5559863625788330/1764555195116/peter-zimmermann-school-of-freiburg-designboom-07.jpg?format=1500w",
-      "_hash": "2e0c60873438d7cc0d8d83289ae539bcb62cd029739356a3df2a0901431db39b",
-      "_fetched_at": "2026-10-27T16:58:17.173837+00:00"
+      "_hash": "55becfc05ecfc3b83ab193dd571aaf89c77c11b953ed611e19abf61a17454946",
+      "_fetched_at": "2027-01-02T09:55:20.060305+00:00",
+      "seo_title": "Peter Zimmermann pavimenta con piscine di lucida resina colorata l'intero museo di Friburgo — ARTBOOMS",
+      "seo_description": "“Friburg School” non è una mostra qualsiasi ma un’installazione monumentale. L’artista, Peter Zimmermann, ha cambiato radicalmente il &nbsp;pavimento del “Museum für neue kunst” di Friburgo. Che è stato trasformato in un susseguirsi di piscine di resina ipossidica colorata e lucida."
     },
     "https://www.artbooms.com/blog/ian-strange-installazione-zloty": {
       "url": "https://www.artbooms.com/blog/ian-strange-installazione-zloty",
@@ -13992,7 +13998,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 66,
-  "last_scan": "2027-01-02T09:40:19.988528+00:00",
+  "cursor": 69,
+  "last_scan": "2027-01-02T09:55:19.587512+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
