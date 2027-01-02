@@ -443,8 +443,10 @@
       "published": "2025-11-19T10:55:00+01:00",
       "modified": "2025-12-10T22:29:14+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/691d10e2be5fff5730dfbaae/1765402154761/snowpallet12++A2++%E3%81%AE%E3%82%B3%E3%83%94%E3%83%BC.jpg?format=1500w",
-      "_hash": "70bccc031dd416d3237cfec79e974455268e6ef553467afb07119960aca14f66",
-      "_fetched_at": "2026-10-28T05:07:44.275026+00:00"
+      "_hash": "86ab8269422d759cdfdbed2e5e8329cd7abf7b36390d40fca68b42297d695f1c",
+      "_fetched_at": "2027-01-02T00:55:18.418800+00:00",
+      "seo_title": "Toshihiko Shibuya in mostra a Milano — ARTBOOMS",
+      "seo_description": "La piccola mostra di fotografie della serie scultorea Snow Pallet di Toshihiko Shibuya al Consolato Generale del Giappone di Milano racconta la bellezza delle nevicate sull’isola di Hokkaido."
     },
     "https://www.artbooms.com/blog/yayoi-kusama-fondazione-beyeler": {
       "url": "https://www.artbooms.com/blog/yayoi-kusama-fondazione-beyeler",
@@ -454,8 +456,10 @@
       "published": "2025-11-11T10:55:00+01:00",
       "modified": "2026-08-27T15:48:10+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/69126e7643a34720c8c143b1/1787838490576/Installationsansicht_Infinity_Mirrored_Room_The_Hope_of_the_Polka_Dots_39807_Def.jpg?format=1500w",
-      "_hash": "781a2df003a88b6c2dc3db6f34d5ca256d95bed8d5fca69a4042fa65931b33fa",
-      "_fetched_at": "2026-10-28T05:07:42.919668+00:00"
+      "_hash": "4a5ce024ffb3e18e2d10ddac9a27b71178d12848a9f78a27867fa8b053a7a841",
+      "_fetched_at": "2027-01-02T00:55:17.417753+00:00",
+      "seo_title": "Yayoi Kusama alla Fondazione Beyeler: 60 anni di visioni — ARTBOOMS",
+      "seo_description": "Alla Fondazione Beyeler di Basilea, oltre 300 opere raccontano la carriera di Yayoi Kusama, la più celebre artista giapponese vivente."
     },
     "https://www.artbooms.com/blog/gerhard-richter-fondation-louis-vuitton-parigi": {
       "url": "https://www.artbooms.com/blog/gerhard-richter-fondation-louis-vuitton-parigi",
@@ -465,8 +469,10 @@
       "published": "2025-10-31T10:55:00+01:00",
       "modified": "2025-12-21T23:40:52+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6904171343872b24e6c2c964/1766356852499/237567FLV.jpg?format=1500w",
-      "_hash": "8a871abd525a815f95054a44926c66bfdef9f757ef9e0c1e56cab5694b5bf7fe",
-      "_fetched_at": "2026-10-28T05:07:41.431894+00:00"
+      "_hash": "6595d11381c55532276848e404f06c2e90830bbc4403176d14cb0427e3533a23",
+      "_fetched_at": "2027-01-02T00:55:16.189524+00:00",
+      "seo_title": "Gerhard Richter: la retrospettiva monumentale alla Fondation Louis Vuitton — ARTBOOMS",
+      "seo_description": "Scopri la grande retrospettiva  e la storia di Gerhard Richter alla Fondation Louis Vuitton di Parigi: 257 opere tra dipinti, disegni e scultura."
     },
     "https://www.artbooms.com/blog/vivian-suter-palais-tokyo-parigi": {
       "url": "https://www.artbooms.com/blog/vivian-suter-palais-tokyo-parigi",
@@ -13785,7 +13791,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1107,
-  "last_scan": "2027-01-02T00:40:16.203668+00:00",
+  "cursor": 1110,
+  "last_scan": "2027-01-02T00:55:15.905185+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
