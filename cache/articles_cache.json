@@ -542,8 +542,10 @@
       "published": "2025-06-13T10:52:00+02:00",
       "modified": "2025-06-13T10:52:43+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/684b7d517024c5594380e142/1749804763119/GAMeC_Pensare+come+una+montagna_Maurizio+Cattelan.+Seasons_Ph.+Lorenzo+Palmieri_30.JPG?format=1500w",
-      "_hash": "88cdac7d0a732199a0f9ba771eb539741afb329895bb07e1a38e13aa8ecfb90e",
-      "_fetched_at": "2026-10-28T05:01:27.257972+00:00"
+      "_hash": "f723bdbefa7eef630d28af3637b774e46373d9ee5aba6e7eef372773fae7ef48",
+      "_fetched_at": "2027-01-02T00:10:18.790986+00:00",
+      "seo_title": "A Bergamo  la mostra “Seasons”  di Maurizio Cattelan — ARTBOOMS",
+      "seo_description": "Per quanto “Seasons” di Maurizio Cattelan non sia una vera e propria personale, è forse una delle esposizioni più belle dell’artista da un po’ tempo a questa parte."
     },
     "https://www.artbooms.com/blog/giulia-cenci-palazzo-strozzi-firenze": {
       "url": "https://www.artbooms.com/blog/giulia-cenci-palazzo-strozzi-firenze",
@@ -553,8 +555,10 @@
       "published": "2025-06-10T10:56:00+02:00",
       "modified": "2026-02-02T02:42:50+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/684764640902f5784802b4ea/1769996570008/56%28DS_05741-Migliorato-NR%29%C2%A9photoElaBialkowskaOKNOstudio%281%29.jpg?format=1500w",
-      "_hash": "c11526bb9da44861f25a2bdbddb74363b5b51dcb25bafe8229ad8afb7785a0b9",
-      "_fetched_at": "2026-10-28T05:01:25.891420+00:00"
+      "_hash": "44fd4da7ea8d07c8881377487ef16bbbdefc33c27f1996b213983eb0729e30c6",
+      "_fetched_at": "2027-01-02T00:10:17.584743+00:00",
+      "seo_title": "La mostra di Giulia Cenci nel nuovo spazio di Palazzo Strozzi — ARTBOOMS",
+      "seo_description": "Giulia Cenci ha recentemente inaugurato il nuovo spazio per l'arte emergente all’interno di Palazzo Strozzi di Firenze. Con una sua mostra intitolata “The Hollow Men”."
     },
     "https://www.artbooms.com/blog/in-minor-keys-biennale-26": {
       "url": "https://www.artbooms.com/blog/in-minor-keys-biennale-26",
@@ -564,8 +568,10 @@
       "published": "2025-05-28T10:55:00+02:00",
       "modified": "2026-06-20T00:07:22+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6836603fade58843c88e96ce/1781906842751/Koyo+Kouoh+-+%C2%A9+antoine+temp%C3%A9+-+d2161120-0305.jpg?format=1500w",
-      "_hash": "f958f33f7128a9d6f070626abd3c4603ac9afb4f66b8f69b1b2abc5df60fda4d",
-      "_fetched_at": "2026-10-28T05:01:24.521598+00:00"
+      "_hash": "2e10a06266ac0cfedf52ebbd7b28785f5bbecc32ff5068d4b49dcdfb273e7f7d",
+      "_fetched_at": "2027-01-02T00:10:16.287060+00:00",
+      "seo_title": "La Biennale 2026 la curerà la scomparsa Koyo Kouoh — ARTBOOMS",
+      "seo_description": "La prossima Esposizione Internazionale d’Arte si chiamerà “In Minor Keys” Un titolo scelto da Koyo Kouoh, scomparsa da poco, che sarà anche la curatrice della Biennale di Venezia 2026."
     },
     "https://www.artbooms.com/blog/anthea-hamilton-roma": {
       "url": "https://www.artbooms.com/blog/anthea-hamilton-roma",
@@ -13767,7 +13773,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1098,
-  "last_scan": "2027-01-01T23:55:15.601506+00:00",
+  "cursor": 1101,
+  "last_scan": "2027-01-02T00:10:16.070485+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
