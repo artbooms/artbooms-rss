@@ -377,8 +377,10 @@
       "published": "2026-01-16T10:50:00+01:00",
       "modified": "2026-01-17T02:12:56+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/69698be8fa6919780f4a2f2e/1768612376201/%287-DSC09840%29%C2%A9photoElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "0bc88fdafcd125d2206a3b42c0adae73b3f086f431d9d60a8c828837017e0092",
-      "_fetched_at": "2026-10-28T05:11:55.633955+00:00"
+      "_hash": "194774a50cca29d24db7d12462cd9c9891e3e692a74cfe32251ea4f5ba8efa60",
+      "_fetched_at": "2027-01-02T01:25:18.998596+00:00",
+      "seo_title": "Beato Angelico a Palazzo Strozzi la mostra che parla al presente — ARTBOOMS",
+      "seo_description": "Beato Angelico a Firenze: guida alla mostra tra Palazzo Strozzi e San Marco. Capolavori, oro e colore, restauri d’avanguardia e influsso sugli artisti di oggi."
     },
     "https://www.artbooms.com/blog/top-5-storie-arte-contemporanea-2025": {
       "url": "https://www.artbooms.com/blog/top-5-storie-arte-contemporanea-2025",
@@ -388,8 +390,10 @@
       "published": "2025-12-23T10:50:00+01:00",
       "modified": "2025-12-23T10:50:23+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/69487d4a94223e24d29637a3/1766483423882/artbooms_top5_hero_2500x1406.jpg?format=1500w",
-      "_hash": "87dc6b90b219138a5f2fec80946e7ea4db6e0a135bec644c1c6572d45a471f57",
-      "_fetched_at": "2026-10-28T05:11:54.260405+00:00"
+      "_hash": "d6c21c316bc7941278c6adf3362457fa968f8f3f23010387dc3012d0f4cb4c90",
+      "_fetched_at": "2027-01-02T01:25:17.727742+00:00",
+      "seo_title": "Top 5 mostre e storie di arte contemporanea 2025 — ARTBOOMS",
+      "seo_description": "Le 5 storie d’arte contemporanea più importanti del 2025 su Artbooms: mostre e approfondimenti tra Italia ed Europa (Yayoi Kusama, David Hockney) oltre alle notizie chiave per capire il futuro dell’arte."
     },
     "https://www.artbooms.com/blog/kaws-the-message-firenze": {
       "url": "https://www.artbooms.com/blog/kaws-the-message-firenze",
@@ -399,8 +403,10 @@
       "published": "2025-12-19T10:55:00+01:00",
       "modified": "2026-01-30T00:23:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6944b4af5a84f96f27927ee0/1769729007206/07%28DSC00601%29%C2%A9photoElaBialkowskaOKNOstudio.jpg?format=1500w",
-      "_hash": "7df82b99f986fd4c10bf66925d53c9aec4bcbbace0ceb1b23f4198a395010730",
-      "_fetched_at": "2026-10-28T05:11:53.150752+00:00"
+      "_hash": "dbfec5e7bed27ec1b38e41f8c1d2920abe8f708fa8f2f2299cfe0a146839e3d0",
+      "_fetched_at": "2027-01-02T01:25:16.707184+00:00",
+      "seo_title": "Arte pubblica a Firenze: KAWS a Palazzo Strozzi con “The Message” — ARTBOOMS",
+      "seo_description": "“The Message” è la nuova opera di arte pubblica di KAWS nel cortile di Palazzo Strozzi a Firenze: una scultura monumentale in legno che rilegge l’Annunciazione in chiave contemporanea con tanto di smartphones."
     },
     "https://www.artbooms.com/blog/guerra-culturale-russia-ucraina": {
       "url": "https://www.artbooms.com/blog/guerra-culturale-russia-ucraina",
@@ -13797,7 +13803,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1113,
-  "last_scan": "2027-01-02T01:10:16.774706+00:00",
+  "cursor": 1116,
+  "last_scan": "2027-01-02T01:25:16.207101+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
