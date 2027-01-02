@@ -13804,8 +13804,10 @@
       "published": "2016-02-11T15:00:00+01:00",
       "modified": "2018-07-17T02:57:45+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56b7e249c6fc08771b200482/1531789065516/?format=1500w",
-      "_hash": "79927bcabfbc7e01f35c561dd1a6ac2dbd3f9648c1dcc42dbb9f942ac9e5779b",
-      "_fetched_at": "2026-10-27T16:14:11.161328+00:00"
+      "_hash": "2d0675208e03931f44570ad9aeeccac6e9f42e6d3a9bfeb966785f089b3ae100",
+      "_fetched_at": "2027-01-02T04:40:20.574322+00:00",
+      "seo_title": "STATI UNITI: DONNA TROVA OPERA DI ANDY WARHOL IN UNA SCATOLA DI IMMONDIZIA — ARTBOOMS",
+      "seo_description": "In una scatola di oggetti usati comprata via internet una donna ha trovato una litografia acobaleno di Andy Warhol"
     },
     "https://www.artbooms.com/blog/tutti-i-colori-dei-batteri2016127": {
       "url": "https://www.artbooms.com/blog/tutti-i-colori-dei-batteri2016127",
@@ -13815,8 +13817,10 @@
       "published": "2016-02-11T14:00:00+01:00",
       "modified": "2018-07-17T02:39:56+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56a820f9fd5d08ec9bdfdf50/1531787996594/?format=1500w",
-      "_hash": "cdec30c1570a7fe629283f75a8f4a9d0dc5e5ac583366afa0c82a182b9f8dfb0",
-      "_fetched_at": "2026-10-27T16:14:09.862436+00:00"
+      "_hash": "b46a03323ed48b270bb5eaa1796684c886c42268eb5f1d2c00942d5f66d1d04a",
+      "_fetched_at": "2027-01-02T04:40:19.309699+00:00",
+      "seo_title": "Tutti i colori dei batteri — ARTBOOMS",
+      "seo_description": "Per la competizione di pittura indetta dalla American Society for Microbiology'sintitolata Agar Art gli autori hanno usato i vetrini invece delle tele e i batteri al posto dei colori."
     },
     "https://www.artbooms.com/blog/quindicanni-di-wild-africa2016211": {
       "url": "https://www.artbooms.com/blog/quindicanni-di-wild-africa2016211",
@@ -13826,8 +13830,9 @@
       "published": "2016-02-11T12:30:00+01:00",
       "modified": "2025-12-01T03:19:04+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56bbd185c2ea51b1c84bee7f/1764555544896/?format=1500w",
-      "_hash": "6c5422345e6201342bfd5cb2f7fc7a9024b5a0a2c94950a737ebf336c2e60ee4",
-      "_fetched_at": "2026-10-27T16:14:08.494665+00:00"
+      "_hash": "f66426848ee3f0a6d7c890c66d204af227ebf7d8b229b8e4ca1fee7abbf767a7",
+      "_fetched_at": "2027-01-02T04:40:18.054077+00:00",
+      "seo_title": "Quindic’anni di Wild Africa — ARTBOOMS"
     },
     "https://www.artbooms.com/blog/in-affitto-su-airbnb-la-ricostruzione-della-camera-di-van-gogh-ad-arles2016210": {
       "url": "https://www.artbooms.com/blog/in-affitto-su-airbnb-la-ricostruzione-della-camera-di-van-gogh-ad-arles2016210",
@@ -13867,7 +13872,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 3,
-  "last_scan": "2027-01-02T04:25:17.491566+00:00",
+  "cursor": 6,
+  "last_scan": "2027-01-02T04:40:17.804253+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
