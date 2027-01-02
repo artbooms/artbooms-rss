@@ -212,8 +212,10 @@
       "published": "2026-06-11T10:55:00+02:00",
       "modified": "2026-11-11T03:56:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6a29e9d9bc3475478d96d96f/1794365787583/1-+Agn%C3%A8s+Varda%2C+Oncle+Yanco+%C2%A9+1967+cin%C3%A9-tamaris.jpg?format=1500w",
-      "_hash": "00ef87b7c9cb11bb33d47c2f5192c0abf85bd42d31abdc4f8b3da1ee1512dc71",
-      "_fetched_at": "2026-11-11T14:30:41.038392+00:00"
+      "_hash": "458aedb1a825c986717d6675e5ea432a1e065de438d16c47b8c6c26a87cfd11a",
+      "_fetched_at": "2027-01-02T02:40:19.612535+00:00",
+      "seo_title": "Agnès Varda in mostra: un’artista a 360 gradi — ARTBOOMS",
+      "seo_description": "La mostra Viva Varda! a Bologna racconta Agnès Varda come artista, fotografa e cineasta: tra cinema, memoria, femminismo e arte visiva."
     },
     "https://www.artbooms.com/blog/biennale-venezia-2026-polemica-leoni-visitatori": {
       "url": "https://www.artbooms.com/blog/biennale-venezia-2026-polemica-leoni-visitatori",
@@ -223,8 +225,10 @@
       "published": "2026-06-07T14:58:40+02:00",
       "modified": "2026-12-12T16:02:53+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6a256b03d49402018d6beda3/1797087773611/PXL_20260506_083351233.MP%7E3.jpg?format=1500w",
-      "_hash": "b820959e589a949fe3df8a27db712fb20eb3405315b03871bd15db2be0da37f1",
-      "_fetched_at": "2026-12-13T02:23:48.447628+00:00"
+      "_hash": "86378d1b3e78cabd5f7289f0453de127a2cac5d5584e1ba8201c284ce993f541",
+      "_fetched_at": "2027-01-02T02:40:18.583120+00:00",
+      "seo_title": "Biennale Venezia 2026: voti non conteggiati ai Leoni dei visitatori — ARTBOOMS",
+      "seo_description": "Biennale Venezia 2026 nel caos: i voti per circa metà degli artisti e padiglioni candidati ai Leoni dei visitatori non verranno conteggiati."
     },
     "https://www.artbooms.com/blog/biennale-venezia-2026-padiglione-australia": {
       "url": "https://www.artbooms.com/blog/biennale-venezia-2026-padiglione-australia",
@@ -234,8 +238,10 @@
       "published": "2026-06-06T10:50:00+02:00",
       "modified": "2026-06-06T10:50:43+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6a2354ec101eb840df46b822/1780735843234/1.+Khaled+Sabsabi%2C+conference+of+one%27s+self%2C+2026%2C+Australia+Pavilion.+Photo+by+Andrea+Rossetti.jpg?format=1500w",
-      "_hash": "761472f0d03fead10e10a48214b2bd26fc79db00217589dbd2485b379ea2d220",
-      "_fetched_at": "2026-10-27T16:01:40.549224+00:00"
+      "_hash": "f90c41004707e55a26b3078b0616a0b580a5fceb4e5162d5cf3c4eca7c9bbfeb",
+      "_fetched_at": "2027-01-02T02:40:17.364415+00:00",
+      "seo_title": "Biennale Venezia 2026: Khaled Sabsabi al Padiglione Australia — ARTBOOMS",
+      "seo_description": "Al Padiglione Australia della Biennale Venezia 2026 Khaled Sabsabi fonde pittura, video e suono in un viaggio mistico nato dopo mesi di polemiche."
     },
     "https://www.artbooms.com/blog/benni-bosetto-rebecca-pirelli-hangar-bicocca": {
       "url": "https://www.artbooms.com/blog/benni-bosetto-rebecca-pirelli-hangar-bicocca",
@@ -13827,7 +13833,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1128,
-  "last_scan": "2027-01-02T02:25:16.586299+00:00",
+  "cursor": 1131,
+  "last_scan": "2027-01-02T02:40:16.958861+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
