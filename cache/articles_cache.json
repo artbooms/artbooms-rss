@@ -13639,8 +13639,10 @@
       "published": "2016-03-01T16:00:00+01:00",
       "modified": "2016-12-21T03:49:16+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56d39edf8a65e2c2b91dab36/1482288556720/?format=1500w",
-      "_hash": "49b751c55d3283137437a94cd4c097739bd1b7e3b7297cec61190e504a235881",
-      "_fetched_at": "2026-10-27T16:24:40.772698+00:00"
+      "_hash": "bd459a59e1a9c4c3203b3ebcc446ac0fe726954f471845d66d9a4adb32c4efa2",
+      "_fetched_at": "2027-01-02T05:55:21.126931+00:00",
+      "seo_title": "LA POLONIA DEGLI ANNI ‘20 IN UNA SERIE DI DETTAGLIATI DIORAMI — ARTBOOMS",
+      "seo_description": "le immagini di Richard Tuschman, sono frutto di un procedimento molto lungo e complesso. Che comincia costruendo un diorama del luogo in cui gli scatti sono ambientati."
     },
     "https://www.artbooms.com/blog/salvat-fidai-miniature-su-mine-matite": {
       "url": "https://www.artbooms.com/blog/salvat-fidai-miniature-su-mine-matite",
@@ -13650,8 +13652,10 @@
       "published": "2016-02-26T10:23:00+01:00",
       "modified": "2025-12-01T03:11:44+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56cfa7e83c44d8b9570dd861/1764555104847/?format=1500w",
-      "_hash": "108431f263a1a746922e0639e9c6d7cf675a47d1e4dd0d73582bb1a486ccec1e",
-      "_fetched_at": "2026-10-27T16:24:39.438828+00:00"
+      "_hash": "4bb6a861f412d1faef53e6da38d362289a72d19544b8393dc3f18ebc67a279da",
+      "_fetched_at": "2027-01-02T05:55:20.126686+00:00",
+      "seo_title": "LE INCREDIBILI MICRO-SCULTURE DI SALVAT FIDAI — ARTBOOMS",
+      "seo_description": "L’artista Salvat Fidai è specializzato in miniature. La serie di lavori che gli ha regalato la notorietà, infatti, è composta da microscopiche sculture. Tutte intagliate nelle mine delle matite."
     },
     "https://www.artbooms.com/blog/kamibot-robot-per-insegnare-a-programmare-ai-bambini": {
       "url": "https://www.artbooms.com/blog/kamibot-robot-per-insegnare-a-programmare-ai-bambini",
@@ -13661,8 +13665,10 @@
       "published": "2016-02-25T10:25:00+01:00",
       "modified": "2018-11-03T23:41:26+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56cd042560b5e924dc8d7f25/1541284886881/?format=1500w",
-      "_hash": "d5f4b955bfbe827a1635695a21d20dce9a22b0056ea8b48af19d9a40c2c2befa",
-      "_fetched_at": "2026-10-27T16:24:38.148604+00:00"
+      "_hash": "2a241a248251513da844f85304136a4a1089981bd528502e550f54c8c45ed177",
+      "_fetched_at": "2027-01-02T05:55:18.676345+00:00",
+      "seo_title": "NASCE UN ROBOT CHE INSEGNA AI BIMBI COME PROGRAMMARE — ARTBOOMS",
+      "seo_description": "Kamibot è un robottino personalizzabile all’infinito con moduli di carta o cartone. Che bambini e adolescenti possono facilmente imparare a programmare, divertendosi."
     },
     "https://www.artbooms.com/blog/le-nuvole-arcobaleno-di-shang-chengxiang": {
       "url": "https://www.artbooms.com/blog/le-nuvole-arcobaleno-di-shang-chengxiang",
@@ -13896,7 +13902,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 18,
-  "last_scan": "2027-01-02T05:40:18.401242+00:00",
+  "cursor": 21,
+  "last_scan": "2027-01-02T05:55:18.276205+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
