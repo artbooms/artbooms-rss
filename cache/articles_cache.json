@@ -13012,8 +13012,10 @@
       "published": "2016-05-06T11:06:00+02:00",
       "modified": "2016-12-14T03:09:27+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/572be7b740261d669db8c7c5/1481681367682/Octopus_01.jpg?format=1500w",
-      "_hash": "b401b22669ef68c03f7eed65541f480522b26c3caab0cf068e0b07083a4bb1a9",
-      "_fetched_at": "2026-10-27T17:04:37.068229+00:00"
+      "_hash": "5cf00320e3d8fbca064dbfa97f99ae70bac6ec16bad92f53d0b8ef7964aed6b9",
+      "_fetched_at": "2027-01-02T10:40:22.998423+00:00",
+      "seo_title": "La piovra disegnata con un inchiostro vecchio di 95milioni di anni — ARTBOOMS",
+      "seo_description": "La pittrice olandese,&nbsp;Esther van Hulsen, di solito esegue meticolosi disegni di volpi, lupi, cervi o magari aquile.&nbsp;Questa volta, invece, ha ricevuto l’incarico di fare il ritratto di una piovra vissuta 95 milioni di anni fa con inchiostro fossile."
     },
     "https://www.artbooms.com/blog/amy-e-herman-visual-intelligence": {
       "url": "https://www.artbooms.com/blog/amy-e-herman-visual-intelligence",
@@ -13023,8 +13025,10 @@
       "published": "2016-05-05T10:24:00+02:00",
       "modified": "2016-12-14T03:14:06+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/572a8161356fb0e888298cc8/1481681646339/nypl.digitalcollections.5e66b3e8-77d2-d471-e040-e00a180654d7.001.w.jpg?format=1500w",
-      "_hash": "2717992dfc2ea3dbf19b6caefe6cf07aaff1a1cc43796e1748c6cffdc9c45457",
-      "_fetched_at": "2026-10-27T17:04:35.782396+00:00"
+      "_hash": "ce98c37a816f63ee669fc3180bff148031f16ea4a4e71a887a18bb6336ea3567",
+      "_fetched_at": "2027-01-02T10:40:21.985969+00:00",
+      "seo_title": "Per imparare a leggere la scena del crimine, i poliziotti di New York vanno al museo d’arte moderna — ARTBOOMS",
+      "seo_description": "Il Dipartimento di Polizia di New York è il maggiore cliente dell’esperta di percezione visiva Amy E. Herman. Il corso d’aggiornamento da lei tenuto, consiste in una serie di lezioni in cui mostra opere d’arte ai poliziotti. E li porta a visitare il Metropolitan Museum."
     },
     "https://www.artbooms.com/blog/yayoi-kusama-narcissusgarden-installazion-the-glass-house": {
       "url": "https://www.artbooms.com/blog/yayoi-kusama-narcissusgarden-installazion-the-glass-house",
@@ -13034,8 +13038,10 @@
       "published": "2016-05-04T11:06:00+02:00",
       "modified": "2025-12-01T03:13:14+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/57295e5420c647e5196f2157/1764555194963/yayoi-kusama-narcissus-garden-the-glass-house-designboom-01.jpg?format=1500w",
-      "_hash": "075b46c8272bd52fb2a666ade5ab53b7151fb8928b170674b0604f0b6c3bbf6e",
-      "_fetched_at": "2026-10-27T17:04:34.411746+00:00"
+      "_hash": "d90b46a7bcca0786f9dc2d5232c5f6f47e6090e22d84df0c03834f82ede5cefd",
+      "_fetched_at": "2027-01-02T10:40:20.985236+00:00",
+      "seo_title": "Le 1300 sfere-specchio di Yayoi Kusama che galleggiano sull’acqua della Casa di vetro — ARTBOOMS",
+      "seo_description": "“narcisuss garden” è un'installazione creata dall’artista Yayoi Kusama, per il parco la “the glass house”, edificio simbolo dell’architetto statunitense,&nbsp;Philip Johnson"
     },
     "https://www.artbooms.com/blog/jet-capsule-ufo-barca-desing": {
       "url": "https://www.artbooms.com/blog/jet-capsule-ufo-barca-desing",
@@ -14010,7 +14016,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 75,
-  "last_scan": "2027-01-02T10:25:19.799896+00:00",
+  "cursor": 78,
+  "last_scan": "2027-01-02T10:40:20.695213+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
