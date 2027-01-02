@@ -13705,8 +13705,10 @@
       "published": "2016-02-23T10:25:00+01:00",
       "modified": "2025-12-01T03:16:39+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56cbd11d356fb0ad1dc69677/1764555399030/?format=1500w",
-      "_hash": "7351afcd8515671a4a212310baf736fc43d9a224b7c79237751967e2316af593",
-      "_fetched_at": "2026-10-27T16:20:28.692943+00:00"
+      "_hash": "a848e47ed9b49a12a7df43e4d36a728520738bf6942e148509aa2c5cc9d66936",
+      "_fetched_at": "2027-01-02T05:25:20.991261+00:00",
+      "seo_title": "DA OLTRE 20’ANNI UN’ILLUSTRATORE POPOLA DI PERSONAGGI  FIABESCHI LE STRADE DI ANN ARBOR — ARTBOOMS",
+      "seo_description": "Nelle strade della cittadina universitaria di Ann Arbor, nel Michigan, tutti i giorni c’è una nuova avventura da osservare. Merito della fantasia dell’ illustratore David Zinn."
     },
     "https://www.artbooms.com/blog/150anni-di-immagini-nel-fondo-national-geographic": {
       "url": "https://www.artbooms.com/blog/150anni-di-immagini-nel-fondo-national-geographic",
@@ -13716,8 +13718,10 @@
       "published": "2016-02-19T11:47:00+01:00",
       "modified": "2016-12-26T00:30:45+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56c6742ef699bb9171a35f0d/1482708645954/?format=1500w",
-      "_hash": "dd52e125370e663a446dad998f16fc30f6ab28c2cff9f6f919ee1054512125fc",
-      "_fetched_at": "2026-10-27T16:20:27.301119+00:00"
+      "_hash": "bb8efb564a6ed5d7dd77eeca7810ad920eed323f6001bbbf19ca4f286d8f7630",
+      "_fetched_at": "2027-01-02T05:25:19.796013+00:00",
+      "seo_title": "150ANNI DI IMMAGINI NEL FONDO NATIONAL GEOGRAPHIC — ARTBOOMS",
+      "seo_description": "Il Fondo del National Geographic dedicato alla fotografia è un vero e proprio viaggio nello spazio e nel tempo. Ci sono immagini di tutti i tipi: bambini in posa accanto a cavoli giganti, costumi esotici, paesaggi incontaminati, strade senza traffico e molto altro ancora."
     },
     "https://www.artbooms.com/blog/craig-ward-fotografia-batteri-metro-new-york": {
       "url": "https://www.artbooms.com/blog/craig-ward-fotografia-batteri-metro-new-york",
@@ -13727,8 +13731,10 @@
       "published": "2016-02-18T14:04:00+01:00",
       "modified": "2016-12-26T00:19:59+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/56b00e888a65e22f4e7f8786/1482707999858/?format=1500w",
-      "_hash": "43f3ae1452efe4b65ccfa6befa98ed75fc607d747de02d9fbd85a6364ad67f30",
-      "_fetched_at": "2026-10-27T16:20:25.976067+00:00"
+      "_hash": "33a31b3bc352ecad3e1acc172ad4b548339e814fc4b2e47b543d88aa24fdcafd",
+      "_fetched_at": "2027-01-02T05:25:18.588732+00:00",
+      "seo_title": "Quando i Batteri si trasformano in opere d’arte: — ARTBOOMS",
+      "seo_description": "Essenziale e decorativo, il lavoro del designer inglese Craig Ward, tramuta davvero i vetrini in opere d’arte.&nbsp; Craig Ward, infatti, ha viaggiato su ogni linea della metropolitana di New York per fotografare i batteri"
     },
     "https://www.artbooms.com/blog/gli-istanti-magici-di-floris-kloet": {
       "url": "https://www.artbooms.com/blog/gli-istanti-magici-di-floris-kloet",
@@ -13884,7 +13890,7 @@
       "seo_title": "E' SBOCCIATO IL PRIMO FIORE NELLO SPAZIO: — ARTBOOMS"
     }
   },
-  "cursor": 12,
-  "last_scan": "2027-01-02T05:10:18.493701+00:00",
+  "cursor": 15,
+  "last_scan": "2027-01-02T05:25:18.105559+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
