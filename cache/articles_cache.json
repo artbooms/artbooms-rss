@@ -509,8 +509,10 @@
       "published": "2025-06-27T10:52:00+02:00",
       "modified": "2025-11-13T02:57:30+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6859e671d5ef910bff566983/1762999050849/25.06.12.FB_VijaCelmins_064_Def_Crop.jpg?format=1500w",
-      "_hash": "53f438a335c33873ea3da5eac76f0857cc38229446181f87c050a97e4cafd01f",
-      "_fetched_at": "2026-10-28T05:03:32.448373+00:00"
+      "_hash": "cc0ded8fa6e470c25c3670663785ecb024b9bc8255794307a55cb4df9a38adbd",
+      "_fetched_at": "2027-01-02T00:25:18.788705+00:00",
+      "seo_title": "Sessant’anni  di Vija Celmins in mostra alla Fondazione Beyeler — ARTBOOMS",
+      "seo_description": "Durante la sua carriera sessantennale Vija Celmins ha prodotto soltanto 220 opere. Novanta di queste sono ora esposte alla Fondazione Beyeler Basilea."
     },
     "https://www.artbooms.com/blog/jack-vettriano-palazzo-pallavicini": {
       "url": "https://www.artbooms.com/blog/jack-vettriano-palazzo-pallavicini",
@@ -520,8 +522,10 @@
       "published": "2025-06-24T10:52:00+02:00",
       "modified": "2025-06-24T10:52:08+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6859d14927919d4b9f899742/1750755128425/Dance+Me+to+the+End+of+Love+80+x+60+cm+opera+su+carta+museale++-+museum+etching+paper.jpg?format=1500w",
-      "_hash": "c7b710aaa73dae38f1d9eb6d11f47fe44733ddc21bdf74184174452232c67003",
-      "_fetched_at": "2026-10-28T05:03:31.089065+00:00"
+      "_hash": "a66d2b0d9341af5e1915bb8ada899fd6d353150cbd026aee7c2536284b10f358",
+      "_fetched_at": "2027-01-02T00:25:17.494674+00:00",
+      "seo_title": "Jack Vettriano a Palazzo Pallavicini di Bologna — ARTBOOMS",
+      "seo_description": "Le sale di Palazzo Pallavicini di Bologna ospitano una mostra dell'artista di origini scozzesi Jack Vettriano, scomparso improvvisamente mentre l’esposizione era già in corso"
     },
     "https://www.artbooms.com/blog/giovanni-ozzola-ora-blu": {
       "url": "https://www.artbooms.com/blog/giovanni-ozzola-ora-blu",
@@ -531,8 +535,10 @@
       "published": "2025-06-17T10:54:00+02:00",
       "modified": "2025-06-17T10:54:07+02:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/6850b5b1e9f1923de7f85df1/1750150447125/IMG_8802.jpg?format=1500w",
-      "_hash": "bcc56ea05960e0b29992061d472a50e6d13bfcd22cb8c8e1d599458260abbcee",
-      "_fetched_at": "2026-10-28T05:03:30.004749+00:00"
+      "_hash": "f2dfd6c9eaa371b9ea8c0458b0590b851888330c5728ce0354bb1fe7fee9f2d7",
+      "_fetched_at": "2027-01-02T00:25:16.497369+00:00",
+      "seo_title": "Nel silenzio dell’Ora Blu: il linguaggio infinito di Giovanni Ozzola — ARTBOOMS",
+      "seo_description": "A Roma Giovanni Ozzola mostra opere in bilico tra poesia e colore. Lo show, dal titolo \"Ora Blu - l’heure bleue\" si svolge in uno studio legale ma è stata organizzata dalla galleria internazionale dell'artista."
     },
     "https://www.artbooms.com/blog/maurizio-cattelan-seasons-bergamo": {
       "url": "https://www.artbooms.com/blog/maurizio-cattelan-seasons-bergamo",
@@ -13773,7 +13779,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1101,
-  "last_scan": "2027-01-02T00:10:16.070485+00:00",
+  "cursor": 1104,
+  "last_scan": "2027-01-02T00:25:16.079072+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
