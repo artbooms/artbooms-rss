@@ -410,8 +410,10 @@
       "published": "2025-12-11T10:55:00+01:00",
       "modified": "2025-12-11T10:55:52+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/t/693a2e4e3c3efb0b90f1b1a9/1765420622469/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg?format=1500w",
-      "_hash": "aa186e7022fd3fcca35402d2466f6ab8a266a8e46dd95fa790f4bc87710e49ce",
-      "_fetched_at": "2026-10-28T05:09:49.720858+00:00"
+      "_hash": "84535b0cc83d5dd662f3b54469aa60bf4068b6fa6e80901e9bf7b3ec320614dd",
+      "_fetched_at": "2027-01-02T01:10:19.789793+00:00",
+      "seo_title": "Malevich e la guerra culturale Russia–Ucraina — ARTBOOMS",
+      "seo_description": "Origini ucraine di Kazimir Malevich, musei saccheggiati e ‘genocidio culturale’: la guerra tra Russia e Ucraina riscrive storia, arte e memoria collettiva."
     },
     "https://www.artbooms.com/blog/andro-erazde-palazzo-strozzi-firenze": {
       "url": "https://www.artbooms.com/blog/andro-erazde-palazzo-strozzi-firenze",
@@ -421,8 +423,10 @@
       "published": "2025-11-29T10:50:00+01:00",
       "modified": "2026-02-02T02:06:49+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/692a54b599d25352fe92c0c7/1769994409772/01_andro-eradze_flowering-fading_2024.jpg?format=1500w",
-      "_hash": "c59e406f9a07941581472eae09eadabc6173d34423229ba03738447bb5e7ec55",
-      "_fetched_at": "2026-10-28T05:09:48.358287+00:00"
+      "_hash": "bcdc3ebe36bddb8b64fccd576ce70ebdec30a77a1a07e7e960ca20ac758c971e",
+      "_fetched_at": "2027-01-02T01:10:18.576131+00:00",
+      "seo_title": "La personale di Andro Erazde a Palazzo Strozzi di Firenze — ARTBOOMS",
+      "seo_description": "Il georgiano Andro Erazde presenta “Bones of Tomorrow” al Project Space di Palazzo Strozzi: un’immersione visionaria tra fotografia, video e atmosfere oniriche."
     },
     "https://www.artbooms.com/blog/record-aste-arte-klimt-kahlo-cattelan": {
       "url": "https://www.artbooms.com/blog/record-aste-arte-klimt-kahlo-cattelan",
@@ -432,8 +436,10 @@
       "published": "2025-11-22T10:45:00+01:00",
       "modified": "2025-11-23T23:49:20+01:00",
       "image": "https://static1.squarespace.com/static/55fb5ba0e4b0f81e4e52f39a/56009ba2e4b0fd3b2554c99c/692107a00c11165c6e67ded7/1763938160124/1Lot+8.+Gustav+Klimt%2C+Bildnis+Elisabeth+Lederer+%28Portrait+of+Elisabeth+Lederer%29.jpg?format=1500w",
-      "_hash": "81cc297a3dc34f3d9b343dea0568acae7350b3c441257a82fda49fa649ec4ea4",
-      "_fetched_at": "2026-10-28T05:09:47.236890+00:00"
+      "_hash": "9f343da2b48868df126969bdd60d2cc6fa82fa124eacd710527e2c8ff7104aca",
+      "_fetched_at": "2027-01-02T01:10:17.262033+00:00",
+      "seo_title": "Record alle aste di novembre: Klimt, Kahlo e Cattelan — ARTBOOMS",
+      "seo_description": "Dai record di Klimt e Kahlo alla vendita di “America” di Cattelan a Ripley's Belive it or not! per 12 milioni: tutti i risultati e le sorprese delle aste d’arte di novembre."
     },
     "https://www.artbooms.com/blog/toshihiko-shibuya-snow-pallet-fotografie": {
       "url": "https://www.artbooms.com/blog/toshihiko-shibuya-snow-pallet-fotografie",
@@ -13791,7 +13797,7 @@
       "_fetched_at": "2026-10-27T16:12:03.017877+00:00"
     }
   },
-  "cursor": 1110,
-  "last_scan": "2027-01-02T00:55:15.905185+00:00",
+  "cursor": 1113,
+  "last_scan": "2027-01-02T01:10:16.774706+00:00",
   "links_hash": "5656f0055f48c59ea0bacf6dfca486f698127652e6ca89645b7dd56dcc333222"
 }
